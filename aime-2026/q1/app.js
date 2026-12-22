@@ -706,7 +706,7 @@ function renderOverview() {
       </div>
       <div class="stack">
         <section class="card">
-          <div class="card-head"><div><div class="card-title">风险雷达</div><div class="card-sub">综合压力 ${radar.composite}/100 · 演示评分（公式透明）</div></div><span class="tag">真实字段计算</span></div>
+          <div class="card-head"><div><div class="card-title">风险雷达</div><div class="card-sub">综合压力 ${radar.composite}/100 · 演示评分（公式透明）</div></div><span class="tag">种子字段计算（含 1 维合成演示）</span></div>
           <div class="card-body">
             <div class="radar-wrap">${renderRadarSvg(radar)}<div class="radar-legend">${radarLegend}</div></div>
             <div class="chart-note">评分均由 seed 字段实时计算；事件密度维度使用 3 条合成演示事件并已标注，仅作演示，不构成风险结论。</div>

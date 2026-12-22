@@ -4625,7 +4625,8 @@ export function runBuiltinSelfCheck(seed) {
   const push = (name, ok, detail) => checks.push({ name, ok, detail });
   try {
     const st = createInitialState(seed, { runToClose: true });
-    push('预置任务数量 ≥ 6', st.tasks.length >= 6, `${st.tasks.length} 个预置任务`);
+    const presetCount = st.tasks.filter((t) => t.preset).length;
+  push('预置任务数量 ≥ 6', presetCount >= 6, `${presetCount} 个预置任务（共 ${st.tasks.length} 个任务）`);
     push('回放至收盘产生触发', st.triggers.length > 0, `${st.triggers.length} 条触发、${st.recoveries.length} 条恢复`);
     const c = parseNaturalLanguage('常山北明 1 分钟内跌幅超过 2%', seed);
     push('NL 解析示例', c.kind === 'draft' && c.rule?.conditions?.length === 1, c.rule?.conditions?.[0]?.label || '解析失败');

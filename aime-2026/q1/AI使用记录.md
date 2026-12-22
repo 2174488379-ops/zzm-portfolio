@@ -1,6 +1,6 @@
 # AI 使用记录 · 赛马 A 号（DeepSeek-V4.1-Flash）
 
-> 诚实记录：本赛马由 DeepSeek-V4.1-Flash 作为独立实现子代理完成全部代码、测试、截图与文档；只写本工作目录 `01_风险雷达_赛马/deepseek_flash/`，未查看其他赛马目录，未部署、未提交 git、未改动原始数据种子。
+> 历史说明：赛马阶段本版由 DeepSeek-V4.1-Flash 独立完成，工作目录 `01_风险雷达_赛马/deepseek_flash/`；最终提交目录为 `01_风险雷达_提交版/`（已合并真实数据接入与裁判 P1/P2 修复，见 §7–§9）。
 
 ## 1. 模型与工具
 
@@ -16,7 +16,7 @@
 | 确定性规则引擎（ESM） | `engine.js` | 指标计算、合规拒答、NL→规则解析、校验/diff、规则体检 `checkRuleHealth`、回放沙箱 `replayRule`、审计导出 `buildAuditExport`、数据上下文/PIT 与故障注入、28 种条件求值、时间轴调度、pending/频率控制/抑制/去重/冷却/恢复/静默/通知/版本状态机、状态迁移时间线、源级健康与 precheck、SeedAdapter/FuyaoAdapter、预置 12 任务、内置自检 |
 | 纯静态 Web 应用 | `index.html` / `styles.css` / `app.js` | 10 个视图（总览/新建/模板库/编辑/任务列表/任务详情/通知中心/日志/健康/说明），原生 SVG 图表，localStorage 持久化，回放控制（逐时点/自动播放/暂停/回放起点/关键时点/重置），规则体检/沙箱/状态时间线/审计导出，响应式 375px |
 | 引擎测试 | `tests/engine.test.mjs` | Node 直接运行，82 个测试（A–M 组）覆盖任务书与修改轮 P0/P1 全部要求；实际运行 82/82 通过 |
-| 浏览器自测 | `tests/browser_check.cjs` | Playwright 80 步真实点击链路 + 桌面/移动无溢出检查 + console/pageerror/失败请求检查；实际 80/80 通过 |
+| 浏览器自测 | `tests/browser_check.cjs` | Playwright 80 步（最终合并版扩为 92 步，遍历全部 12 个任务详情）真实点击链路 + 桌面/移动无溢出检查 + console/pageerror/失败请求检查；实际通过 |
 | 截图 | `screenshots/` | 桌面 17 张（含新增模板库/模板草稿/通知中心/pending+P0 截图与 3 张 full）+ 移动 6 张（新增移动模板库/通知中心）+ `report.json` 浏览器检查报告 |
 | 数据与数据卡 | `data/market_seed.json` / `data/DATA_SOURCES.md` | 种子只读复制；口径、公式、真实 vs 合成、扶摇限制 |
 | 扶摇预留 | `config/fuyao.mcp.example.json` / `scripts/fetch_fuyao.mjs` | 无 `FUYAO_API_KEY` 时明确提示且不发起请求（实测退出码 2）；不落明文 Key |
@@ -54,7 +54,7 @@
 ## 5. 诚实声明与限制
 
 - 自然语言解析是确定性规则解析器（正则/关键词/组合切分），**不是线上 LLM**；文档与界面均已明确说明，不冒充自由理解。
-- 未做扶摇真实请求测试（环境无 API Key）；`scripts/fetch_fuyao.mjs` 仅对无 Key 路径与 `--status` 实测，带 Key 的 MCP 调用逻辑未联调，已在文档标明。
+- （赛马阶段历史说明）当时未做扶摇真实请求测试；最终交付已由 Node `data-access/` 真实联调扶摇 REST + 托管 MCP 与 iFinD MCP（6/6 通过），见 §8。浏览器内 `scripts/fetch_fuyao.mjs` 仍只做无前端 Key 回退检查。
 - 30 秒逐笔为种子模拟数据；事件/日历/热榜为合成演示，均逐条标注，不冒充真实源。
 - 未查看其他赛马目录，未参考其他实现；所有设计取舍为独立完成。
 
@@ -67,7 +67,7 @@
   3. **P2**：指纹 hash 已实现并展示（去重键保留可读指纹，见 `修改记录.md` 折中说明）；时间线/审计导出已实现；恢复清冷却语义已在 README/说明页写清；测试从 58→82、浏览器 57→80，保留旧断言不删弱。
   4. **吸收其他两版/开源**：借鉴 C 版每版本运行/触发次数列、合规事件同屏与未触发组合解释；借鉴 B 版“每条解释带来源”形式并升级为由叶子实际来源统一生成；吸收 Alertmanager/PanWatch/freqtrade/radar/Sequoia-X/OpenBB/UnusualVolumeDetector/Grafana/qlib/OpenStock/TradingView-Webhook-Bot 的告警工程、频率控制、体检/沙箱、数据源预检、中位量基线、通知渠道等设计（见 README 第 12 节）。
 - **保留 / 放弃的设计**：保留确定性解析器（不接线上 LLM）、一层条件组与同规则多标的组合、纯静态无外网架构；不照搬 C 版任务抽屉（详情页已覆盖）、不引入真实推送网关/后端定时（无凭证且任务基线为纯静态演示）、不宣称扶摇已联调。
-- **验证证据**：`node tests/engine.test.mjs` 82/82 通过；`node tests/browser_check.cjs` 80/80 通过（console=0、pageErrors=0、failedRequests=0、全页面无横向溢出）；截图与 `screenshots/report.json` 已更新；详见 `修改记录.md` 与 `测试说明.md`。
+- **验证证据**：修改轮 `node tests/engine.test.mjs` 82/82 通过；`node tests/browser_check.cjs` 80/80 通过。最终合并版复跑：浏览器 92/92（新增 T01–T12 移动任务详情）、live_check 16/16、verify 6/6；console=0、pageErrors=0、failedRequests=0、全页面无横向溢出；详见 `修改记录.md` 与 `测试说明.md`。
 
 ## 7. 多模型赛马、交叉审查与最终整合（主脑补记）
 
@@ -81,10 +81,17 @@
 
 - **真实数据接入层 `data-access/`**（Node 20+，零第三方依赖）：`src/mcp.mjs`（Streamable-HTTP MCP 客户端）、`src/credentials.mjs`（环境变量或 `~/.dsh/secrets/` 读凭证，绝不打印明文）、`src/fuyao.mjs`（扶摇 REST + 6 个托管 MCP 端点）、`src/ifind.mjs`（iFinD MCP 14 工具，解两层 JSON envelope）、`src/watchlist.mjs`；`scripts/verify.mjs`（6 项真实验收）、`scripts/fetch-snapshot.mjs`（生成快照）。
 - **实测结果**：`node data-access/scripts/verify.mjs` → **6/6 通过**（扶摇 REST 12 股行情/估值/热榜 100/涨停 36/跌停 27；扶摇托管 MCP 21 工具与 REST 交叉一致；iFinD MCP 14 工具 + 公告 20 条/资讯 48 条/热榜 10 条）；真实快照 `data/live_snapshot.json`、验收 `data/data_access_verification.json`、原文 `data/ifind_events_raw_2026-12-22.json`。
-- **产品合并**：在 A 修改轮（82/80 测试）基础上合入「数据接入」只读页（8 KPI、12 股行情估值、异动解读、公告/资讯/热榜、6/6 验收卡），保留 data-access 与 live_check 测试；最终全量回归：引擎 **82/82**、浏览器 **80/80**、真实数据页 **16/16**、真实验收 **6/6**，console=0、375px 无溢出。
+- **产品合并**：在 A 修改轮基础上合入「数据接入」只读页（8 KPI、12 股行情估值、异动解读、公告/资讯/热榜、6/6 验收卡），保留 data-access 与 live_check 测试；最终全量回归：引擎 **82/82**、浏览器 **92/92**（含 12 个任务详情 375px 遍历）、真实数据页 **16/16**、真实验收 **6/6**，console=0、375px 无溢出。
+- **独立裁判终审与修复**：裁判报告 `00_调度与审查/赛马评审/final_judge_report.md` 给产品本体 GO（91.6 分），指出交卷 P0 演示视频缺失、P1 移动 T05/T09/T10 详情溢出与文档口径不一致、P2 雷达标签/自检计数/聚合断言。已补 133 秒演示视频、CSS 修复并遍历 12 任务详情（92/92 通过）、同步文档、修 P2 三项；复跑引擎 82/82、浏览器 92/92、live_check 16/16、verify 6/6。
 - **凭证与合规**：凭证只在 Node 运行时从 `~/.dsh/secrets/` 或环境变量读取，未写入任何交付文件/快照/日志；浏览器内不持有 Key；真实快照为 2026-12-22 收盘后静态数据（非实时），与种子回放/合成事件分开展示。
 - **裁判审定**：三份互评 + 修改记录 + 最终全量测试作为终审证据；主脑（DeepSeek-V4.1-Flash）最终审定通过，提交版为 `01_风险雷达_提交版/`。
 
 - 审定结论：
 - 合并入最终提交版的模块：
 - 备注：
+
+## 9. 最终交付补充（裁判 P1/P2 修复与演示视频）
+
+- 新增 `demo_hengjian_133s.mp4`（133 秒 1440×900，TTS 旁白 + 中文字幕，真实产品操作录屏）；已登记 README/交付清单/DEMO，并同步 GitHub Pages。
+- 修复 375px 任务详情溢出（`.tag` 换行、移动端 `.leaf-table` 固定布局与单元格断词、badge/卡片换行），浏览器自测从 80 步扩为 92 步，T01–T12 全部任务详情 375px `scrollWidth=375`。
+- P2：风险雷达标签改为“种子字段计算（含 1 维合成演示）”；自检预置任务计数按 `preset` 统计；测试聚合断言改为与 `aggregateTriggers` 实际分组数一致；重跑验收数据时间戳同步。

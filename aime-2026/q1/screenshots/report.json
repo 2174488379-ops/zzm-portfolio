@@ -131,7 +131,7 @@
     {
       "name": "保存 v1 后进入任务详情",
       "ok": true,
-      "detail": "http://127.0.0.1:8824/#/task/T13-rft0"
+      "detail": "http://127.0.0.1:8825/#/task/T13-1ud3"
     },
     {
       "name": "新任务出现在任务列表(13)",
@@ -171,7 +171,7 @@
     {
       "name": "进入编辑页",
       "ok": true,
-      "detail": "http://127.0.0.1:8824/#/edit/T03"
+      "detail": "http://127.0.0.1:8825/#/edit/T03"
     },
     {
       "name": "编辑页实时 diff 预览",
@@ -364,6 +364,66 @@
       "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
     },
     {
+      "name": "移动 375 任务详情无横向溢出:T01",
+      "ok": true,
+      "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
+    },
+    {
+      "name": "移动 375 任务详情无横向溢出:T02",
+      "ok": true,
+      "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
+    },
+    {
+      "name": "移动 375 任务详情无横向溢出:T03",
+      "ok": true,
+      "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
+    },
+    {
+      "name": "移动 375 任务详情无横向溢出:T04",
+      "ok": true,
+      "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
+    },
+    {
+      "name": "移动 375 任务详情无横向溢出:T05",
+      "ok": true,
+      "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
+    },
+    {
+      "name": "移动 375 任务详情无横向溢出:T06",
+      "ok": true,
+      "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
+    },
+    {
+      "name": "移动 375 任务详情无横向溢出:T07",
+      "ok": true,
+      "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
+    },
+    {
+      "name": "移动 375 任务详情无横向溢出:T08",
+      "ok": true,
+      "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
+    },
+    {
+      "name": "移动 375 任务详情无横向溢出:T09",
+      "ok": true,
+      "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
+    },
+    {
+      "name": "移动 375 任务详情无横向溢出:T10",
+      "ok": true,
+      "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
+    },
+    {
+      "name": "移动 375 任务详情无横向溢出:T11",
+      "ok": true,
+      "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
+    },
+    {
+      "name": "移动 375 任务详情无横向溢出:T12",
+      "ok": true,
+      "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
+    },
+    {
       "name": "移动 375 新建监控无横向溢出",
       "ok": true,
       "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
@@ -453,6 +513,66 @@
       "overflowX": false
     },
     "task": {
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "overflowX": false
+    },
+    "task_T01": {
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "overflowX": false
+    },
+    "task_T02": {
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "overflowX": false
+    },
+    "task_T03": {
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "overflowX": false
+    },
+    "task_T04": {
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "overflowX": false
+    },
+    "task_T05": {
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "overflowX": false
+    },
+    "task_T06": {
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "overflowX": false
+    },
+    "task_T07": {
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "overflowX": false
+    },
+    "task_T08": {
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "overflowX": false
+    },
+    "task_T09": {
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "overflowX": false
+    },
+    "task_T10": {
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "overflowX": false
+    },
+    "task_T11": {
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "overflowX": false
+    },
+    "task_T12": {
       "innerWidth": 375,
       "scrollWidth": 375,
       "overflowX": false

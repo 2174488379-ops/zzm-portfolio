@@ -593,3 +593,19 @@ label { font-size: 12.5px; color: var(--ink-2); }
   .filter-bar .suggestion-row { margin-left: 0 !important; width: 100%; }
   .filter-bar .suggestion-row .select, .filter-bar .suggestion-row .btn { flex: 1 1 auto; }
 }
+
+/* =========================================================================
+ * v1.1.1 修复（裁判终审 P1-1）：移动端长 tag / 条件 badge / 逐条件表不撑宽页面
+ * ========================================================================= */
+.tag { white-space: normal; overflow-wrap: anywhere; max-width: 100%; }
+@media (max-width: 520px) {
+  .page-head, .detail-head, .card-head, .badge-row { flex-wrap: wrap; min-width: 0; max-width: 100%; }
+  .page-title, .page-desc, .card-title, .card-sub { max-width: 100%; overflow-wrap: anywhere; }
+  .tag { white-space: normal; overflow-wrap: anywhere; word-break: break-word; }
+  .leaf-table-wrap { max-width: 100%; overflow-x: auto; }
+  .leaf-table { table-layout: fixed; width: 100%; }
+  .leaf-table th, .leaf-table td { white-space: normal !important; overflow-wrap: anywhere; word-break: break-word; }
+  .leaf-table th { width: auto; }
+  .kv, .kv dt, .kv dd { min-width: 0; max-width: 100%; overflow-wrap: anywhere; word-break: break-word; }
+  .card, .card-pad, .subpanel, section { min-width: 0; max-width: 100%; }
+}

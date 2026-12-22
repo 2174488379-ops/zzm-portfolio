@@ -322,6 +322,13 @@ const report = { console: [], pageErrors: [], failedRequests: [], steps: [], des
   step('移动 375 任务详情无横向溢出', !mm.overflowX, JSON.stringify(mm));
   await mp.screenshot({ path: path.join(OUT, 'mobile_task_detail.png'), fullPage: false });
   if (PROJECT_SHOTS) fs.copyFileSync(path.join(OUT, 'mobile_task_detail.png'), path.join(PROJECT_SHOTS, 'mobile_task_detail.png'));
+  // mobile: 遍历全部 12 个任务详情（修复 375 溢出）
+  for (const tid of ['T01','T02','T03','T04','T05','T06','T07','T08','T09','T10','T11','T12']) {
+    await mp.evaluate((id) => { location.hash = '#/task/' + id; }, tid);
+    await mp.waitForTimeout(240);
+    const o = await mos(); report.mobile['task_' + tid] = o;
+    step(`移动 375 任务详情无横向溢出:${tid}`, !o.overflowX, JSON.stringify(o));
+  }
   // mobile new wizard parse
   await mp.locator('.nav-tab', { hasText: '新建监控' }).click();
   await mp.waitForTimeout(300);

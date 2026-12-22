@@ -5,7 +5,8 @@
 
 - 产品 URL：<https://2174488379-ops.github.io/zzm-portfolio/aime-2026/q1/>
 - 源码仓库：<https://github.com/2174488379-ops/zzm-portfolio/tree/main/aime-2026/q1>
-- 工作目录：`01_风险雷达_赛马/deepseek_flash/`（赛马 A 号 · DeepSeek-V4.1-Flash 独立实现）
+- 最终提交目录：`01_风险雷达_提交版/`（赛马 A 号 · DeepSeek-V4.1-Flash 独立实现 + 修改轮 + 扶摇/iFinD 真实数据接入层合并）
+- 演示视频：`demo_hengjian_133s.mp4`（133 秒，1440×900，H.264/AAC，含中文字幕；线上：<https://2174488379-ops.github.io/zzm-portfolio/aime-2026/q1/demo_hengjian_133s.mp4>）
 - 形态：纯静态 Web（无构建步骤、无外部 CDN/字体/运行时外网依赖、相对路径，可部署 GitHub Pages 子路径）
 
 ---
@@ -49,6 +50,8 @@
 
 ## 3. 架构图
 
+> 真实数据接入层（Node，不在浏览器执行）：`data-access/`（`fuyao.mjs` 扶摇 REST + 托管 MCP、`ifind.mjs` 同花顺 iFinD MCP、`mcp.mjs` Streamable-HTTP 客户端、`credentials.mjs` 运行时读凭证）→ 生成 `data/live_snapshot.json` / `data/data_access_verification.json` → 浏览器「数据接入」页只读展示（不向前端注入 Key）。规则回放仍使用 `data/market_seed.json`，真实快照与种子/合成回放分开展示。
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │ 浏览器（纯静态，相对路径，无外部 CDN/字体/网络请求）                     │
@@ -77,7 +80,8 @@
           │ Node 直接 import engine.js（无 DOM 依赖）
           ▼
   tests/engine.test.mjs（82 个测试，node tests/engine.test.mjs）
-  tests/browser_check.cjs（Playwright 80 步浏览器自测 + 截图）
+  tests/browser_check.cjs（Playwright 92 步浏览器自测 + 截图）
+  tests/live_check.cjs（数据接入页 16 步自检）
 ```
 
 **时间轴（254 个时点）：** 12 个 30 秒逐笔模拟时点（000158 09:31:00–09:31:33） → 239 个 1 分钟 K 线时点（09:32–15:00，含 14:30 合成热榜事件） → 15:00:30 收盘日线评估 → 2026-12-23 16:00 合成公告事件 → 2026-12-24 09:30 合成解禁日历。
@@ -229,7 +233,7 @@ node tests/live_check.cjs http://localhost:8765/
 node scripts/fetch_fuyao.mjs --status
 ```
 
-测试结果摘要：引擎 **82 / 82 通过**；浏览器 **80 步全部通过**；真实数据接入 **6/6 通过**、数据接入页浏览器自检 **16/16 通过**；console error/warning = 0、pageerror = 0、失败请求 = 0，1440×1000 与 375×812 全部页面无横向溢出。详见 `测试说明.md` 与 `修改记录.md`。
+测试结果摘要：引擎 **82 / 82 通过**；浏览器 **92 步全部通过**（桌面 9 页 + 移动 10 页 + 全部 12 个任务详情）；真实数据接入 **6/6 通过**、数据接入页浏览器自检 **16/16 通过**；console error/warning = 0、pageerror = 0、失败请求 = 0，1440×1000 与 375×812 全部页面无横向溢出。详见 `测试说明.md` 与 `修改记录.md`。
 
 ---
 

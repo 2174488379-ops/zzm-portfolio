@@ -1098,7 +1098,8 @@ test('提醒聚合、合规事件计数、任务统计', () => {
   const stats = E.getTaskStats(st, seed);
   eq(stats.compliance, 1);
   assert(stats.runs > 200);
-  eq(stats.aggregatedGroups, st.tasks.length - 2 > 0 ? stats.aggregatedGroups : 0);
+  eq(stats.aggregatedGroups, E.aggregateTriggers(st.triggers, 30).length);
+  assert(stats.aggregatedGroups >= 1 && stats.aggregatedGroups <= st.triggers.length);
   const groups = E.aggregateTriggers(st.triggers, 30);
   assert(groups.length <= st.triggers.length && groups.every((g) => g.count >= 1));
 });

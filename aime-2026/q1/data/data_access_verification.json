@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:40:27.115Z",
+  "generated_at": "2026-12-22T14:55:36.557Z",
   "seed_as_of": "2026-12-22",
   "credential_presence": {
     "fuyao": {
@@ -19,7 +19,7 @@
     {
       "name": "扶摇 REST：价格快照（12 只观察股）",
       "ok": true,
-      "durationMs": 345,
+      "durationMs": 526,
       "requested": 12,
       "returned": 12,
       "missing": [],
@@ -36,12 +36,12 @@
         "low_price": 207.65,
         "prev_price": 208.8
       },
-      "dataTimestamp": 1797950417000
+      "dataTimestamp": 1797951329000
     },
     {
       "name": "扶摇 REST：估值快照（PE/PB/PS/PCF）",
       "ok": true,
-      "durationMs": 126,
+      "durationMs": 140,
       "returned": 12,
       "sample": {
         "thscode": "300750.SZ",
@@ -57,7 +57,7 @@
     {
       "name": "扶摇 REST：热股榜 / 涨停池 / 跌停池",
       "ok": true,
-      "durationMs": 119,
+      "durationMs": 149,
       "hotCount": 100,
       "hotWatchHits": 10,
       "hotTop": [
@@ -72,8 +72,8 @@
       "name": "扶摇托管 MCP：initialize + tools/list + snapshot",
       "ok": true,
       "toolCount": 21,
-      "toolsListMs": 517,
-      "callMs": 135,
+      "toolsListMs": 374,
+      "callMs": 124,
       "serverInfo": {
         "name": "fuyao-a-share-mcp",
         "version": "1.0.0"
@@ -97,8 +97,8 @@
       "name": "iFinD MCP：initialize + tools/list + search_notice",
       "ok": true,
       "toolCount": 14,
-      "toolsListMs": 1578,
-      "callMs": 903,
+      "toolsListMs": 2189,
+      "callMs": 916,
       "serverInfo": {
         "name": "hexin-ifind-ds-mcp",
         "version": "1.0.0"
@@ -111,8 +111,8 @@
     {
       "name": "iFinD MCP：search_news + search_trending_news",
       "ok": true,
-      "newsMs": 1538,
-      "trendingMs": 1190,
+      "newsMs": 972,
+      "trendingMs": 1282,
       "newsReturned": 3,
       "trendingReturned": 4,
       "newsSample": {
@@ -122,7 +122,7 @@
       },
       "trendingSample": {
         "资讯标题": "京东决定向追觅注资，“助其尽可能走出当前困境”",
-        "资讯热度": 54.9
+        "资讯热度": 54.39
       }
     }
   ]
