@@ -30,7 +30,8 @@
 - 站内下载简历 `assets/zhaozuming-resume.pdf` 与 canonical 简历同步到同一口径（1 页；兼容版 473,744 B，sha256 `2b0410180bed861005b84fdc2a41af6e9a61f2739ce6c40171f7d8d15501af09`）。
 - **23:42 更新**：简历按舅舅反馈重写为「为什么做 → 做了什么 → 结果」，补明工具使用；站内 `assets/zhaozuming-resume.pdf` 同步为兼容版 443,743 B，sha256 `e586c978b35aa2db0218595e194e37fc5ee01106dde6419d5851a2677d6cd42d`。
 - **00:20 更新**：用户要求再删 60% 字、放大字号、亮点前置。新版为「3 个大数字 + 为什么 / 做了什么 / 结果」极简版，HTML 可见文本 2240 → 854 字符（-61.9%，汉字 1081 → 356，-67.1%）；站内 `assets/zhaozuming-resume.pdf` 同步为兼容版 **234,755 B**，sha256 `01b75b1f7cb57b9e73195db03ca9f90dba9532ed7c429a069539c4cad92410b8`。
-- **00:24 更新（v4，当前）**：删「校红十字应急救护培训基地」经历（只留校无人机协会）；三个项目各配一张真实成品缩略图（`assets/resume_zzm.jpg` / `resume_lanxi.jpg` / `resume_wechat.jpg`）；继续删字到 HTML 可见文本 **773 字符 / 313 汉字**（较 12-22 原版 2240/1081 为 **-65.5% / -71.0%**）；兼容版 **228,901 B**，sha256 `fb87a115cc0773d05b72c3e54f02235e5cde0afb24bea81d478fbcfddd08af47`（raw 613,460 B，1 页 A4）。站内 `assets/zhaozuming-resume.pdf` 已同步 v4。
+- **00:24 更新（v4）**：删「校红十字应急救护培训基地」经历（只留校无人机协会）；三个项目各配一张真实成品缩略图（`assets/resume_zzm.jpg` / `resume_lanxi.jpg` / `resume_wechat.jpg`）；继续删字到 HTML 可见文本 **773 字符 / 313 汉字**（较 12-22 原版 2240/1081 为 **-65.5% / -71.0%**）；兼容版 **228,901 B**，sha256 `fb87a115cc0773d05b72c3e54f02235e5cde0afb24bea81d478fbcfddd08af47`（raw 613,460 B，1 页 A4）。站内 `assets/zhaozuming-resume.pdf` 已同步 v4。
+- **00:38 更新（v5，当前）**：右上联系方式改为「电话 / 微信 / 邮箱」三行带标签对齐；`2027 届 · 杭州` 与 `2027.07 起全职` 并列为徽标；韩语 TOPIK 2 级（151/200）从联系栏移到教育行尾灰字；工具扩为 4 组（AI 工具 / 云端·数据 / 内容·设计 / 本地知识库），并补上 HR 能看懂的用途说明（AI 开发工作台、多 Agent 协作、云服务、大模型、实时行情、公告资讯等）。仍为 1 页 A4；兼容版 **272,273 B**，sha256 `151fc789508e1512b9cc3667fc016f8b8c6eb1cc257374a07bdaeb030deba80f`（raw 707,688 B）。站内 `assets/zhaozuming-resume.pdf` 已同步 v5。
 
 ## 2026-12-22 16:43 归档
 
