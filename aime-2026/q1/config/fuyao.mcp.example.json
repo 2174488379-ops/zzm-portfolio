@@ -1,0 +1,31 @@
+{
+  "_note": "扶摇（同花顺金融数据）MCP/REST 适配配置示例。不要在此文件写明文 Key：使用环境变量 FUYAO_API_KEY（X-api-key 请求头）。当前演示环境未配置 Key，产品会明确提示不发起请求并使用公开接口种子兜底，不伪造扶摇数据。",
+  "enabled": true,
+  "apiKeyEnv": "FUYAO_API_KEY",
+  "endpoints": {
+    "aShareMcp": "https://fuyao.aicubes.cn/mcp/a-share",
+    "indexMcp": "https://fuyao.aicubes.cn/mcp/a-share-index",
+    "metaMcp": "https://fuyao.aicubes.cn/mcp/meta"
+  },
+  "tools": {
+    "snapshot": "get_a_share_prices_snapshot",
+    "historical": "get_a_share_prices_historical",
+    "limitUpPool": "get_a_share_special_data_limit_up_pool",
+    "limitDownPool": "get_a_share_special_data_limit_down_pool",
+    "hotStockList": "get_a_share_special_data_hot_stock_list",
+    "tradingDays": "get_a_share_calendar_trading_days"
+  },
+  "capabilitiesNote": [
+    "所有 REST/MCP 能力需要同花顺账号登录后签发 API Key；请求头使用 X-api-key（本地调试环境变量 API_KEY）。",
+    "高频动向（/api/a-share/high-frequency/*）官方明确写着“该能力暂未开放外部接入”，只有同花顺 AI 客户端内可用；因此 30 秒/1 分钟真实逐笔不应声称来自扶摇公开 API。",
+    "涨跌停池、热榜、K 线、快照、交易日历为公开 REST/MCP（仍需 Key）。",
+    "限流：触发秒限额/日限额返回 HTTP 429 + code=4001（rate_limited / daily_limited）。",
+    "当前环境没有可用 Key，直接调用返回 code=2001；本产品使用公开接口真实快照种子兜底，并在数据健康页展示数据源状态。"
+  ],
+  "fallback": "seed（data/market_seed.json，公开接口真实快照 + 明确标注合成演示项）",
+  "docs": {
+    "docs": "https://fuyao.aicubes.cn/docs/",
+    "mcpOverview": "https://fuyao.aicubes.cn/docs/mcp/overview/",
+    "llmsFull": "https://fuyao.aicubes.cn/llms-full.txt"
+  }
+}

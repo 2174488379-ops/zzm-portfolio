@@ -1,0 +1,129 @@
+{
+  "generated_at": "2026-12-22T14:40:27.115Z",
+  "seed_as_of": "2026-12-22",
+  "credential_presence": {
+    "fuyao": {
+      "present": true,
+      "source": "file",
+      "length": 41
+    },
+    "ifind": {
+      "present": true,
+      "source": "file",
+      "length": 930
+    }
+  },
+  "passed": 6,
+  "total": 6,
+  "checks": [
+    {
+      "name": "扶摇 REST：价格快照（12 只观察股）",
+      "ok": true,
+      "durationMs": 345,
+      "requested": 12,
+      "returned": 12,
+      "missing": [],
+      "sample": {
+        "thscode": "300750.SZ",
+        "ticker": "300750",
+        "volume": 39678301,
+        "turnover": 8325426700,
+        "last_price": 207.76,
+        "price_change": -1.04,
+        "price_change_ratio_pct": -0.498084,
+        "open_price": 208.38,
+        "high_price": 213.31,
+        "low_price": 207.65,
+        "prev_price": 208.8
+      },
+      "dataTimestamp": 1797950417000
+    },
+    {
+      "name": "扶摇 REST：估值快照（PE/PB/PS/PCF）",
+      "ok": true,
+      "durationMs": 126,
+      "returned": 12,
+      "sample": {
+        "thscode": "300750.SZ",
+        "ticker": "300750",
+        "name": "宁德时代",
+        "pe_ttm": 10.962231,
+        "pe_mrq": 11.173367,
+        "pb_mrq": 2.484892,
+        "ps_ttm": 2.025934,
+        "pcf_ttm": 8.419294
+      }
+    },
+    {
+      "name": "扶摇 REST：热股榜 / 涨停池 / 跌停池",
+      "ok": true,
+      "durationMs": 119,
+      "hotCount": 100,
+      "hotWatchHits": 10,
+      "hotTop": [
+        "常山北明#1",
+        "东方海洋#2",
+        "二六三#3"
+      ],
+      "limitUpTotal": 36,
+      "limitDownTotal": 27
+    },
+    {
+      "name": "扶摇托管 MCP：initialize + tools/list + snapshot",
+      "ok": true,
+      "toolCount": 21,
+      "toolsListMs": 517,
+      "callMs": 135,
+      "serverInfo": {
+        "name": "fuyao-a-share-mcp",
+        "version": "1.0.0"
+      },
+      "sample": {
+        "thscode": "300750.SZ",
+        "ticker": "300750",
+        "volume": 39678301,
+        "turnover": 8325426700,
+        "last_price": 207.76,
+        "price_change": -1.04,
+        "price_change_ratio_pct": -0.498084,
+        "open_price": 208.38,
+        "high_price": 213.31,
+        "low_price": 207.65,
+        "prev_price": 208.8
+      },
+      "matchesRest": true
+    },
+    {
+      "name": "iFinD MCP：initialize + tools/list + search_notice",
+      "ok": true,
+      "toolCount": 14,
+      "toolsListMs": 1578,
+      "callMs": 903,
+      "serverInfo": {
+        "name": "hexin-ifind-ds-mcp",
+        "version": "1.0.0"
+      },
+      "sample": {
+        "公告标题": "宁德时代：关于参股公司股权重组暨关联交易的公告",
+        "日期": "2026-12-17"
+      }
+    },
+    {
+      "name": "iFinD MCP：search_news + search_trending_news",
+      "ok": true,
+      "newsMs": 1538,
+      "trendingMs": 1190,
+      "newsReturned": 3,
+      "trendingReturned": 4,
+      "newsSample": {
+        "资讯标题": "宁德时代与CIP签约，拿下墨西哥首个GWh级储能大单",
+        "日期": "2026-12-16",
+        "URL": "https://www.catl.com/news/10466.html"
+      },
+      "trendingSample": {
+        "资讯标题": "京东决定向追觅注资，“助其尽可能走出当前困境”",
+        "资讯热度": 54.9
+      }
+    }
+  ]
+}

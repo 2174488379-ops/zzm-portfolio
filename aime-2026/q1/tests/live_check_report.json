@@ -1,0 +1,88 @@
+{
+  "checked_at": "2026-12-22T14:54:53.103Z",
+  "url": "http://127.0.0.1:8824/",
+  "total": 16,
+  "failed": 0,
+  "steps": [
+    {
+      "name": "快照 as_of=2026-12-22",
+      "ok": true,
+      "detail": "2026-12-22"
+    },
+    {
+      "name": "真实计数：12 行情 / 10 异动 / 20 公告 / 48 资讯 / 10 热榜",
+      "ok": true,
+      "detail": "{\"quotes\":12,\"hotWatchHits\":10,\"anomalies\":10,\"announcements\":20,\"news\":48,\"trending\":10}"
+    },
+    {
+      "name": "官方涨停池/跌停池：36 / 27",
+      "ok": true,
+      "detail": "36 / 27"
+    },
+    {
+      "name": "扶摇托管 MCP 交叉验证 21 工具 / 2 条快照",
+      "ok": true,
+      "detail": "{\"toolCount\":21,\"itemCount\":2,\"server\":{\"name\":\"fuyao-a-share-mcp\",\"version\":\"1.0.0\"}}"
+    },
+    {
+      "name": "真实验收 6/6 通过",
+      "ok": true,
+      "detail": "6/6"
+    },
+    {
+      "name": "快照/验收文件不含明文密钥",
+      "ok": true,
+      "detail": "无 sk- 长串 / 无 JWT 形状"
+    },
+    {
+      "name": "标题含「数据接入」",
+      "ok": true,
+      "detail": "数据接入 · 衡鉴 · 投资监控与风险雷达"
+    },
+    {
+      "name": "h1 含「扶摇 + iFinD」",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "8 个 KPI 卡",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "12 股行情表含 300750",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "显示真实验收 6/6",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "显示公告 20 条 / 资讯 48 条 / 热榜 10 条",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "页面安全：无 console error / pageerror",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "桌面 1440 无横向溢出",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "移动 375 无横向溢出",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "移动端数据页标题可见",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

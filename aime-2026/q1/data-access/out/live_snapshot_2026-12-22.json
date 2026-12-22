@@ -1,0 +1,2462 @@
+{
+  "schema_version": "1.0",
+  "title": "可配置投资监控与风险雷达 · 真实数据快照",
+  "generated_at": "2026-12-22T14:25:27.195Z",
+  "as_of": "2026-12-22",
+  "title_date": "2026-12-22",
+  "source_window": {
+    "start": "2026-12-15",
+    "end": "2026-12-22"
+  },
+  "sources": [
+    {
+      "id": "fuyao",
+      "name": "扶摇金融数据（同花顺）",
+      "base_url": "https://fuyao.aicubes.cn",
+      "methods": [
+        "REST: /api/a-share/prices/snapshot",
+        "REST: /api/a-share/valuations/snapshot",
+        "REST: /api/a-share/special-data/hot-stock-list",
+        "REST: /api/a-share/special-data/limit-up-pool",
+        "REST: /api/a-share/special-data/limit-down-pool",
+        "REST: /api/a-share/special-data/anomaly-analysis-list",
+        "MCP: /mcp/a-share get_a_share_prices_snapshot（交叉验证）"
+      ],
+      "auth": "X-api-key（从本机 secrets/env 读取，不写入本文件）",
+      "snapshot_timestamp_ms": 1797949433000,
+      "mcp_crosscheck": {
+        "toolCount": 21,
+        "itemCount": 2,
+        "server": {
+          "name": "fuyao-a-share-mcp",
+          "version": "1.0.0"
+        }
+      }
+    },
+    {
+      "id": "ifind_mcp",
+      "name": "同花顺 iFinD MCP",
+      "endpoint": "https://api-mcp.51ifind.com:8643/ds-mcp-servers/hexin-ifind-ds-mcp",
+      "auth_masked": true,
+      "tool_count": 14,
+      "used_tools": [
+        "search_notice",
+        "search_news",
+        "search_trending_news"
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "thscode": "300308.SZ"
+    },
+    {
+      "code": "300394",
+      "name": "天孚通信",
+      "thscode": "300394.SZ"
+    },
+    {
+      "code": "300502",
+      "name": "新易盛",
+      "thscode": "300502.SZ"
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "thscode": "300750.SZ"
+    },
+    {
+      "code": "600410",
+      "name": "华胜天成",
+      "thscode": "600410.SH"
+    },
+    {
+      "code": "688256",
+      "name": "寒武纪",
+      "thscode": "688256.SH"
+    },
+    {
+      "code": "688498",
+      "name": "源杰科技",
+      "thscode": "688498.SH"
+    },
+    {
+      "code": "688825",
+      "name": "长鑫科技",
+      "thscode": "688825.SH"
+    },
+    {
+      "code": "000158",
+      "name": "常山北明",
+      "thscode": "000158.SZ"
+    },
+    {
+      "code": "002384",
+      "name": "东山精密",
+      "thscode": "002384.SZ"
+    },
+    {
+      "code": "002268",
+      "name": "电科网安",
+      "thscode": "002268.SZ"
+    },
+    {
+      "code": "002463",
+      "name": "沪电股份",
+      "thscode": "002463.SZ"
+    }
+  ],
+  "quotes": [
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "thscode": "300308.SZ",
+      "last_price": 401.43,
+      "price_change": -44.15,
+      "price_change_ratio_pct": -9.908434,
+      "open_price": 446,
+      "high_price": 449,
+      "low_price": 401,
+      "prev_price": 445.58,
+      "volume": 42151676,
+      "turnover_yuan": 17766363000,
+      "pe_ttm": 18.166785,
+      "pe_mrq": 15.870815,
+      "pb_mrq": 4.9869,
+      "ps_ttm": 2.845342,
+      "pcf_ttm": 34.987936,
+      "source": "fuyao"
+    },
+    {
+      "code": "300394",
+      "name": "天孚通信",
+      "thscode": "300394.SZ",
+      "last_price": 137.07,
+      "price_change": -15.48,
+      "price_change_ratio_pct": -10.147493,
+      "open_price": 151,
+      "high_price": 154.5,
+      "low_price": 136.88,
+      "prev_price": 152.55,
+      "volume": 56264699,
+      "turnover_yuan": 8141240700,
+      "pe_ttm": 56.673488,
+      "pe_mrq": 53.764757,
+      "pb_mrq": 22.699114,
+      "ps_ttm": 24.908669,
+      "pcf_ttm": 75.209047,
+      "source": "fuyao"
+    },
+    {
+      "code": "300502",
+      "name": "新易盛",
+      "thscode": "300502.SZ",
+      "last_price": 173.88,
+      "price_change": -21.62,
+      "price_change_ratio_pct": -11.058824,
+      "open_price": 194.88,
+      "high_price": 196.38,
+      "low_price": 173.8,
+      "prev_price": 195.5,
+      "volume": 92035348,
+      "turnover_yuan": 16910328000,
+      "pe_ttm": 16.636773,
+      "pe_mrq": 15.99388,
+      "pb_mrq": 8.674435,
+      "ps_ttm": 6.034717,
+      "pcf_ttm": 53.556515,
+      "source": "fuyao"
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "thscode": "300750.SZ",
+      "last_price": 207.76,
+      "price_change": -1.04,
+      "price_change_ratio_pct": -0.498084,
+      "open_price": 208.38,
+      "high_price": 213.31,
+      "low_price": 207.65,
+      "prev_price": 208.8,
+      "volume": 39678301,
+      "turnover_yuan": 8325426700,
+      "pe_ttm": 10.962231,
+      "pe_mrq": 11.173367,
+      "pb_mrq": 2.484892,
+      "ps_ttm": 2.025934,
+      "pcf_ttm": 8.419294,
+      "source": "fuyao"
+    },
+    {
+      "code": "600410",
+      "name": "华胜天成",
+      "thscode": "600410.SH",
+      "last_price": 19.05,
+      "price_change": -1.95,
+      "price_change_ratio_pct": -9.285714,
+      "open_price": 20.81,
+      "high_price": 20.93,
+      "low_price": 18.9,
+      "prev_price": 21,
+      "volume": 352389590,
+      "turnover_yuan": 6833481400,
+      "pe_ttm": -35.414526,
+      "pe_mrq": -60.447769,
+      "pb_mrq": 5.166294,
+      "ps_ttm": 3.926568,
+      "pcf_ttm": 42.834471,
+      "source": "fuyao"
+    },
+    {
+      "code": "688256",
+      "name": "寒武纪",
+      "thscode": "688256.SH",
+      "last_price": 900,
+      "price_change": -16.45,
+      "price_change_ratio_pct": -1.79497,
+      "open_price": 907.1,
+      "high_price": 932,
+      "low_price": 894.75,
+      "prev_price": 916.45,
+      "volume": 7250700,
+      "turnover_yuan": 6627042500,
+      "pe_ttm": 135.753005,
+      "pe_mrq": 114.27483,
+      "pb_mrq": 37.422665,
+      "ps_ttm": 49.576033,
+      "pcf_ttm": -2343.976955,
+      "source": "fuyao"
+    },
+    {
+      "code": "688498",
+      "name": "源杰科技",
+      "thscode": "688498.SH",
+      "last_price": 696.6,
+      "price_change": -92.4,
+      "price_change_ratio_pct": -11.711027,
+      "open_price": 780,
+      "high_price": 794.96,
+      "low_price": 695.07,
+      "prev_price": 789,
+      "volume": 8118513,
+      "turnover_yuan": 6012259500,
+      "pe_ttm": 78.311239,
+      "pe_mrq": 63.611252,
+      "pb_mrq": 24.796153,
+      "ps_ttm": 47.525455,
+      "pcf_ttm": 91.784301,
+      "source": "fuyao"
+    },
+    {
+      "code": "688825",
+      "name": "长鑫科技",
+      "thscode": "688825.SH",
+      "last_price": 38.19,
+      "price_change": -2.31,
+      "price_change_ratio_pct": -5.703704,
+      "open_price": 40.06,
+      "high_price": 40.28,
+      "low_price": 38.07,
+      "prev_price": 40.5,
+      "volume": 239099680,
+      "turnover_yuan": 9348671500,
+      "pe_ttm": 18.624921,
+      "pe_mrq": 14.72561,
+      "pb_mrq": 10.092382,
+      "ps_ttm": 8.678101,
+      "pcf_ttm": 9.315348,
+      "source": "fuyao"
+    },
+    {
+      "code": "000158",
+      "name": "常山北明",
+      "thscode": "000158.SZ",
+      "last_price": 19.32,
+      "price_change": 0.53,
+      "price_change_ratio_pct": 2.820649,
+      "open_price": 18.88,
+      "high_price": 19.74,
+      "low_price": 16.91,
+      "prev_price": 18.79,
+      "volume": 459621640,
+      "turnover_yuan": 8372685400,
+      "pe_ttm": 906.749918,
+      "pe_mrq": -149.698111,
+      "pb_mrq": 5.934543,
+      "ps_ttm": 4.000149,
+      "pcf_ttm": -118.874456,
+      "source": "fuyao"
+    },
+    {
+      "code": "002384",
+      "name": "东山精密",
+      "thscode": "002384.SZ",
+      "last_price": 71.64,
+      "price_change": -6.57,
+      "price_change_ratio_pct": -8.40046,
+      "open_price": 77.33,
+      "high_price": 78.44,
+      "low_price": 71.44,
+      "prev_price": 78.21,
+      "volume": 114432067,
+      "turnover_yuan": 8520259300,
+      "pe_ttm": 25.586141,
+      "pe_mrq": 19.780267,
+      "pb_mrq": 5.295689,
+      "ps_ttm": 1.193851,
+      "pcf_ttm": 23.736597,
+      "source": "fuyao"
+    },
+    {
+      "code": "002268",
+      "name": "电科网安",
+      "thscode": "002268.SZ",
+      "last_price": 27.48,
+      "price_change": -2.17,
+      "price_change_ratio_pct": -7.318718,
+      "open_price": 29.35,
+      "high_price": 29.4,
+      "low_price": 26.79,
+      "prev_price": 29.65,
+      "volume": 220569500,
+      "turnover_yuan": 6190603400,
+      "pe_ttm": 398.837167,
+      "pe_mrq": -81.953147,
+      "pb_mrq": 4.287945,
+      "ps_ttm": 10.775965,
+      "pcf_ttm": 640.762305,
+      "source": "fuyao"
+    },
+    {
+      "code": "002463",
+      "name": "沪电股份",
+      "thscode": "002463.SZ",
+      "last_price": 73,
+      "price_change": -7.66,
+      "price_change_ratio_pct": -9.496653,
+      "open_price": 79.77,
+      "high_price": 81.74,
+      "low_price": 72.91,
+      "prev_price": 80.66,
+      "volume": 74697367,
+      "turnover_yuan": 5690154500,
+      "pe_ttm": 20.993267,
+      "pe_mrq": 18.838766,
+      "pb_mrq": 6.87799,
+      "ps_ttm": 4.927512,
+      "pcf_ttm": 38.366835,
+      "source": "fuyao"
+    }
+  ],
+  "hot_stocks": {
+    "period": "day",
+    "total": 100,
+    "top": [
+      {
+        "thscode": "000158.SZ",
+        "ticker": "000158",
+        "name": "常山北明",
+        "rank": 1,
+        "heat": "7658157",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "002086.SZ",
+        "ticker": "002086",
+        "name": "东方海洋",
+        "rank": 2,
+        "heat": "4741159",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "002467.SZ",
+        "ticker": "002467",
+        "name": "二六三",
+        "rank": 3,
+        "heat": "4660843",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "002642.SZ",
+        "ticker": "002642",
+        "name": "荣联科技",
+        "rank": 4,
+        "heat": "4616683",
+        "rank_change": 1,
+        "rank_trend": "up"
+      },
+      {
+        "thscode": "002583.SZ",
+        "ticker": "002583",
+        "name": "海能达",
+        "rank": 5,
+        "heat": "4605810",
+        "rank_change": -1,
+        "rank_trend": "down"
+      },
+      {
+        "thscode": "600410.SH",
+        "ticker": "600410",
+        "name": "华胜天成",
+        "rank": 6,
+        "heat": "3985930",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "002242.SZ",
+        "ticker": "002242",
+        "name": "九阳股份",
+        "rank": 7,
+        "heat": "3924707",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "002268.SZ",
+        "ticker": "002268",
+        "name": "电科网安",
+        "rank": 8,
+        "heat": "3762270",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "601360.SH",
+        "ticker": "601360",
+        "name": "三六零",
+        "rank": 9,
+        "heat": "3499070",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "002368.SZ",
+        "ticker": "002368",
+        "name": "太极股份",
+        "rank": 10,
+        "heat": "3295122",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "000066.SZ",
+        "ticker": "000066",
+        "name": "中国长城",
+        "rank": 11,
+        "heat": "3196793",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "000888.SZ",
+        "ticker": "000888",
+        "name": "峨眉山A",
+        "rank": 12,
+        "heat": "3068635",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "300308.SZ",
+        "ticker": "300308",
+        "name": "中际旭创",
+        "rank": 13,
+        "heat": "2996930",
+        "rank_change": 1,
+        "rank_trend": "up"
+      },
+      {
+        "thscode": "600797.SH",
+        "ticker": "600797",
+        "name": "浙大网新",
+        "rank": 14,
+        "heat": "2972824",
+        "rank_change": -1,
+        "rank_trend": "down"
+      },
+      {
+        "thscode": "000721.SZ",
+        "ticker": "000721",
+        "name": "西安饮食",
+        "rank": 15,
+        "heat": "2951429",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "000678.SZ",
+        "ticker": "000678",
+        "name": "襄阳轴承",
+        "rank": 16,
+        "heat": "2778008",
+        "rank_change": 1,
+        "rank_trend": "up"
+      },
+      {
+        "thscode": "300502.SZ",
+        "ticker": "300502",
+        "name": "新易盛",
+        "rank": 17,
+        "heat": "2776934",
+        "rank_change": -1,
+        "rank_trend": "down"
+      },
+      {
+        "thscode": "002724.SZ",
+        "ticker": "002724",
+        "name": "海洋王",
+        "rank": 18,
+        "heat": "2284590",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "002045.SZ",
+        "ticker": "002045",
+        "name": "国光电器",
+        "rank": 19,
+        "heat": "2245419",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "603360.SH",
+        "ticker": "603360",
+        "name": "百傲化学",
+        "rank": 20,
+        "heat": "2077133",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "002261.SZ",
+        "ticker": "002261",
+        "name": "拓维信息",
+        "rank": 21,
+        "heat": "1974964",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "002685.SZ",
+        "ticker": "002685",
+        "name": "华东重机",
+        "rank": 22,
+        "heat": "1962017",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "000525.SZ",
+        "ticker": "000525",
+        "name": "红太阳",
+        "rank": 23,
+        "heat": "1893977",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "600171.SH",
+        "ticker": "600171",
+        "name": "上海贝岭",
+        "rank": 24,
+        "heat": "1851827",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "002384.SZ",
+        "ticker": "002384",
+        "name": "东山精密",
+        "rank": 25,
+        "heat": "1821078",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "002131.SZ",
+        "ticker": "002131",
+        "name": "利欧股份",
+        "rank": 26,
+        "heat": "1740251",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "002432.SZ",
+        "ticker": "002432",
+        "name": "九安医疗",
+        "rank": 27,
+        "heat": "1738137",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "600839.SH",
+        "ticker": "600839",
+        "name": "四川长虹",
+        "rank": 28,
+        "heat": "1674549",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "603667.SH",
+        "ticker": "603667",
+        "name": "五洲新春",
+        "rank": 29,
+        "heat": "1635534",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "300394.SZ",
+        "ticker": "300394",
+        "name": "天孚通信",
+        "rank": 30,
+        "heat": "1632474",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      }
+    ],
+    "watchlist_hits": [
+      {
+        "thscode": "000158.SZ",
+        "ticker": "000158",
+        "name": "常山北明",
+        "rank": 1,
+        "heat": "7658157",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "600410.SH",
+        "ticker": "600410",
+        "name": "华胜天成",
+        "rank": 6,
+        "heat": "3985930",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "002268.SZ",
+        "ticker": "002268",
+        "name": "电科网安",
+        "rank": 8,
+        "heat": "3762270",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "300308.SZ",
+        "ticker": "300308",
+        "name": "中际旭创",
+        "rank": 13,
+        "heat": "2996930",
+        "rank_change": 1,
+        "rank_trend": "up"
+      },
+      {
+        "thscode": "300502.SZ",
+        "ticker": "300502",
+        "name": "新易盛",
+        "rank": 17,
+        "heat": "2776934",
+        "rank_change": -1,
+        "rank_trend": "down"
+      },
+      {
+        "thscode": "002384.SZ",
+        "ticker": "002384",
+        "name": "东山精密",
+        "rank": 25,
+        "heat": "1821078",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "300394.SZ",
+        "ticker": "300394",
+        "name": "天孚通信",
+        "rank": 30,
+        "heat": "1632474",
+        "rank_change": 0,
+        "rank_trend": "flat"
+      },
+      {
+        "thscode": "688825.SH",
+        "ticker": "688825",
+        "name": "长鑫科技",
+        "rank": 37,
+        "heat": "1399046",
+        "rank_change": 1,
+        "rank_trend": "up"
+      },
+      {
+        "thscode": "300750.SZ",
+        "ticker": "300750",
+        "name": "宁德时代",
+        "rank": 57,
+        "heat": "1028000",
+        "rank_change": -2,
+        "rank_trend": "down"
+      },
+      {
+        "thscode": "002463.SZ",
+        "ticker": "002463",
+        "name": "沪电股份",
+        "rank": 81,
+        "heat": "775637",
+        "rank_change": 2,
+        "rank_trend": "up"
+      }
+    ]
+  },
+  "limit_up_pool": {
+    "total": 36,
+    "watchlist_hits": [],
+    "sample": [
+      {
+        "thscode": "001325.SZ",
+        "ticker": "001325",
+        "name": "元创股份",
+        "is_st": false,
+        "is_new": false,
+        "last_price": 39.45,
+        "price_change_ratio_pct": 10.0112,
+        "limit_up_time": "13:06",
+        "limit_up_reason": "橡胶履带+农业机械+工程机械",
+        "continue_day_text": "2连板",
+        "continue_day_cnt": 2,
+        "seal_money": 90231697,
+        "max_seal_money": 91967496.9,
+        "open_times": 7
+      },
+      {
+        "thscode": "603080.SH",
+        "ticker": "603080",
+        "name": "新疆火炬",
+        "is_st": false,
+        "is_new": false,
+        "last_price": 36.42,
+        "price_change_ratio_pct": 9.997,
+        "limit_up_time": "11:18",
+        "limit_up_reason": "人形机器人+滚珠丝杠+燃气主业聚焦",
+        "continue_day_text": "2连板",
+        "continue_day_cnt": 2,
+        "seal_money": 34158318,
+        "max_seal_money": 82331052,
+        "open_times": 12
+      },
+      {
+        "thscode": "603293.SH",
+        "ticker": "603293",
+        "name": "埃泰克",
+        "is_st": false,
+        "is_new": false,
+        "last_price": 33.96,
+        "price_change_ratio_pct": 10.0097,
+        "limit_up_time": "14:34",
+        "limit_up_reason": "汽车电子+车身域控制器+智能驾驶",
+        "continue_day_text": "2连板",
+        "continue_day_cnt": 2,
+        "seal_money": 64565261,
+        "max_seal_money": 71133125.4,
+        "open_times": 1
+      },
+      {
+        "thscode": "605118.SH",
+        "ticker": "605118",
+        "name": "力鼎光电",
+        "is_st": false,
+        "is_new": false,
+        "last_price": 29.29,
+        "price_change_ratio_pct": 9.9887,
+        "limit_up_time": "09:25",
+        "limit_up_reason": "机器人视觉+无人机光学+AR/VR镜头+股份回购",
+        "continue_day_text": "2连板",
+        "continue_day_cnt": 2,
+        "seal_money": 6736700,
+        "max_seal_money": 193454592,
+        "open_times": 6
+      },
+      {
+        "thscode": "003026.SZ",
+        "ticker": "003026",
+        "name": "中晶科技",
+        "is_st": false,
+        "is_new": false,
+        "last_price": 29.02,
+        "price_change_ratio_pct": 10.0076,
+        "limit_up_time": "09:36",
+        "limit_up_reason": "半导体硅片+8英寸硅片+三季报增长",
+        "continue_day_text": "首板",
+        "continue_day_cnt": 1,
+        "seal_money": 4405236,
+        "max_seal_money": 524751973.5,
+        "open_times": 4
+      },
+      {
+        "thscode": "603755.SH",
+        "ticker": "603755",
+        "name": "日辰股份",
+        "is_st": false,
+        "is_new": false,
+        "last_price": 28.4,
+        "price_change_ratio_pct": 9.9923,
+        "limit_up_time": "13:52",
+        "limit_up_reason": "大消费+复合调味品+烘焙食品",
+        "continue_day_text": "首板",
+        "continue_day_cnt": 1,
+        "seal_money": 3694840,
+        "max_seal_money": 30737320,
+        "open_times": 5
+      },
+      {
+        "thscode": "603352.SH",
+        "ticker": "603352",
+        "name": "至信股份",
+        "is_st": false,
+        "is_new": false,
+        "last_price": 22.87,
+        "price_change_ratio_pct": 10.0048,
+        "limit_up_time": "09:53",
+        "limit_up_reason": "新能源车型配套+汽车冲焊件+机器人工作站",
+        "continue_day_text": "首板",
+        "continue_day_cnt": 1,
+        "seal_money": 21721652,
+        "max_seal_money": 132829417.4,
+        "open_times": null
+      },
+      {
+        "thscode": "603395.SH",
+        "ticker": "603395",
+        "name": "红四方",
+        "is_st": false,
+        "is_new": false,
+        "last_price": 20.78,
+        "price_change_ratio_pct": 10.0053,
+        "limit_up_time": "13:00",
+        "limit_up_reason": "复合肥+新疆项目+国企改革",
+        "continue_day_text": "首板",
+        "continue_day_cnt": 1,
+        "seal_money": 30206057,
+        "max_seal_money": 174075099,
+        "open_times": null
+      },
+      {
+        "thscode": "603178.SH",
+        "ticker": "603178",
+        "name": "圣龙股份",
+        "is_st": false,
+        "is_new": false,
+        "last_price": 16.62,
+        "price_change_ratio_pct": 9.9934,
+        "limit_up_time": "09:32",
+        "limit_up_reason": "机器人关节驱动+液冷油泵+人形机器人",
+        "continue_day_text": "首板",
+        "continue_day_cnt": 1,
+        "seal_money": 61145279,
+        "max_seal_money": 315537348,
+        "open_times": null
+      },
+      {
+        "thscode": "000985.SZ",
+        "ticker": "000985",
+        "name": "大庆华科",
+        "is_st": false,
+        "is_new": false,
+        "last_price": 16.47,
+        "price_change_ratio_pct": 10.02,
+        "limit_up_time": "09:41",
+        "limit_up_reason": "石油树脂+聚丙烯+央企背景",
+        "continue_day_text": "首板",
+        "continue_day_cnt": 1,
+        "seal_money": 90286893,
+        "max_seal_money": 155690910,
+        "open_times": 1
+      },
+      {
+        "thscode": "603196.SH",
+        "ticker": "603196",
+        "name": "璞源材料",
+        "is_st": false,
+        "is_new": false,
+        "last_price": 16.39,
+        "price_change_ratio_pct": 10,
+        "limit_up_time": "14:14",
+        "limit_up_reason": "锂电池粘结剂+PAA粘结剂+产能扩张+服装",
+        "continue_day_text": "首板",
+        "continue_day_cnt": 1,
+        "seal_money": 24044130,
+        "max_seal_money": 108087133,
+        "open_times": null
+      },
+      {
+        "thscode": "603677.SH",
+        "ticker": "603677",
+        "name": "奇精机械",
+        "is_st": false,
+        "is_new": false,
+        "last_price": 15.4,
+        "price_change_ratio_pct": 10,
+        "limit_up_time": "09:33",
+        "limit_up_reason": "机器人零部件+光模块+洗衣机离合器",
+        "continue_day_text": "首板",
+        "continue_day_cnt": 1,
+        "seal_money": 46312420,
+        "max_seal_money": 131748540,
+        "open_times": 1
+      },
+      {
+        "thscode": "603777.SH",
+        "ticker": "603777",
+        "name": "来伊份",
+        "is_st": false,
+        "is_new": false,
+        "last_price": 14.51,
+        "price_change_ratio_pct": 10.0076,
+        "limit_up_time": "10:03",
+        "limit_up_reason": "新鲜生活店+休闲食品+IP运营",
+        "continue_day_text": "2连板",
+        "continue_day_cnt": 2,
+        "seal_money": 32782443,
+        "max_seal_money": 145565771,
+        "open_times": 1
+      },
+      {
+        "thscode": "603712.SH",
+        "ticker": "603712",
+        "name": "七一二",
+        "is_st": false,
+        "is_new": false,
+        "last_price": 13.82,
+        "price_change_ratio_pct": 10.0318,
+        "limit_up_time": "09:37",
+        "limit_up_reason": "军工通信+卫星互联网+商业航天",
+        "continue_day_text": "2连板",
+        "continue_day_cnt": 2,
+        "seal_money": 28597823,
+        "max_seal_money": 372243082,
+        "open_times": 2
+      },
+      {
+        "thscode": "603696.SH",
+        "ticker": "603696",
+        "name": "安记食品",
+        "is_st": false,
+        "is_new": false,
+        "last_price": 13.76,
+        "price_change_ratio_pct": 9.992,
+        "limit_up_time": "10:53",
+        "limit_up_reason": "复合调味品+沙县小吃+对台贸易",
+        "continue_day_text": "首板",
+        "continue_day_cnt": 1,
+        "seal_money": 35339079,
+        "max_seal_money": 317681523.2,
+        "open_times": null
+      },
+      {
+        "thscode": "603069.SH",
+        "ticker": "603069",
+        "name": "海汽集团",
+        "is_st": false,
+        "is_new": false,
+        "last_price": 13.37,
+        "price_change_ratio_pct": 10.0412,
+        "limit_up_time": "10:39",
+        "limit_up_reason": "海南自贸区+免税重组+道路客运",
+        "continue_day_text": "首板",
+        "continue_day_cnt": 1,
+        "seal_money": 4465580,
+        "max_seal_money": 136823232,
+        "open_times": 3
+      },
+      {
+        "thscode": "002642.SZ",
+        "ticker": "002642",
+        "name": "荣联科技",
+        "is_st": false,
+        "is_new": false,
+        "last_price": 12.93,
+        "price_change_ratio_pct": 10.0426,
+        "limit_up_time": "13:17",
+        "limit_up_reason": "华为昇腾+存储设备集采+算力服务+网络安全",
+        "continue_day_text": "首板",
+        "continue_day_cnt": 1,
+        "seal_money": 46589583,
+        "max_seal_money": 743612058,
+        "open_times": 3
+      },
+      {
+        "thscode": "301268.SZ",
+        "ticker": "301268",
+        "name": "铭利达",
+        "is_st": false,
+        "is_new": false,
+        "last_price": 11.04,
+        "price_change_ratio_pct": 20,
+        "limit_up_time": "09:33",
+        "limit_up_reason": "人形机器人+液冷+精密结构件",
+        "continue_day_text": "首板",
+        "continue_day_cnt": 1,
+        "seal_money": 28252022,
+        "max_seal_money": 373397088,
+        "open_times": null
+      },
+      {
+        "thscode": "603719.SH",
+        "ticker": "603719",
+        "name": "良品铺子",
+        "is_st": false,
+        "is_new": false,
+        "last_price": 10.13,
+        "price_change_ratio_pct": 9.9891,
+        "limit_up_time": "10:02",
+        "limit_up_reason": "休闲食品+一品一链+业绩扭亏",
+        "continue_day_text": "首板",
+        "continue_day_cnt": 1,
+        "seal_money": 39924356,
+        "max_seal_money": 161811555,
+        "open_times": null
+      },
+      {
+        "thscode": "000795.SZ",
+        "ticker": "000795",
+        "name": "英洛华",
+        "is_st": false,
+        "is_new": false,
+        "last_price": 9.17,
+        "price_change_ratio_pct": 9.952,
+        "limit_up_time": "10:17",
+        "limit_up_reason": "稀土永磁+磁材扩产+机器人",
+        "continue_day_text": "首板",
+        "continue_day_cnt": 1,
+        "seal_money": 46518493,
+        "max_seal_money": 685896027.74,
+        "open_times": 3
+      }
+    ]
+  },
+  "limit_down_pool": {
+    "total": 27,
+    "watchlist_hits": [],
+    "sample": [
+      {
+        "thscode": "002045.SZ",
+        "ticker": "002045",
+        "name": "国光电器",
+        "last_price": 13.33,
+        "price_change_ratio_pct": -9.9932,
+        "first_limit_time": "15:00",
+        "last_limit_time": "15:00",
+        "turnover_ratio_pct": 38.2622
+      },
+      {
+        "thscode": "600797.SH",
+        "ticker": "600797",
+        "name": "浙大网新",
+        "last_price": 8.51,
+        "price_change_ratio_pct": -9.9471,
+        "first_limit_time": "10:38",
+        "last_limit_time": "14:55",
+        "turnover_ratio_pct": 30.4415
+      },
+      {
+        "thscode": "000521.SZ",
+        "ticker": "000521",
+        "name": "长虹美菱",
+        "last_price": 4.81,
+        "price_change_ratio_pct": -9.9251,
+        "first_limit_time": "14:52",
+        "last_limit_time": "14:54",
+        "turnover_ratio_pct": 15.3535
+      },
+      {
+        "thscode": "002017.SZ",
+        "ticker": "002017",
+        "name": "东信和平",
+        "last_price": 17.25,
+        "price_change_ratio_pct": -10.0156,
+        "first_limit_time": "09:35",
+        "last_limit_time": "14:53",
+        "turnover_ratio_pct": 12.5099
+      },
+      {
+        "thscode": "000721.SZ",
+        "ticker": "000721",
+        "name": "西安饮食",
+        "last_price": 9.75,
+        "price_change_ratio_pct": -9.9723,
+        "first_limit_time": "14:26",
+        "last_limit_time": "14:52",
+        "turnover_ratio_pct": 32.0045
+      },
+      {
+        "thscode": "603030.SH",
+        "ticker": "603030",
+        "name": "全筑股份",
+        "last_price": 1.89,
+        "price_change_ratio_pct": -10,
+        "first_limit_time": "14:49",
+        "last_limit_time": "14:49",
+        "turnover_ratio_pct": 14.1646
+      },
+      {
+        "thscode": "600376.SH",
+        "ticker": "600376",
+        "name": "首开股份",
+        "last_price": 3.25,
+        "price_change_ratio_pct": -9.9723,
+        "first_limit_time": "09:35",
+        "last_limit_time": "14:12",
+        "turnover_ratio_pct": 14.1617
+      },
+      {
+        "thscode": "603232.SH",
+        "ticker": "603232",
+        "name": "格尔软件",
+        "last_price": 20.71,
+        "price_change_ratio_pct": -9.9957,
+        "first_limit_time": "10:21",
+        "last_limit_time": "13:53",
+        "turnover_ratio_pct": 23.8719
+      },
+      {
+        "thscode": "000818.SZ",
+        "ticker": "000818",
+        "name": "航锦科技",
+        "last_price": 11.19,
+        "price_change_ratio_pct": -9.9759,
+        "first_limit_time": "09:34",
+        "last_limit_time": "13:45",
+        "turnover_ratio_pct": 10.5466
+      },
+      {
+        "thscode": "002364.SZ",
+        "ticker": "002364",
+        "name": "中恒电气",
+        "last_price": 24.92,
+        "price_change_ratio_pct": -10.0036,
+        "first_limit_time": "11:29",
+        "last_limit_time": "13:29",
+        "turnover_ratio_pct": 10.9973
+      }
+    ]
+  },
+  "anomalies": [
+    {
+      "thscode": "600410.SH",
+      "stock_name": "华胜天成",
+      "tag_name": "大跌",
+      "keyword_list": [
+        "此前涨幅较大",
+        "业绩亏损",
+        "换手率较高"
+      ],
+      "analysis_content": "1、据2026年12月3日公告，公司提示股价可能存在短期涨幅较大后快速下跌的风险，此前20个交易日累计上涨26.13%。\n2、据2026年10月30日三季报，公司前三季度归母净利润-2.59亿元，同比止盈转亏。\n3、据2026年12月16日公告，公司12月15日股票换手率为36.29%，远高于同行业。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
+      "source": "fuyao"
+    },
+    {
+      "thscode": "000158.SZ",
+      "stock_name": "常山北明",
+      "tag_name": "大跌",
+      "keyword_list": [
+        "华为昇腾",
+        "算力",
+        "词元工厂"
+      ],
+      "analysis_content": "1、据2026年8月29日半年度报告，公司是华为核心战略合作伙伴，共建鲲鹏、昇腾AI产业生态，累计形成百余项联合解决方案。\n2、据2026年8月29日半年度报告，子公司北明软件为华为多产品钻石级经销商、华为云核心级解决方案提供商，围绕智慧城市、金融、能源等领域联合打造行业方案。\n3、据2026年8月21日互动易，常山云数据中心已开展算力业务，对外提供人工智能大模型算力服务，成为石家庄市首家“词元工厂”。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
+      "source": "fuyao"
+    },
+    {
+      "thscode": "002268.SZ",
+      "stock_name": "电科网安",
+      "tag_name": "大跌",
+      "keyword_list": [
+        "抗量子密码业务尚未产生收入",
+        "此前涨幅较大",
+        "网络安全板块下跌"
+      ],
+      "analysis_content": "1、据2026年12月22日股票交易异常波动公告，公司注意到近期抗量子密码相关媒体报道引发大量关注，国内抗量子算法标准尚未正式发布，公司抗量子密码领域新业务均尚在布局、培育期，目前尚未产生业务收入。\n2、据同花顺iFinD数据，公司此前5个交易日累计上涨15.24%，此前20个交易日累计上涨149.37%。\n3、据同花顺iFinD数据，截至12月22日11时28分，网络安全板块涨跌幅为-3.76%，板块内近53只个股跌超5%，电科网安下跌7.62%。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
+      "source": "fuyao"
+    },
+    {
+      "thscode": "300502.SZ",
+      "stock_name": "新易盛",
+      "tag_name": "大跌",
+      "keyword_list": [
+        "CPO板块下跌",
+        "芯片板块下跌"
+      ],
+      "analysis_content": "1、据同花顺iFinD数据，截至12月22日13时0分，共封装光学CPO板块涨跌幅为-3.04%，新易盛下跌6.11%，板块内近55只个股跌超5%。\n2、据同花顺iFinD数据，新易盛此前5个交易日累计上涨6.35%。\n3、据同花顺iFinD数据，截至12月22日13时0分，芯片概念板块涨跌幅为-2.36%，板块内近100只个股跌超5%。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
+      "source": "fuyao"
+    },
+    {
+      "thscode": "688825.SH",
+      "stock_name": "长鑫科技",
+      "tag_name": "大跌",
+      "keyword_list": [
+        "存储芯片板块下跌",
+        "半导体板块下跌"
+      ],
+      "analysis_content": "1、据同花顺iFinD数据，截至12月22日13时3分，存储芯片板块涨跌幅为-3.35%，半导体板块涨跌幅为-3.17%，长鑫科技下跌3.51%，板块内近37只个股跌超5%。\n2、据同花顺iFinD数据，长鑫科技此前20个交易日累计上涨12.81%。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
+      "source": "fuyao"
+    },
+    {
+      "thscode": "300394.SZ",
+      "stock_name": "天孚通信",
+      "tag_name": "大跌",
+      "keyword_list": [
+        "CPO板块下跌",
+        "股份回购完成"
+      ],
+      "analysis_content": "1、据同花顺iFinD数据，截至12月22日13时4分，共封装光学CPO板块涨跌幅为-3.67%，天孚通信下跌6.05%，板块内近68只个股跌超5%。\n2、据同花顺iFinD数据，天孚通信此前20个交易日累计上涨31.17%，此前5个交易日累计上涨8.09%。\n3、据2026年12月15日公告，公司回购方案实施完毕，累计回购119.5万股、占总股本0.11%，支付金额1.498亿元，回购股份全部用于注销并减少注册资本。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
+      "source": "fuyao"
+    },
+    {
+      "thscode": "688498.SH",
+      "stock_name": "源杰科技",
+      "tag_name": "大跌",
+      "keyword_list": [
+        "CPO板块下跌",
+        "半导体板块下跌",
+        "此前涨幅较大"
+      ],
+      "analysis_content": "1、据同花顺iFinD数据，截至12月22日13时4分，共封装光学CPO板块涨跌幅为-3.67%，源杰科技下跌7.01%，板块内近70只个股跌超5%。\n2、据同花顺iFinD数据，截至12月22日13时4分，半导体板块涨跌幅为-3.22%，电科芯片触及跌停，安路科技、大唐电信、微导纳米等跟跌，板块内近30只个股跌超5%。\n3、据同花顺iFinD数据，源杰科技此前5个交易日累计上涨9.18%，此前20个交易日累计上涨29.13%。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
+      "source": "fuyao"
+    },
+    {
+      "thscode": "300308.SZ",
+      "stock_name": "中际旭创",
+      "tag_name": "大跌",
+      "keyword_list": [
+        "CPO板块下跌",
+        "美国芯片出口管制法案"
+      ],
+      "analysis_content": "1、据同花顺iFinD数据，截至12月22日13时6分，共封装光学CPO板块涨跌幅为-3.95%，中际旭创下跌6.06%，板块内近80只个股跌超5%，公司跟随板块走弱。\n2、据财闻，12月22日美国众议院以331票全票通过一项全面的芯片出口管制法案，该法案已送交美国总统，白宫尚未立即回应是否计划签署。\n3、据同花顺iFinD数据，中际旭创此前5个交易日累计上涨6.44%。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
+      "source": "fuyao"
+    },
+    {
+      "thscode": "002463.SZ",
+      "stock_name": "沪电股份",
+      "tag_name": "大跌",
+      "keyword_list": [
+        "元件板块下跌",
+        "芯片概念板块下跌",
+        "算力硬件股走弱"
+      ],
+      "analysis_content": "1、据同花顺iFinD数据，截至12月22日13时7分，元件板块涨跌幅为-4.40%，沪电股份下跌6.03%，深南电路大跌8.39%，板块内近29只个股跌超5%。\n2、据同花顺iFinD数据，截至12月22日13时7分，芯片概念板块涨跌幅为-3.08%，板块内近100只个股跌超5%。\n3、据同花顺快讯，12月22日午后算力硬件股全线走弱，联讯仪器、深南电路跌超8%，罗博特科、长飞光纤、新易盛、中际旭创纷纷走低。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
+      "source": "fuyao"
+    },
+    {
+      "thscode": "002384.SZ",
+      "stock_name": "东山精密",
+      "tag_name": "大跌",
+      "keyword_list": [
+        "元件板块下跌",
+        "算力硬件股走弱"
+      ],
+      "analysis_content": "1、据同花顺iFinD数据，截至12月22日13时11分，元件板块涨跌幅为-4.37%，东山精密下跌5.98%，深南电路大跌8.24%，板块内近28只个股跌超5%。\n2、据同花顺快讯，12月22日午后算力硬件股全线走弱，联讯仪器、深南电路跌超8%，罗博特科、长飞光纤、新易盛、中际旭创纷纷走低。\n3、据同花顺iFinD数据，东山精密此前5个交易日累计上涨6.63%。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
+      "source": "fuyao"
+    }
+  ],
+  "announcements": [
+    {
+      "kind": "announcement",
+      "code": "300308",
+      "name": "中际旭创",
+      "thscode": "300308.SZ",
+      "date": "2026-12-22",
+      "title": "中际旭创：H股公告（翌日披露报表）",
+      "snippet": "| 第二章节 | | | | | | | 1. 股份分类 | 普通股 | 股份类别 | A | 于香港联交所上市 | 否 | | 证券代号 (如上市) | 300308 | 说明 | A 股 (深圳证券交易所上市) | | | | A. 购回报告 | | | | | | | 交易日 | 购回股份数目 | 购回方式 (注1) | 每股购回价或每股最高购回价 (元) | 每股最低购回价 (元) | 付…",
+      "content": "| 第二章节 |  |  |  |  |  |\n| 1. 股份分类 | 普通股 | 股份类别 | A | 于香港联交所上市 | 否 |\n| 证券代号 (如上市) | 300308 | 说明 | A 股 (深圳证券交易所上市) |  |  |\n| A. 购回报告 |  |  |  |  |  |\n| 交易日 | 购回股份数目 | 购回方式 (注1) | 每股购回价或每股最高购回价 (元) | 每股最低购回价 (元) | 付出的价格总额 (元) |\n| 1). 2026年12月21日 | 67,300 | 于其他证券交易所进行 深圳证券交易所 | RMB 446.89 | RMB 444.67 | RMB 29,970,833.46 |\n| 合共购回股份总数 67,300 合共付出的价格总额 (元) RMB 29,970,833.46 购回股份（拟注销）数目 购回股份（拟持作库存股份）数目 67,300 B. 在本交易所作主要上市的发行人的其他资料 1). 购回授权的决议获通过的日期 2). 发行人可根据购回授权购回股份的总数 3). 根据购回授权在本交易所或其他证券交易所购回股份的数目 (a) % 4). 占购回授权的决议获通过当日的已发行股份（不包括库存股份）数目的百分比 (a) x 100 / 购回授权的决议获通过当日的已发行股份（不包括库存股份）数目 5). 在A部所述的股份购回后再进行任何新股发行或库存股份再出售或转让所适用的暂止期 (注 2) 截至 |  |  |  |  |  |\n......以上仅为正文内容节选\n",
+      "source": "iFinD MCP · search_notice"
+    },
+    {
+      "kind": "announcement",
+      "code": "300394",
+      "name": "天孚通信",
+      "thscode": "300394.SZ",
+      "date": "2026-12-22",
+      "title": "天孚通信：回购股份注销完成暨股份变动公告",
+      "snippet": "| 股份性质 | 本次回购股份注销前 | 本次回购股份注销后 | | | | 数量（股） | 比例 | 数量（股） | 比例 | | | 一、有限售条件流通股 | 2,437,044 | 0.22% | 2,437,044 | 0.22% | | 董事/高管锁定股 | 2,437,044 | 0.22% | 2,437,044 | 0.22% | | 二、无限售条件流通股 | 1,088,388,…",
+      "content": "| 股份性质 | 本次回购股份注销前 | 本次回购股份注销后 |  |  | \n| 数量（股） | 比例 | 数量（股） | 比例 |  | \n| 一、有限售条件流通股 | 2,437,044 | 0.22% | 2,437,044 | 0.22% | \n| 董事/高管锁定股 | 2,437,044 | 0.22% | 2,437,044 | 0.22% | \n| 二、无限售条件流通股 | 1,088,388,049 | 99.78% | 1,087,193,049 | 99.78% | \n| 三、总股本 | 1,090,825,093 | 100% | 1,089,630,093 | 100% |\n四、后续事项安排\n本次回购的股份注销完成后，公司将根据相关法律法规的规定修改《公司章程》中涉及注册资本、股份总数等相关条款的内容，办理工商变更登记及备案等相关事项，并及时履行信息披露义务。\n五、备查文件\n中国证券登记结算有限责任公司深圳分公司出具的相关证明文件\n特此公告。\n苏州天孚光通信股份有限公司董事会\n2026年12月22日\n......以上仅为正文内容节选\n",
+      "source": "iFinD MCP · search_notice"
+    },
+    {
+      "kind": "announcement",
+      "code": "002268",
+      "name": "电科网安",
+      "thscode": "002268.SZ",
+      "date": "2026-12-22",
+      "title": "电科网安：股票交易异常波动公告",
+      "snippet": "4、如果公司不能准确及时地预测和把握密码技术的发展趋势，或研发速度不能满足行业技术更新需求，则可能会面临技术升级迭代不及时的风险，进而对公司的竞争能力和持续发展产生不利影响。 5、公司未来经营业绩受到行业周期、市场波动、下游市场需求变化、公司新产品的研发和推广不及预期、公司研发投入加大等影响，如公司未能采取有效措施及时应对上述变化，公司将面临经营业绩波动的风险。 6、经公司自查并对控股股东和实际控…",
+      "content": "4、如果公司不能准确及时地预测和把握密码技术的发展趋势，或研发速度不能满足行业技术更新需求，则可能会面临技术升级迭代不及时的风险，进而对公司的竞争能力和持续发展产生不利影响。\n5、公司未来经营业绩受到行业周期、市场波动、下游市场需求变化、公司新产品的研发和推广不及预期、公司研发投入加大等影响，如公司未能采取有效措施及时应对上述变化，公司将面临经营业绩波动的风险。\n6、经公司自查并对控股股东和实际控制人有关事项进行书面核查，截至本公告披露日，公司、控股股东和实际控制人不存在关于本公司的应披露而未披露的重大事项，或处于筹划阶段的重大事项。\n7、公司郑重提醒广大投资者：《证券时报》《中国证券报》和巨潮资讯网（http://www.cninfo.com.cn）为公司选定的信息披露媒体，公司所有信息均以在上述指定媒体披露的信息为准，请广大投资者理性投资，注意风险。\n8、2026年12月21日，公司股票收盘价为29.65元/股，按当日收盘价计算的最新静态市盈率434.75；根据中证指数有限公司发布的行业数据显示，公司所处行业“软件和信息技术服务业”2026年12月18日的静态市盈率62.49。公司市盈率水平显著高于同行业可比上市公司平均水平。敬请广大投资者理性投资，注意风险。\n......以上仅为正文内容节选\n",
+      "source": "iFinD MCP · search_notice"
+    },
+    {
+      "kind": "announcement",
+      "code": "300750",
+      "name": "宁德时代",
+      "thscode": "300750.SZ",
+      "date": "2026-12-21",
+      "title": "宁德时代：海外监管公告 - 关于2026年A股第二期员工持股计划完成非交易过户的公告",
+      "snippet": "（二）公司于2025年4月7日召开第四届董事会第三次会议，审议通过了《关于回购公司股份方案的议案》，同意公司使用自有或自筹资金以集中竞价交易方式回购公司部分股份，用于实施股权激励计划或员工持股计划，回购的资金总额不低于人民币40亿元（含本数）且不超过人民币80亿元（含本数），回购实施期限为自公司董事会审议通过之日起12个月内。详见公司于2025年4月7日披露在巨潮资讯网（www.cninfo.co…",
+      "content": "（二）公司于2025年4月7日召开第四届董事会第三次会议，审议通过了《关于回购公司股份方案的议案》，同意公司使用自有或自筹资金以集中竞价交易方式回购公司部分股份，用于实施股权激励计划或员工持股计划，回购的资金总额不低于人民币40亿元（含本数）且不超过人民币80亿元（含本数），回购实施期限为自公司董事会审议通过之日起12个月内。详见公司于2025年4月7日披露在巨潮资讯网（www.cninfo.com.cn）的《关于回购公司股份方案的公告暨回购股份报告书》（公告编号：2025-029）。\n2026年4月7日，公司披露了《关于A股股份回购结果暨股份变动的公告》（公告编号：2026-032），截至2026年4月7日，公司通过深圳证券交易所股票交易系统以集中竞价交易方式累计回购公司A股股份15,990,782股，占公司同日A股总股本的0.3628%，最高成交价为317.63元/股，最低成交价为231.50元/股，成交总金额为4,385,504,687.90元（不含交易费用）。本次回购符合相关法律法规的规定和公司既定的回购股份方案的要求。\n......以上仅为正文内容节选\n",
+      "source": "iFinD MCP · search_notice"
+    },
+    {
+      "kind": "announcement",
+      "code": "300750",
+      "name": "宁德时代",
+      "thscode": "300750.SZ",
+      "date": "2026-12-21",
+      "title": "宁德时代：关于2026年A股第二期员工持股计划完成非交易过户的公告",
+      "snippet": "综上所述，本持股计划与公司控股股东、实际控制人、董事、高级管理人员不存在一致行动关系。 四、本持股计划的会计处理 按照《企业会计准则第11号——股份支付》的规定：完成等待期内的服务或达到规定业绩条件才可行权的换取职工服务的以权益结算的股份支付，在等待期内的每个资产负债表日，应当以对可行权权益工具数量的最佳估计为基础，按照权益工具授予日的公允价值， 将当期取得的服务计入相关成本或费用和资本公积。公司…",
+      "content": "综上所述，本持股计划与公司控股股东、实际控制人、董事、高级管理人员不存在一致行动关系。\n四、本持股计划的会计处理\n按照《企业会计准则第11号——股份支付》的规定：完成等待期内的服务或达到规定业绩条件才可行权的换取职工服务的以权益结算的股份支付，在等待期内的每个资产负债表日，应当以对可行权权益工具数量的最佳估计为基础，按照权益工具授予日的公允价值，\n将当期取得的服务计入相关成本或费用和资本公积。公司将依据《企业会计准则第11号——股份支付》的规定进行相应会计处理，本持股计划对公司经营成果的影响最终将以会计师事务所出具的年度审计报告为准。\n公司将持续关注本持股计划的实施进展情况，并按照相关规定及时履行信息披露义务。敬请广大投资者注意投资风险。\n五、备查文件\n中国证券登记结算有限责任公司深圳分公司出具的《证券过户登记确认书》。\n特此公告。\n宁德时代新能源科技股份有限公司董事会\n2026年12月21日\n......以上仅为正文内容节选\n",
+      "source": "iFinD MCP · search_notice"
+    },
+    {
+      "kind": "announcement",
+      "code": "000158",
+      "name": "常山北明",
+      "thscode": "000158.SZ",
+      "date": "2026-12-18",
+      "title": "常山北明：股票交易异常波动公告",
+      "snippet": "2.公司前期披露的信息不存在需要更正、补充之处； 3.公司未发现近期公共传媒报道了可能或已经对本公司股票交易价格产生较大影响的未公开重大信息； 4.经自查和函询，公司、控股股东和实际控制人不存在关于本公司的应披露而未披露的重大事项，也不存在处于筹划阶段的重大事项； 5.经核实，公司控股股东、实际控制人在本公司股票交易异常波动期间未买卖本公司股票。 三、是否存在应披露而未披露信息的说明 经公司董事会…",
+      "content": "2.公司前期披露的信息不存在需要更正、补充之处；\n3.公司未发现近期公共传媒报道了可能或已经对本公司股票交易价格产生较大影响的未公开重大信息；\n4.经自查和函询，公司、控股股东和实际控制人不存在关于本公司的应披露而未披露的重大事项，也不存在处于筹划阶段的重大事项；\n5.经核实，公司控股股东、实际控制人在本公司股票交易异常波动期间未买卖本公司股票。\n三、是否存在应披露而未披露信息的说明\n经公司董事会确认，公司目前没有任何根据《深圳证券交易所股票上市规则》等有关规定应予以披露而未披露的事项或与该事项有关的筹划、商谈、意向、协议等；董事会也未获悉本公司有根据《深圳证券交易所股票上市规则》等有关规定应予以披露而未披露的、对本公司股票交易价格产生较大影响的信息；公司前期披露的信息不存在需要更正、补充之处。\n四、公司认为必要的风险提示\n1.经自查，公司不存在违反信息公平披露的情形。\n2.公司董事会郑重提醒广大投资者：“《证券时报》《证券日报》和巨潮资讯网（http://www.cninfo.com.cn）为公司选定的信息披露媒体，公司所有信息均以在上述媒体披露的信息为准，敬请广大投资者理性投资，注意风险。”特此公告。\n石家庄常山北明科技股份有限公司董事会\n2026年12月18日\n......以上仅为正文内容节选\n",
+      "source": "iFinD MCP · search_notice"
+    },
+    {
+      "kind": "announcement",
+      "code": "300750",
+      "name": "宁德时代",
+      "thscode": "300750.SZ",
+      "date": "2026-12-17",
+      "title": "宁德时代：第四届董事会第二十二次会议决议公告",
+      "snippet": "公司第四届董事会独立董事专门会议审议通过了该议案。 （二）审议通过《关于注销部分已授予尚未行权的股票期权的议案》 鉴于公司2021年股票期权与限制性股票激励计划中部分激励对象存在离职以及第四个行权期届满但股票期权到期未行权等情形，根据公司《2021年股票期权与限制性股票激励计划（草案）》的相关规定，该等激励对象已获授但尚未行权的股票期权应由公司注销，本次共计注销121,445份股票期权。 具体内容…",
+      "content": "公司第四届董事会独立董事专门会议审议通过了该议案。\n（二）审议通过《关于注销部分已授予尚未行权的股票期权的议案》\n鉴于公司2021年股票期权与限制性股票激励计划中部分激励对象存在离职以及第四个行权期届满但股票期权到期未行权等情形，根据公司《2021年股票期权与限制性股票激励计划（草案）》的相关规定，该等激励对象已获授但尚未行权的股票期权应由公司注销，本次共计注销121,445份股票期权。\n具体内容详见公司于深圳证券交易所网站（http://www.szse.cn/）及巨潮资讯网（http://www.cninfo.com.cn）上同日披露的公司《关于注销部分已授予尚未行权的股票期权的公告》。\n表决结果：9票同意，0票反对，0票弃权。\n公司董事会薪酬与考核委员会审议通过了该议案，上海市通力律师事务所出具了法律意见书。\n特此公告。\n宁德时代新能源科技股份有限公司董事会\n2026年12月17日\n......以上仅为正文内容节选\n",
+      "source": "iFinD MCP · search_notice"
+    },
+    {
+      "kind": "announcement",
+      "code": "300750",
+      "name": "宁德时代",
+      "thscode": "300750.SZ",
+      "date": "2026-12-17",
+      "title": "宁德时代：关于参股公司股权重组暨关联交易的公告",
+      "snippet": "单位：万港元 | 财务指标 | 2026年9月30日 | 2025年12月31日 | | 资产总额 | 468,815.82 | 385,124.84 | | 负债总额 | 6.17 | 14.83 | | 净资产 | 468,809.65 | 385,110.01 | | 财务指标 | 2026年1-9月 | 2025年度 | | 营业收入 | 0.00 | 0.00 | | 净利润 | 83,…",
+      "content": "单位：万港元\n| 财务指标 | 2026年9月30日 | 2025年12月31日 | \n| 资产总额 | 468,815.82 | 385,124.84 | \n| 负债总额 | 6.17 | 14.83 | \n| 净资产 | 468,809.65 | 385,110.01 | \n| 财务指标 | 2026年1-9月 | 2025年度 | \n| 营业收入 | 0.00 | 0.00 | \n| 净利润 | 83,699.60 | 249,393.57 |\n注：2025年为经审计财务数据，2026年1-9月为未经审计财务数据。\n3、关联关系\n公司实际控制人、董事长兼总经理曾毓群先生持有香港瑞华100%股权，且担任其董事，符合《深圳证券交易所创业板股票上市规则》第7.2.3条规定的关联关系情形。因此，香港瑞华为公司关联法人。\n4、信用情况\n截至本公告披露日，经查询中国执行信息公开网，香港瑞华未被列为失信被执行人，其具有相应履约能力。\n三、关联交易标的基本情况\n本次股权重组所涉及的标的主要为公司间接持有的AutoFlight及峰飞股份股权。AutoFlight基本情况详见第二部分“关联方基本情况”，峰飞股份基本情况如下：\n......以上仅为正文内容节选\n",
+      "source": "iFinD MCP · search_notice"
+    },
+    {
+      "kind": "announcement",
+      "code": "688256",
+      "name": "寒武纪",
+      "thscode": "688256.SH",
+      "date": "2026-12-17",
+      "title": "关于国金证券股份有限公司对科创板股票寒武纪开展做市交易业务的公告",
+      "snippet": "关于国金证券股份有限公司对科创板股票寒武纪开展做市交易业务的公告 2026-12-17 上证公告（科创做市）〔2026〕177号 根据《上海证券交易所科创板股票做市交易业务实施细则》相关规定，经国金证券股份有限公司备案申请，自2026年12月18日起，国金证券股份有限公司对科创板股票寒武纪（股票代码：688256）开展做市交易业务。 特此公告。 上海证券交易所 2026年12月17日",
+      "content": "关于国金证券股份有限公司对科创板股票寒武纪开展做市交易业务的公告\n2026-12-17\n上证公告（科创做市）〔2026〕177号\n根据《上海证券交易所科创板股票做市交易业务实施细则》相关规定，经国金证券股份有限公司备案申请，自2026年12月18日起，国金证券股份有限公司对科创板股票寒武纪（股票代码：688256）开展做市交易业务。\n特此公告。\n上海证券交易所\n2026年12月17日",
+      "source": "iFinD MCP · search_notice"
+    },
+    {
+      "kind": "announcement",
+      "code": "688498",
+      "name": "源杰科技",
+      "thscode": "688498.SH",
+      "date": "2026-12-17",
+      "title": "源杰科技：陕西源杰半导体科技股份有限公司关于2025年限制性股票激励计划首次授予部分第一个归属期归属结果暨股票上市公告",
+      "snippet": "（六）2026年10月30日，公司召开第二届董事会第三十四次会议，审议通过了《关于调整2025年限制性股票激励计划授予价格及作废2024年、2025年限制性股票激励计划部分限制性股票的议案》《关于2024年限制性股票激励计划首次授予部分第二个归属期、2025年限制性股票激励计划首次授予部分第一个归属期符合归属条件的议案》。上述议案已经公司董事会薪酬与考核委员会审议通过，并对2025年激励计划首次授…",
+      "content": "（六）2026年10月30日，公司召开第二届董事会第三十四次会议，审议通过了《关于调整2025年限制性股票激励计划授予价格及作废2024年、2025年限制性股票激励计划部分限制性股票的议案》《关于2024年限制性股票激励计划首次授予部分第二个归属期、2025年限制性股票激励计划首次授予部分第一个归属期符合归属条件的议案》。上述议案已经公司董事会薪酬与考核委员会审议通过，并对2025年激励计划首次授予部分第一个归属期激励对象名单进行了核实并发表核查意见。具体详见公司于2026年10月31日在上海证券交易所网站（www.sse.com.cn）披露的《陕西源杰半导体科技股份有限公司关于调整2025年限制性股票激励计划授予价格及作废2024年、2025年限制性股票激励计划部分限制性股票的公告》（公告编号：2026-059）、《陕西源杰半导体科技股份有限公司关于2024年限制性股票激励计划首次授予部分第二个归属期、2025年限制性股票激励计划首次授予部分第一个归属期符合归属条件的公告》（公告编号：2026-060）。\n......以上仅为正文内容节选\n",
+      "source": "iFinD MCP · search_notice"
+    },
+    {
+      "kind": "announcement",
+      "code": "002463",
+      "name": "沪电股份",
+      "thscode": "002463.SZ",
+      "date": "2026-12-17",
+      "title": "沪电股份：投资者活动关系记录表",
+      "snippet": "证券代码：002463 证券简称：沪电股份 沪士电子股份有限公司投资者活动记录表 编号：2026-1216-052 | 投资者关系活动类别 | 特定对象调研□分析师会议□媒体采访 □业绩说明会 □新闻发布会 □路演活动 □现场参观 □电话会议 □其他： | | 参与单位名称 | 花旗、Franklin Templeton Investments（参会者已签署书面调研承诺函，在交流活动中，我公司严…",
+      "content": "证券代码：002463\n证券简称：沪电股份\n沪士电子股份有限公司投资者活动记录表\n编号：2026-1216-052\n| 投资者关系活动类别 | 特定对象调研□分析师会议□媒体采访 □业绩说明会 □新闻发布会 □路演活动 □现场参观 □电话会议 □其他： |\n| 参与单位名称 | 花旗、Franklin Templeton Investments（参会者已签署书面调研承诺函，在交流活动中，我公司严格遵守相关规定，保证信息披露真实、准确、及时、公平，没有发生未公开重大信息泄露等情况。下文会议纪要中的内容不代表公司对未来的盈利预测和业绩指引，请投资者注意投资风险并谨慎投资。） |\n| 时间 | 2026年12月16日14:30-15:40 |\n| 地点 | 公司会议室 |\n| 形式 | 实地调研 |\n| 公司接待人员姓名 | 李明贵、王术梅 |\n| 投资者关系活动主要内容介绍 | 近期资本市场行情波动比较大，基于对公司长期价值的认可和对公司未来发展的坚定信心，并结合公司经营状况、主营业务发展前景、财务状况等因素，公司董事会决议通过集中竞价交易方式回购部分公司股份，本次回购的资金总额不低于人民币5亿元（含）且不超过人民币10亿元（含），同时公司实际控制人拟增持金额为不低于人民币2,000万元（含）且不超过人民币3,000万元（含）。 一、2026年前三季度公司经营业绩 公司已披露2026年第三季度报告，受益于高速交换机、AI服务器、高性能计算及智能汽车等应用领域的结构性需求，叠加公司产品结构的持续优化，2026年前三季度公司营业收入和净利润较上年同期均有较快增长，前三季度公司营业收入约232.25亿元，比上年同期增长约71.88%；净利润约56.22亿元，比上年同期增长约106.87%。同时，泰国子公司已从产能爬坡期逐步迈入规模化运营期，2026年前三季度实现扭亏为盈。 二、数据通讯市场情况 2026年公司数据通讯应用领域PCB持续成长，产品结构的持续优化，高速网络交换机及其配套路由器依然是公司增长最强劲的应用领域。公司持续深耕数据通讯领域底层基础技术攻关，重点围绕超高层堆栈架构、新材料、高密度互连技术等方向开展前置研究，以增强技术储备的广度与深度，应对信号完整性、电源完整性、长期可靠性等方面的技术挑战。并与国内外多家生态伙伴深度协同，前瞻预研下一代平台技术。在算力产品领域，公司围绕各类超节点架构，统筹推进计算、交换、互连方向核心技术攻关及产品落地，适配224Gbps传输速率的核心产品已实现小批量供货，并启动支持448Gbps传输速率的产品预研；在高速网络交换机方面，应用于1.6T交换机的产品已实现批量出货，并推进3.2T交换机配套的产品预研。 当前市场对AI硬件需求增速节奏放缓的担忧可以理解，但中长期来看，AI硬件技术持续迭代、代际升级与效率提升的趋势不可逆转，随着各类新应用场景落地，基础设施建设的需求仍将持续释放。其余因素多为阶段性影响，相信供应链与产业界能够应对并持续理顺。公司深知，唯有技术突破才能跨越周期。公司深度锁定客户技术演进规划，努力将前沿技术的不确定性转化为可控的工程化实践，将研发端的技术前瞻性与制造端的大规模量产能力深度耦合，将优势资源倾斜于数据通讯应用领域高阶硬件所需的高附加值核心PCB产品，凭借卓越的创新能力、稳定可靠的品质口碑、国内和泰国的产能协同，与头部客户群体构筑深度的价值共同体，以期在激烈的市场重构中持续提升竞争力，在复杂多变的市场环境中锚定确定性，以求可持续高质量发展。 三、全面统筹并稳步推进国内外产能的有序扩张与前瞻布局 公司整体产能持续保持高位运行，订单需求充沛，营收与盈利已连续多个季度创下历史新高，公司基本面持续向好，各项业务稳步推进，发展动能持续积蓄。 公司正有序推进资本开支，以匹配下游需求结构性增长，在各生产基地持续推进针对性技改，提升现有产能效率与技术能力；并统筹规划多个新建项目，通过分阶段、节奏化的“升级式”扩容，动态抢抓行业结构性增长机遇。公司旨在通过产能与技术规格的双重跃升，精准响应全球客户对高阶硬件性能跃迁的核心诉求，深度锚定数据通讯领域客户在人工智能、高速数据中心及网络基 |\n......以上仅为正文内容节选\n",
+      "source": "iFinD MCP · search_notice"
+    },
+    {
+      "kind": "announcement",
+      "code": "300394",
+      "name": "天孚通信",
+      "thscode": "300394.SZ",
+      "date": "2026-12-16",
+      "title": "天孚通信：投资者关系活动记录表",
+      "snippet": "| 投资者关系活动类别 | □特定对象调研□媒体采访 □分析师会议 □业绩说明会 □新闻发布会 □路演活动 现场参观□其他 | | 参与单位名称（排名不分先后） | Aberdeen、Allianz、Temasek、花旗 | | 时间 | 2026年12月16日9:30-10:30 | | | 备购置及智能制造体系建设，预计资本开支金额会显著增加。 公司将结合市场需求、客户订单、项目建设进度及产…",
+      "content": "| 投资者关系活动类别 | □特定对象调研□媒体采访 □分析师会议 □业绩说明会 □新闻发布会 □路演活动 现场参观□其他 |\n| 参与单位名称（排名不分先后） | Aberdeen、Allianz、Temasek、花旗 |\n| 时间 | 2026年12月16日9:30-10:30 |\n|  | 备购置及智能制造体系建设，预计资本开支金额会显著增加。 公司将结合市场需求、客户订单、项目建设进度及产能利用情况，合理安排资本开支节奏，持续提升产能保障和交付能力。 6.问：公司CPO配套产品的出货预期情况如何？ 答：公司CPO配套产品已进入批量交付阶段，客户需求较为明确，公司正在加紧扩产。公司将持续跟踪终端客户的需求，积极配合客户项目进度，做好产品交付和产能准备。 7.问：公司如何看待近期市值及股价波动？ 答：公司股价受资本市场整体走势、行业发展情况、市场情绪及投资者预期等多重因素影响。公司始终重视市值管理工作，坚持以提升经营质量和内在价值为基础，通过持续做好主营业务、加强技术创新、提升产品竞争力和运营效率，夯实公司长期发展的基础。同时，公司持续完善信息披露，加强与资本市场的沟通交流，增进投资者对公司经营情况及发展战略的了解，并依法合规开展投资者关系管理、股份回购等工作。 |\n......以上仅为正文内容节选\n",
+      "source": "iFinD MCP · search_notice"
+    },
+    {
+      "kind": "announcement",
+      "code": "600410",
+      "name": "华胜天成",
+      "thscode": "600410.SH",
+      "date": "2026-12-16",
+      "title": "华胜天成：股票交易异常波动公告",
+      "snippet": "1.经自查，公司目前生产经营活动正常，主营业务未发生重大变化，公司主要从事IT系统解决方案、数字化基础设施、数字化应用等业务。市场环境没有发生重大调整，生产成本和销售等情况没有出现大幅波动，内部生产经营秩序正常。 2.经公司自查，并向公司主要股东王维航先生征询确认，其本人及其控制的公司未筹划涉及公司的重大资产重组、股份发行、重大交易类事项、业务重组、股份回购、股权激励、破产重整、重大业务合作、引进…",
+      "content": "1.经自查，公司目前生产经营活动正常，主营业务未发生重大变化，公司主要从事IT系统解决方案、数字化基础设施、数字化应用等业务。市场环境没有发生重大调整，生产成本和销售等情况没有出现大幅波动，内部生产经营秩序正常。\n2.经公司自查，并向公司主要股东王维航先生征询确认，其本人及其控制的公司未筹划涉及公司的重大资产重组、股份发行、重大交易类事项、业务重组、股份回购、股权激励、破产重整、重大业务合作、引进战略投资者等重大事项。公司不存在应披露而未披露的重大信息，包括但不限于重大资产重组、发行股份、上市公司收购、债务重组、业务重组、资产剥离和资产注入等重大事项。\n3.公司未发现对公司股票交易价格可能产生重大影响的媒体报道、市场传闻或热点概念。\n4．经公司核实，未发现公司董事、高级管理人员在公司股票异常波动期间买卖公司股票的情形；除公司已披露的事项外，未发现其他可能对公司股价产生较大影响的重大事件。\n三、董事会声明\n公司董事会确认，除已按规定披露的事项外，公司没有任何根据《上海证券交易所股票上市规则》等有关规定应披露而未披露的事项或与该等事项有关的筹划、商谈、意向、协议等，董事会也未获悉根据《上海证券交易所股票上市规则》等有关规定应披露而未披露的、对本公司股票及其衍生品种交易价格可能产生较大影响的信息。公司前期披露的信息不存在需要更正、补充之处。\n......以上仅为正文内容节选\n",
+      "source": "iFinD MCP · search_notice"
+    },
+    {
+      "kind": "announcement",
+      "code": "688498",
+      "name": "源杰科技",
+      "thscode": "688498.SH",
+      "date": "2026-12-16",
+      "title": "源杰科技：陕西源杰半导体科技股份有限公司2026年第四次临时股东会会议资料",
+      "snippet": "任期自公司股东会审议通过之日起至第二届董事会任期届满之日止。 同时，为进一步激励独立董事勤勉尽责地工作，促进公司效益增长和可持续发展，根据相关规定并综合考虑公司的实际情况及行业、地区的薪酬水平，拟定独立董事阮添士先生的津贴为18万元人民币/年（税前金额），按季度发放，自股东会审议通过之日起生效，至新的薪酬方案审议通过之日止。因换届、改选、任期内辞职等原因离任的，其津贴按实际任期计算并予以发放。 本…",
+      "content": "任期自公司股东会审议通过之日起至第二届董事会任期届满之日止。\n同时，为进一步激励独立董事勤勉尽责地工作，促进公司效益增长和可持续发展，根据相关规定并综合考虑公司的实际情况及行业、地区的薪酬水平，拟定独立董事阮添士先生的津贴为18万元人民币/年（税前金额），按季度发放，自股东会审议通过之日起生效，至新的薪酬方案审议通过之日止。因换届、改选、任期内辞职等原因离任的，其津贴按实际任期计算并予以发放。\n本议案已经公司第二届董事会第三十六次会议审议通过。具体内容及阮添士先生简历详见公司于2026年12月8日在上海证券交易所网站（www.sse.com.cn）披露的《陕西源杰半导体科技股份有限公司关于部分独立董事任期即将届满离任暨补选第二届董事会独立董事及调整董事会专门委员会委员的公告》（公告编号：2026-066）。\n现将此议案提交股东会，请予以审议。\n陕西源杰半导体科技股份有限公司董事会\n2026年12月24日\n......以上仅为正文内容节选\n",
+      "source": "iFinD MCP · search_notice"
+    },
+    {
+      "kind": "announcement",
+      "code": "688498",
+      "name": "源杰科技",
+      "thscode": "688498.SH",
+      "date": "2026-12-16",
+      "title": "源杰科技：陕西源杰半导体科技股份有限公司关于签订日常经营重大订单的公告",
+      "snippet": "6、违约责任：执行过程中对于未按要求、交付/延迟发货等违约责任和赔偿方面作出了明确的规定。 四、订单履行对上市公司的影响 1、本次交易属于公司签订日常经营销售订单行为。若订单顺利实施，预计将会对公司经营业绩有积极影响。公司将根据具体订单的相关规定以及公司收入确认原则在相应的会计期间确认收入（最终以经会计师事务所审计的数据为准）。 2、本订单的履行对公司业务的独立性不构成影响，不会因履行本订单而对订…",
+      "content": "6、违约责任：执行过程中对于未按要求、交付/延迟发货等违约责任和赔偿方面作出了明确的规定。\n四、订单履行对上市公司的影响\n1、本次交易属于公司签订日常经营销售订单行为。若订单顺利实施，预计将会对公司经营业绩有积极影响。公司将根据具体订单的相关规定以及公司收入确认原则在相应的会计期间确认收入（最终以经会计师事务所审计的数据为准）。\n2、本订单的履行对公司业务的独立性不构成影响，不会因履行本订单而对订单对方形成依赖。\n五、订单履行的风险分析\n1、订单双方均具有良好的履约能力，但在订单履行期间，可能存在订单变更、中止、终止或不可抗力等风险，导致订单无法如期或全面履行。\n2、订单中部分产品型号可能会视情况进行调整，进而存在交付延迟、订单金额变化及履约不确定性等风险。\n3、订单交付及收入确认节奏、交付完成的时间，将受到公司产能爬坡情况影响，可能存在产能增长不及预期，进而影响订单交付、收入确认的风险。\n公司将持续跟进订单执行情况并及时履行信息披露义务，敬请广大投资者理性投资，注意投资风险。\n特此公告。\n陕西源杰半导体科技股份有限公司董事会\n2026年12月16日\n......以上仅为正文内容节选\n",
+      "source": "iFinD MCP · search_notice"
+    },
+    {
+      "kind": "announcement",
+      "code": "688825",
+      "name": "长鑫科技",
+      "thscode": "688825.SH",
+      "date": "2026-12-16",
+      "title": "长鑫科技：关于以集中竞价交易方式回购公司股份的回购报告书",
+      "snippet": "（九）本次回购股份对公司日常经营、财务、研发、盈利能力、债务履行能力、未来发展及维持上市地位等可能产生的影响的分析 截至2026年9月30日，公司总资产约为人民币6,725.35亿元，归属于上市公司股东的净资产约为人民币2,568.76亿元，货币资金总额为人民币2,851.65亿元（以上财务数据未经审计）。按2026年9月30日的财务数据测算，回购资金上限50亿元约占公司总资产的0.74%，约占归…",
+      "content": "（九）本次回购股份对公司日常经营、财务、研发、盈利能力、债务履行能力、未来发展及维持上市地位等可能产生的影响的分析\n截至2026年9月30日，公司总资产约为人民币6,725.35亿元，归属于上市公司股东的净资产约为人民币2,568.76亿元，货币资金总额为人民币2,851.65亿元（以上财务数据未经审计）。按2026年9月30日的财务数据测算，回购资金上限50亿元约占公司总资产的0.74%，约占归属于上市公司股东净资产的1.95%，约占货币资金总额的1.75%。根据公司目前经营、财务及未来发展规划，公司认为本次股份回购不会对公司经营活动、盈利能力、财务状况、研发、债务履行能力和未来发展产生重大影响。\n本次股份回购完成后，不会导致公司控制权发生变化。回购后公司股权分布情况符合公司上市的条件，不会影响公司的上市地位。\n（十）上市公司董事、高级管理人员、第一大股东、回购提议人在董事会做出回购股份决议前6个月内是否买卖本公司股份，是否与本次回购方案存在利益冲突、是否存在内幕交易及市场操纵，及其在回购期间是否存在增减持计划的情况说明\n......以上仅为正文内容节选\n",
+      "source": "iFinD MCP · search_notice"
+    },
+    {
+      "kind": "announcement",
+      "code": "688825",
+      "name": "长鑫科技",
+      "thscode": "688825.SH",
+      "date": "2026-12-16",
+      "title": "长鑫科技：关于回购股份部分用于注销并减少注册资本暨通知债权人的公告",
+      "snippet": "证券代码：688825 证券简称：长鑫科技 公告编号：2026-029 长鑫科技集团股份有限公司 关于回购股份部分用于注销并减少注册资本暨通知债权人的公告 本公司董事会及全体董事保证本公告内容不存在任何虚假记载、误导性陈述或者重大遗漏，并对其内容的真实性、准确性和完整性依法承担法律责任。 一、通知债权人的原因 长鑫科技集团股份有限公司（以下简称“公司”）于2026年11月19日召开第二届董事会第九…",
+      "content": "证券代码：688825\n证券简称：长鑫科技\n公告编号：2026-029\n长鑫科技集团股份有限公司\n关于回购股份部分用于注销并减少注册资本暨通知债权人的公告\n本公司董事会及全体董事保证本公告内容不存在任何虚假记载、误导性陈述或者重大遗漏，并对其内容的真实性、准确性和完整性依法承担法律责任。\n一、通知债权人的原因\n长鑫科技集团股份有限公司（以下简称“公司”）于2026年11月19日召开第二届董事会第九次会议，于2026年12月9日召开2026年第三次临时股东会，审议通过了《关于调整以集中竞价交易方式回购公司股份方案的议案》，同意公司以集中竞价交易方式回购公司股份，回购金额不低于人民币25亿元（含），不超过人民币50亿元（含），本次股份回购拟用于股权激励/员工持股计划、注销并减少注册资本及为维护公司价值及股东权益。其中，用于股权激励或员工持股计划的回购金额不低于人民币50,000万元（含），不超过人民币100,000万元（含）；用于注销并减少注册资本的回购金额不低于人民币50,000万元（含），不超过人民币100,000万元（含）；用于维护公司价值及股东权益的回购金额不低于人民币150,000万元（含），不超过人民币300,000万元（含），该部分回购股份将在回购完成之后予以注销并减少注册资本。\n......以上仅为正文内容节选\n",
+      "source": "iFinD MCP · search_notice"
+    },
+    {
+      "kind": "announcement",
+      "code": "002463",
+      "name": "沪电股份",
+      "thscode": "002463.SZ",
+      "date": "2026-12-16",
+      "title": "沪电股份：投资者活动关系记录表",
+      "snippet": "证券代码：002463 证券简称：沪电股份 沪士电子股份有限公司投资者活动记录表 编号：2026-1215-051 | 投资者关系活动类别 | 特定对象调研□分析师会议□媒体采访 □业绩说明会 □新闻发布会 □路演活动 □现场参观 □电话会议 □其他： | | 参与单位名称 | 浙商证券、深圳盈泰投资管理有限公司（参会者已签署书面调研承诺函，在交流活动中，我公司严格遵守相关规定，保证信息披露真实…",
+      "content": "证券代码：002463\n证券简称：沪电股份\n沪士电子股份有限公司投资者活动记录表\n编号：2026-1215-051\n| 投资者关系活动类别 | 特定对象调研□分析师会议□媒体采访 □业绩说明会 □新闻发布会 □路演活动 □现场参观 □电话会议 □其他： |\n| 参与单位名称 | 浙商证券、深圳盈泰投资管理有限公司（参会者已签署书面调研承诺函，在交流活动中，我公司严格遵守相关规定，保证信息披露真实、准确、及时、公平，没有发生未公开重大信息泄露等情况。下文会议纪要中的内容不代表公司对未来的盈利预测和业绩指引，请投资者注意投资风险并谨慎投资。） |\n| 时间 | 2026年12月15日13:00-14:00 |\n| 地点 | 公司会议室 |\n| 形式 | 实地调研 |\n| 公司接待人员姓名 | 钱元君、王术梅 |\n| 投资者关系活动主要内容介绍 | 近期资本市场行情波动比较大，基于对公司长期价值的认可和对公司未来发展的坚定信心，并结合公司经营状况、主营业务发展前景、财务状况等因素，公司董事会决议通过集中竞价交易方式回购部分公司股份，本次回购的资金总额不低于人民币5亿元（含）且不超过人民币10亿元（含），同时公司实际控制人拟增持金额为不低于人民币2,000万元（含）且不超过人民币3,000万元（含）。 一、2026年前三季度公司经营业绩 公司已披露2026年第三季度报告，受益于高速交换机、AI服务器、高性能计算及智能汽车等应用领域的结构性需求，叠加公司产品结构的持续优化，2026年前三季度公司营业收入和净利润较上年同期均有较快增长，前三季度公司营业收入约232.25亿元，比上年同期增长约71.88%；净利润约56.22亿元，比上年同期增长约106.87%。同时，泰国子公司已从产能爬坡期逐步迈入规模化运营期，2026年前三季度实现扭亏为盈。 二、数据通讯市场情况 2026年公司数据通讯应用领域PCB持续成长，产品结构的持续优化，高速网络交换机及其配套路由器依然是公司增长最强劲的应用领域。公司持续深耕数据通讯领域底层基础技术攻关，重点围绕超高层堆栈架构、新材料、高密度互连技术等方向开展前置研究，以增强技术储备的广度与深度，应对信号完整性、电源完整性、长期可靠性等方面的技术挑战。并与国内外多家生态伙伴深度协同，前瞻预研下一代平台技术。在算力产品领域，公司围绕各类超节点架构，统筹推进计算、交换、互连方向核心技术攻关及产品落地，适配224Gbps传输速率的核心产品已实现小批量供货，并启动支持448Gbps传输速率的产品预研；在高速网络交换机方面，应用于1.6T交换机的产品已实现批量出货，并推进3.2T交换机配套的产品预研。 当前市场对AI硬件需求增速节奏放缓的担忧可以理解，但中长期来看，AI硬件技术持续迭代、代际升级与效率提升的趋势不可逆转，随着各类新应用场景落地，基础设施建设的需求仍将持续释放。其余因素多为阶段性影响，相信供应链与产业界能够应对并持续理顺。公司深知，唯有技术突破才能跨越周期。公司深度锁定客户技术演进规划，努力将前沿技术的不确定性转化为可控的工程化实践，将研发端的技术前瞻性与制造端的大规模量产能力深度耦合，将优势资源倾斜于数据通讯应用领域高阶硬件所需的高附加值核心PCB产品，凭借卓越的创新能力、稳定可靠的品质口碑、国内和泰国的产能协同，与头部客户群体构筑深度的价值共同体，以期在激烈的市场重构中持续提升竞争力，在复杂多变的市场环境中锚定确定性，以求可持续高质量发展。 三、全面统筹并稳步推进国内外产能的有序扩张与前瞻布局 公司整体产能持续保持高位运行，订单需求充沛，营收与盈利已连续多个季度创下历史新高，公司基本面持续向好，各项业务稳步推进，发展动能持续积蓄。 公司正有序推进资本开支，以匹配下游需求结构性增长，在各生产基地持续推进针对性技改，提升现有产能效率与技术能力；并统筹规划多个新建项目，通过分阶段、节奏化的“升级式”扩容，动态抢抓行业结构性增长机遇。公司旨在通过产能与技术规格的双重跃升，精准响应全球客户对高阶硬件性能跃迁的核心诉求，深度锚定数据通讯领域客户在人工智能、高速数据中心及网络基 |\n......以上仅为正文内容节选\n",
+      "source": "iFinD MCP · search_notice"
+    },
+    {
+      "kind": "announcement",
+      "code": "300308",
+      "name": "中际旭创",
+      "thscode": "300308.SZ",
+      "date": "2026-12-15",
+      "title": "中际旭创：关于网络不实传闻的澄清公告",
+      "snippet": "经核实，公司针对上述不实传闻说明如下：网络流传涉及公司管理层的相关内容均不属实，上述信息系毫无任何事实依据的恶意捏造，已构成对公司管理层个人名誉及公司商业信誉的侵害。公司已立即向公安机关报案，并同步就相关传播内容开展证据留存与保全工作。公司将根据相关法律法规，对编造、散布上述不实信息的主体依法追究法律责任，坚决维护公司及全体投资者的合法权益。 三、其他说明 1、公司严格遵守上市公司信息披露相关法律…",
+      "content": "经核实，公司针对上述不实传闻说明如下：网络流传涉及公司管理层的相关内容均不属实，上述信息系毫无任何事实依据的恶意捏造，已构成对公司管理层个人名誉及公司商业信誉的侵害。公司已立即向公安机关报案，并同步就相关传播内容开展证据留存与保全工作。公司将根据相关法律法规，对编造、散布上述不实信息的主体依法追究法律责任，坚决维护公司及全体投资者的合法权益。\n三、其他说明\n1、公司严格遵守上市公司信息披露相关法律法规及监管要求，有关公司信息请以公司在指定信息披露媒体发布的公告为准。\n2、公司郑重提醒广大投资者：面对网络信息请保持理性审慎，不信谣、不传谣、不造谣，切勿轻信各类不实传言，避免因虚假信息带来的影响。敬请广大投资者审慎甄别，注意投资风险。\n3、公司已就上述不实传闻的内容和传播线索固定证据，将依法追究相关人员的法律责任，切实维护公司合法权益及资本市场良好秩序。\n特此公告\n中际旭创股份有限公司董事会\n2026年12月15日\n......以上仅为正文内容节选\n",
+      "source": "iFinD MCP · search_notice"
+    },
+    {
+      "kind": "announcement",
+      "code": "300394",
+      "name": "天孚通信",
+      "thscode": "300394.SZ",
+      "date": "2026-12-15",
+      "title": "天孚通信：关于股份回购实施结果暨股份变动的公告",
+      "snippet": "三、本次回购股份对公司的影响 本次回购不会对公司的经营、财务、研发、债务履行能力和未来发展产生重大影响，不会导致公司控制权发生变化，不会影响公司的上市地位，公司股权分布情况仍然符合上市条件。 四、本次回购期间相关主体买卖公司股票的情况 经核查，公司董事、高级管理人员、控股股东、实际控制人在公司首次披露回购股份方案之日至本公告披露前一日期间不存在买卖公司股票的行为。 五、本次回购实施的合规性说明 公…",
+      "content": "三、本次回购股份对公司的影响\n本次回购不会对公司的经营、财务、研发、债务履行能力和未来发展产生重大影响，不会导致公司控制权发生变化，不会影响公司的上市地位，公司股权分布情况仍然符合上市条件。\n四、本次回购期间相关主体买卖公司股票的情况\n经核查，公司董事、高级管理人员、控股股东、实际控制人在公司首次披露回购股份方案之日至本公告披露前一日期间不存在买卖公司股票的行为。\n五、本次回购实施的合规性说明\n公司回购股份的时间、回购股份的价格、回购股份的数量及集中竞价交易的委托时段等符合《回购指引》及公司回购股份方案的相关规定，具体如下：\n1、公司未在下列期间内回购公司股份：\n（1）自可能对本公司证券及其衍生品种交易价格产生重大影响的重大事项发生之日或者在决策过程中，至依法披露之日内；\n（2）中国证监会和深圳证券交易所规定的其他情形。\n2、公司以集中竞价交易方式回购股份，符合下列要求：\n（1）委托价格不得为公司股票当日交易涨幅限制的价格；\n（2）不得在深圳证券交易所开盘集合竞价、收盘集合竞价及股票价格无涨跌幅限制的交易日内进行股份回购的委托；\n......以上仅为正文内容节选\n",
+      "source": "iFinD MCP · search_notice"
+    }
+  ],
+  "news": [
+    {
+      "kind": "news",
+      "code": "688825",
+      "name": "长鑫科技",
+      "thscode": "688825.SH",
+      "date": "2026-12-22",
+      "title": "长鑫科技最新发声！计算超级周期正进入全新的“分层时代” 首展三大AI场景存储矩阵",
+      "snippet": "从市场需求来看，长鑫科技表示，目前公司长协相关工作进展顺利，已与多家头部客户协商长期供货协议，以锁定中长期确定性需求。在DRAM供需偏紧、AI算力需求持续牵引的行业窗口期，长鑫科技DDR5等主力产品呈现明显供不应求状态，企业级市场中AI服务器需求持续旺盛，传统服务器需求也保持稳健。长鑫科技表示，基于目前客户的确定性需求，公司对企业级业务的持续增长保持乐观预期。在消费电子与端侧AI领域，依托技术与良…",
+      "content": "从市场需求来看，长鑫科技表示，目前公司长协相关工作进展顺利，已与多家头部客户协商长期供货协议，以锁定中长期确定性需求。在DRAM供需偏紧、AI算力需求持续牵引的行业窗口期，长鑫科技DDR5等主力产品呈现明显供不应求状态，企业级市场中AI服务器需求持续旺盛，传统服务器需求也保持稳健。长鑫科技表示，基于目前客户的确定性需求，公司对企业级业务的持续增长保持乐观预期。在消费电子与端侧AI领域，依托技术与良率优势，长鑫科技预计明年在端侧AI和智能终端市场的份额将进一步扩大。“尽管短期受宏观环境及成本因素影响，整体需求承压，但公司看好AI终端普及带来的内存增量空间。”\n......以上仅为正文内容节选\n",
+      "sourceName": "财联社",
+      "url": "https://api3.cls.cn/share/article/2532837?os=web&sv=835&app=",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "000158",
+      "name": "常山北明",
+      "thscode": "000158.SZ",
+      "date": "2026-12-22",
+      "title": "常山北明(000158) 资讯列表-新闻与股价联动 公告列表 热点新闻列表 研报列表",
+      "snippet": "常山北明(000158) 资讯列表-新闻与股价联动 公告列表 热点新闻列表 研报列表常山北明(000158) 资讯列表-新闻与股价联动 公告列表 热点新闻列表 研报列表 公告列表 全部公告 业绩公告 重大事项 股份变动公告 决议公告 2026-12-18 2026-12-05 2026-12-03 2026-12-01 2026-11-28常山北明：重大诉讼公告 2026-11-20常山北明：股票…",
+      "content": "常山北明(000158) 资讯列表-新闻与股价联动 公告列表 热点新闻列表 研报列表常山北明(000158) 资讯列表-新闻与股价联动 公告列表 热点新闻列表 研报列表 公告列表 全部公告 业绩公告 重大事项 股份变动公告 决议公告 2026-12-18 2026-12-05 2026-12-03 2026-12-01 2026-11-28常山北明：重大诉讼公告 2026-11-20常山北明：股票交易异常波动公告 2026-11-04接受注册通知书-中市协注[2026]PDFI116号(石家庄常山北明科技股份有限公司) 2026-10-30常山北明：关于2026年第一期科技创新债券发行结果的公告 2026-10-28常山北明：2026年三季度报告 2026-10-28常山北明：关于2026年前三季度计提资产减值准备的公告 2026-10-22常山北明：董事会九届十七次会议决议公告 2026-10-16常山北明：2026年第三次临时股东会决议公告 2026-10-16常山北明：关于债务融资工具注册申请获准的公告 2026-10-16常山北明：2026年第三次临时股东会法律意见 2026-10-12Y-3石家庄常山北明科技股份有限公司2026-2028年度债务融资工具募集说明书(终稿) 上一页 1 2 3 4 5 … 104 105 下一页 热点新闻列表 常山北明：12月18日获融资买入4.99亿元2026-12-21 常山北明：12月17日获融资买入7.30亿元2026-12-18 算力租赁板块局部走低，浙大网新触及跌停2026-12-17 常山北明：12月16日获融资买入5.71亿元2026-12-17 常山北明今日跌10.02%，深股通专用席位买入2901.07万元并卖出2.73亿元2026-12-16 常山北明 算力叙事与集成苦力 近千倍市盈率的赌注2026-12-16 算力租赁板块低开调整，多股触及跌停2026-12-16 常山北明：12月15日获融资买入4.29亿元2026-12-16 常山北明今日跌停，国泰海通北京安贞门证券营业部净卖出1.38亿元2026-12-15 12月14日237股获融资买入超亿元 中际旭创获买入14.90亿元居首2026-12-15 常山北明20个交易日涨122.28% 昇腾采购仅占2.30%2026-12-14 常山北明：12月11日获融资买入11.80亿元2026-12-14 算力租赁板块局部走高，杭钢股份、浙大网新涨停2026-12-11 常山北明：12月10日获融资买入11.15亿元2026-12-11 算力租赁板块活跃，梦网科技涨停2026-12-10 上一页1234567下一页 研报列表 全部报告 时间排序 一个月内 二个月内 三个月内 六个月内 评价类别 买入 增持 中性 减持 卖出 | 评级类别 | 研报 | 研究员 | 报告日期 | | 买入 | 安信证券：土地出让回款顺利，鲲鹏业务接连发力 | 胡又文 | 2020-06-04 | | 买入 | 安信证券：与腾讯战略协同效应初显，打造工业互联网行业标杆 | 胡又文 | 2020-05-20 | | 买入 | 安信证券：疫情负面影响有望迅速修复，打造华为鲲鹏全栈合作伙伴 | 胡又文 | 2020-04-27 | | 买入 | 东兴证券：IT重构新时代，搭载鲲鹏重启转型路 | 王健辉 | 2020-04-16 | | 买入 | 东兴证券：IT重构元年，华为鲲鹏生态带来技术与业绩红利 | 王健辉 | 2020-04-04 | | 买入 | 安信证券：中标鲲鹏创新中心，九霄展翅新里程 | 胡又文 | 2020-03-20 | | 买入 | 安信证券：华为鲲鹏产业链新星 | 胡又文 | 2020-02-19 | | 买入 | 安信证券：云数据中心一期即将交付，ODR平台助力云计算业务加速发展 | 胡又文 | 2018-05-17 | | 买入 | 安信证券：年报&一季报点评：业绩符合预期，正式更名常山北明 | 胡又文 | 2017-04-30 | | 买入 | 安信证券：投资云数据中心，全面进军云计算 | 胡又文 | 2016-11-28 | | 增持 | 粤开证券：持续布局棉纺产业链，完成Fintech公司收购 | 王凤华 | 2016-10-31 | | 买入 | 安信证券：业绩符合预期，电子政务云平台潜力巨大 | 胡又文 | 2016-10-27 | | 增持 | 粤开证券：Fintech银行管理咨询业务拓展，电子商务领域强力进军 | 王凤华 | 2016-09-01 | | 买入 | 安信证券：业绩符合预期，加强Fintech等多行业布局 | 胡又文 | 2016-08-31 | | 买入 | 王凤华 | 2016-07-28 | | 上一页12下一页",
+      "sourceName": "同花顺F10",
+      "url": "https://basic.10jqka.com.cn/000158/news.html",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "300308",
+      "name": "中际旭创",
+      "thscode": "300308.SZ",
+      "date": "2026-12-21",
+      "title": "中际旭创回购6.73万股，耗资2997万元",
+      "snippet": "来源：财菁在线（来源：财菁在线）12月21日，中际旭创（300308/03308）发布公告，公司在深交所回购6.73万股，回购金额为2997万元。2026年前三季度，中际旭创实现收入695.47亿元，归母净利润222.38亿元。返回搜狐，查看更多",
+      "content": "来源：财菁在线（来源：财菁在线）12月21日，中际旭创（300308/03308）发布公告，公司在深交所回购6.73万股，回购金额为2997万元。2026年前三季度，中际旭创实现收入695.47亿元，归母净利润222.38亿元。返回搜狐，查看更多",
+      "sourceName": "搜狐",
+      "url": "https://www.sohu.com/a/1117829207_122014422",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "300308",
+      "name": "中际旭创",
+      "thscode": "300308.SZ",
+      "date": "2026-12-21",
+      "title": "中际旭创回购6.73万股A股 总金额2997.08万元",
+      "snippet": "观点网讯：12月21日，中际旭创公告称，公司当日通过深圳证券交易所回购A股股份67300股，占事件前已发行股份的0.006%，每股回购价区间为444.67元至446.89元，回购总金额为2997.08万元，所购股份拟持作库存股。截至12月21日，公司已发行股份约11.09亿股，库存股约95万股。",
+      "content": "观点网讯：12月21日，中际旭创公告称，公司当日通过深圳证券交易所回购A股股份67300股，占事件前已发行股份的0.006%，每股回购价区间为444.67元至446.89元，回购总金额为2997.08万元，所购股份拟持作库存股。截至12月21日，公司已发行股份约11.09亿股，库存股约95万股。",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c683101719.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "000158",
+      "name": "常山北明",
+      "thscode": "000158.SZ",
+      "date": "2026-12-21",
+      "title": "常山北明涨1.02%，成交额47.39亿元，主力资金净流出8158.56万元",
+      "snippet": "常山北明涨1.02%，成交额47.39亿元，主力资金净流出8158.56万元12月21日，收盘上涨1.02%，报18.79元/股，成交额47.39亿元，换手率15.82%。近5个交易日跌25.38%，近20日涨40.75%，近60日涨46.80%。股价表现 资金流向方面，主力资金净流出8158.56万元，DDE大单买入金额为11.97亿元，特大单买入金额为4.85亿元。股东方面，截至2026年9月…",
+      "content": "常山北明涨1.02%，成交额47.39亿元，主力资金净流出8158.56万元12月21日，收盘上涨1.02%，报18.79元/股，成交额47.39亿元，换手率15.82%。近5个交易日跌25.38%，近20日涨40.75%，近60日涨46.80%。股价表现 资金流向方面，主力资金净流出8158.56万元，DDE大单买入金额为11.97亿元，特大单买入金额为4.85亿元。股东方面，截至2026年9月30日，公司股东人数为305162户，较上期（2026-06-30）减少6009户，环比下降1.93%。按时间看最近一次登上龙虎榜为12月17日，当日龙虎榜净卖出3.23亿元；买入总计12.75亿元，卖出总计15.98亿元。机构持仓方面，截至2026年9月30日，披露的流通股东持仓情况如下： 石家庄常山纺织集团有限责任公司，持股市值55.64亿元，占流通股比例28.74%。北京北明伟业控股有限公司，持股市值10.46亿元，占流通股比例5.40%。香港中央结算有限公司，持股市值9300.20万元，占流通股比例0.48%。厦门优采供应链管理有限公司，持股市值4334.43万元，占流通股比例0.22%\n......以上仅为正文内容节选\n",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c683092285.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "002268",
+      "name": "电科网安",
+      "thscode": "002268.SZ",
+      "date": "2026-12-21",
+      "title": "电科网安融资余额最新数据：11.35亿元，连续3日融资净偿还",
+      "snippet": "电科网安12月18日融资余额 同花顺iFind数据显示，截至2026年12月18日，电科网安收盘价为27.57元，上涨5.96%。当日融资余额为11.35亿元，较前一交易日的12.37亿元减少约1.01亿元。融资买入额为5.22亿元，融资净偿还1.01亿元。 电科网安近一个月融资余额变化 从近一个月的变化来看，电科网安融资余额由11月20日的7.09亿元升至12月18日的11.35亿元，期间增加约…",
+      "content": "电科网安12月18日融资余额 同花顺iFind数据显示，截至2026年12月18日，电科网安收盘价为27.57元，上涨5.96%。当日融资余额为11.35亿元，较前一交易日的12.37亿元减少约1.01亿元。融资买入额为5.22亿元，融资净偿还1.01亿元。 电科网安近一个月融资余额变化 从近一个月的变化来看，电科网安融资余额由11月20日的7.09亿元升至12月18日的11.35亿元，期间增加约4.26亿元，涨幅约60.1%；融资余额占流通市值的比例由7.12%降至4.87%，下降2.25个百\n......当中省略366字正文内容......\n动、持仓期限和投资者偿还行为等因素影响，不宜作为判断资金态度或股价后续走势的依据。 电科网安融资余额常见问题 Q：截至2026年12月18日，电科网安的融资余额为多少？ A：据同花顺iFind数据，截至2026年12月18日，电科网安融资余额为11.35亿元，较前一交易日减少1.01亿元。 Q：电科网安最近融资资金是净买入还是净偿还？ A：最近20个交易日中，电科网安共有6个交易日融资净买入、14个交易日融资净偿还，区间累计融资净买入4.26亿元。 以上内容仅为客观数据整理，不构成任何投资建议。",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c683080721.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "002384",
+      "name": "东山精密",
+      "thscode": "002384.SZ",
+      "date": "2026-12-19",
+      "title": "东山精密：12月18日股票资金流向一览表",
+      "snippet": "12月18日消息，东山精密开盘报83.4元，截至下午三点收盘，该股跌4.18%，报78.420元。当前市值1593.43亿。 12月18日消息，资金净流出10.25亿元，超大单资金净流出8.6亿元，成交金额104.26亿元。 近5日资金流向一览见下表： 东山精密（002384）主营业务为东山精密。东山精密2026年第三季度报告显示，公司实现主营业务收入175.82亿元，较去年同期增长73.81%；…",
+      "content": "12月18日消息，东山精密开盘报83.4元，截至下午三点收盘，该股跌4.18%，报78.420元。当前市值1593.43亿。\n12月18日消息，资金净流出10.25亿元，超大单资金净流出8.6亿元，成交金额104.26亿元。\n近5日资金流向一览见下表：\n东山精密（002384）主营业务为东山精密。东山精密2026年第三季度报告显示，公司实现主营业务收入175.82亿元，较去年同期增长73.81%；归属于母公司股东的净利润为23.32亿元，同比增长401.18%；扣除非经常性损益后的净利润为20.99亿元，同比增长406.69%。\n在所属散热系统概念2026年第三季度营业总收入同比增长中，东山精密是超过30%以上的企业；浩洋股份位于10%-20%之间；中航重机、天龙股份、顺威股份、通业科技等4家均不足10%。",
+      "sourceName": "南方财富网",
+      "url": "https://www.southmoney.com/gegu/zijinliuxiang/202612/67683680.html",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "300502",
+      "name": "新易盛",
+      "thscode": "300502.SZ",
+      "date": "2026-12-18",
+      "title": "新易盛：1.6T光模块已进入大规模放量阶段，NPO产品预计2027年批量出货",
+      "snippet": "每经AI快讯，12月18日，新易盛在互动平台表示，800G和1.6T光模块为公司今年的主力产品，其中1.6T光模块已进入大规模放量阶段。公司下一代产品商业化稳步推进：NPO产品开发进展顺利，预计2027年批量出货，2028年大规模交付；CPO、OCS等技术领域也已进行了充分的技术和产品布局。",
+      "content": " 每经AI快讯，12月18日，新易盛在互动平台表示，800G和1.6T光模块为公司今年的主力产品，其中1.6T光模块已进入大规模放量阶段。公司下一代产品商业化稳步推进：NPO产品开发进展顺利，预计2027年批量出货，2028年大规模交付；CPO、OCS等技术领域也已进行了充分的技术和产品布局。",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c683028591.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "300502",
+      "name": "新易盛",
+      "thscode": "300502.SZ",
+      "date": "2026-12-18",
+      "title": "【答疑室】新易盛：1.6T光模块已进入大规模放量阶段",
+      "snippet": "近日，有投资者在互动平台向新易盛提问：公司在手订单及800G、1.6T光模块出货节奏是否稳定？NPO、CPO、硅光等下一代产品客户验证和批量进展如何？ 12月18日，新易盛回应称，800G和1.6T光模块为公司今年的主力产品，其中1.6T光模块已进入大规模放量阶段。公司下一代产品商业化稳步推进：NPO产品开发进展顺利，预计2027年批量出货，2028年大规模交付；CPO、OCS等技术领域也已进行了…",
+      "content": " 近日，有投资者在互动平台向新易盛提问：公司在手订单及800G、1.6T光模块出货节奏是否稳定？NPO、CPO、硅光等下一代产品客户验证和批量进展如何？ 12月18日，新易盛回应称，800G和1.6T光模块为公司今年的主力产品，其中1.6T光模块已进入大规模放量阶段。公司下一代产品商业化稳步推进：NPO产品开发进展顺利，预计2027年批量出货，2028年大规模交付；CPO、OCS等技术领域也已进行了充分的技术和产品布局。 此前，高盛研报称，AI基础设施投资持续增长、服务器端口速率提升，以及产品向\n......当中省略19字正文内容......\n同推动行业扩张。预计800G及以上市场2026至2028年复合增速达69%，规模将由450亿美元增至1300亿美元。800G出货量预计2026年约4500万只、2027年约4900万只；1.6T分别达到3300万和7100万只。3.2T将于2027年开始放量，2027和2028年出货量预计为2300万和6800万只。 开源证券也表示，2027年800G、1.6T光模块需求仍有望快速增长。随着更高速率产品和新一代光互连方案逐步导入，透镜、隔离器等无源器件需求有望随之增长，光芯片也将向更高功率升级。",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c683032308.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "300502",
+      "name": "新易盛",
+      "thscode": "300502.SZ",
+      "date": "2026-12-18",
+      "title": "新易盛：1.6T光模块已进入大规模放量阶段",
+      "snippet": "人民财讯12月18日电，新易盛(300502)12月18日在互动平台表示，800G和1.6T光模块为公司今年的主力产品，其中1.6T光模块已进入大规模放量阶段。公司下一代产品商业化稳步推进：NPO产品开发进展顺利，预计2027年批量出货，2028年大规模交付；CPO、OCS等技术领域也已进行了充分的技术和产品布局。",
+      "content": " 人民财讯12月18日电，新易盛(300502)12月18日在互动平台表示，800G和1.6T光模块为公司今年的主力产品，其中1.6T光模块已进入大规模放量阶段。公司下一代产品商业化稳步推进：NPO产品开发进展顺利，预计2027年批量出货，2028年大规模交付；CPO、OCS等技术领域也已进行了充分的技术和产品布局。",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c683029147.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "000158",
+      "name": "常山北明",
+      "thscode": "000158.SZ",
+      "date": "2026-12-18",
+      "title": "【12月17日股票】常山北明资金流向查询",
+      "snippet": "【12月17日股票】常山北明资金流向查询12月17日开盘消息，常山北明截至15点，该股报18.400元，跌9.76%，7日内股价下跌37.23%，总市值为325.96亿元。 资金流向数据方面，12月17日主力资金净流流出3.21亿元，超大单资金净流出8387.71万元，大单资金净流出2.37亿元，散户资金净流入4.95亿元。 近5日资金流向一览见下表： 常山北明（000158）主营业务为常山北明。…",
+      "content": "【12月17日股票】常山北明资金流向查询12月17日开盘消息，常山北明截至15点，该股报18.400元，跌9.76%，7日内股价下跌37.23%，总市值为325.96亿元。 资金流向数据方面，12月17日主力资金净流流出3.21亿元，超大单资金净流出8387.71万元，大单资金净流出2.37亿元，散户资金净流入4.95亿元。 近5日资金流向一览见下表： 常山北明（000158）主营业务为常山北明。于2026年第三季度，常山北明披露了其业绩表现，其中主营业务收入16.1亿元，相较于去年同期14.74%。此外，公司归属于母公司的净利润为-4134.15万元，同比增长了33.7%。在扣除所有非经常性损益后，净利润-4553.09万元，同比增长46.38%。",
+      "sourceName": "南方财富网",
+      "url": "https://www.southmoney.com/gegu/zijinliuxiang/202612/67659386.html",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "002268",
+      "name": "电科网安",
+      "thscode": "002268.SZ",
+      "date": "2026-12-18",
+      "title": "电科网安融资余额最新数据：12.37亿元，连续2日融资净偿还",
+      "snippet": "电科网安12月17日融资余额 同花顺iFind数据显示，截至2026年12月17日，电科网安收盘价为26.02元，上涨10.02%。当日融资余额为12.37亿元，较前一交易日的12.91亿元减少约5459.51万元。融资买入额为3.58亿元，融资净偿还5459.51万元。 电科网安近一个月融资余额变化 从近一个月的变化来看，电科网安融资余额由11月19日的7.24亿元升至12月17日的12.37亿…",
+      "content": "电科网安12月17日融资余额 同花顺iFind数据显示，截至2026年12月17日，电科网安收盘价为26.02元，上涨10.02%。当日融资余额为12.37亿元，较前一交易日的12.91亿元减少约5459.51万元。融资买入额为3.58亿元，融资净偿还5459.51万元。 电科网安近一个月融资余额变化 从近一个月的变化来看，电科网安融资余额由11月19日的7.24亿元升至12月17日的12.37亿元，期间增加约5.12亿元，涨幅约70.8%；融资余额占流通市值的比例由6.9%降至5.62%，下降\n......当中省略377字正文内容......\n仓期限和投资者偿还行为等因素影响，不宜作为判断资金态度或股价后续走势的依据。 电科网安融资余额常见问题 Q：截至2026年12月17日，电科网安的融资余额为多少？ A：据同花顺iFind数据，截至2026年12月17日，电科网安融资余额为12.37亿元，较前一交易日减少5459.51万元。 Q：电科网安最近融资资金是净买入还是净偿还？ A：最近20个交易日中，电科网安共有6个交易日融资净买入、14个交易日融资净偿还，区间累计融资净买入5.12亿元。 以上内容仅为客观数据整理，不构成任何投资建议。",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c683025118.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "688256",
+      "name": "寒武纪",
+      "thscode": "688256.SH",
+      "date": "2026-12-17",
+      "title": "寒武纪：推进大模型芯片项目 迭代软硬件补算力缺口",
+      "snippet": "寒武纪作为国内AI算力芯片核心厂商，已构建覆盖云边端的全场景智能芯片产品矩阵，云端智能芯片及板卡为核心收入支柱，思元系列产品已在运营商、金融、互联网、智慧矿山、智慧能源等多个重点行业完成规模化部署，为大模型训练与推理、多模态应用等场景提供底层算力支撑。业绩层面，公司2025年实现营业收入64.97亿元，同比增长453.21%，上市以来首次全年扭亏为盈；2026年前三季度延续高增长态势，实现营业收入…",
+      "content": "寒武纪作为国内AI算力芯片核心厂商，已构建覆盖云边端的全场景智能芯片产品矩阵，云端智能芯片及板卡为核心收入支柱，思元系列产品已在运营商、金融、互联网、智慧矿山、智慧能源等多个重点行业完成规模化部署，为大模型训练与推理、多模态应用等场景提供底层算力支撑。业绩层面，公司2025年实现营业收入64.97亿元，同比增长453.21%，上市以来首次全年扭亏为盈；2026年前三季度延续高增长态势，实现营业收入95.26亿元，同比增长106.76%，研发投入合计12.25亿元，同比增长45.35%。产能端，2025年公司智能芯片及板卡生产量达12.77万片，同比增长409.84%，创历史新高。生态建设方面，公司自研Neuware软件栈已原生支持PyTorch等主流AI框架，2026年9月正式加入PyTorch基金会成为白金成员，先后完成DeepSeek、Qwen、混元等系列大模型的适配优化，部分前沿大模型实现\"Day 0\"适配。当前公司正推进39.85亿元定增募资项目，聚焦面向大模型的芯片平台与软件平台研发，其芯片支持超节点技术，持续完善大规模集群通信效率与稳定性，强化万卡级算力部署能力\n......以上仅为正文内容节选\n",
+      "sourceName": "爱集微",
+      "url": "https://www.laoyaoba.com/n/1157622",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "688256",
+      "name": "寒武纪",
+      "thscode": "688256.SH",
+      "date": "2026-12-17",
+      "title": "寒武纪连续回应！相关芯片支持超节点技术，昨日刚澄清订单取消传闻",
+      "snippet": "针对近期资本市场关注的技术进展与不实传闻，国产AI芯片龙头寒武纪(688256.SH，股价947.04元)在投资者互动平台连续作出明确回应。12月17日，寒武纪表示公司相关芯片支持超节点技术；此前一日，针对网络流传的订单取消、测试失败等不实传言，公司已表态各项工作有序推进并保留追究法律责任的权利。 在人工智能大模型算力需求爆发的背景下，寒武纪今年以来业绩与股价表现均受到市场高度关注。尽管二级市场短…",
+      "content": "针对近期资本市场关注的技术进展与不实传闻，国产AI芯片龙头寒武纪(688256.SH，股价947.04元)在投资者互动平台连续作出明确回应。12月17日，寒武纪表示公司相关芯片支持超节点技术；此前一日，针对网络流传的订单取消、测试失败等不实传言，公司已表态各项工作有序推进并保留追究法律责任的权利。 在人工智能大模型算力需求爆发的背景下，寒武纪今年以来业绩与股价表现均受到市场高度关注。尽管二级市场短期内受情绪与传言扰动出现波动，但公司前三季度财务数据显示，其营收与利润规模均已创下历史新高。寒武纪接\n......当中省略1327字正文内容......\n元/股，总市值历史性突破1万亿元大关，成为科创板首家市值跨过万亿门槛的上市公司。当天收盘报1595.55元/股，总市值达1.002万亿元。 进入下半年后，受科技板块估值回调及行业情绪波动影响，寒武纪股价自历史高点逐步回落约四成。截至12月17日收盘，寒武纪股价报947.04元/股，全天微跌0.26%，总市值为5955.50亿元，年初至今累计涨幅维持在4.18%，在经历大幅震荡后逐步企稳于近6000亿元市值区间。 免责声明：本文内容与数据仅供参考，不构成投资建议，使用前请核实。据此操作，风险自担。",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c683003171.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "688256",
+      "name": "寒武纪",
+      "thscode": "688256.SH",
+      "date": "2026-12-17",
+      "title": "寒武纪：专注AI芯片研发 产品覆盖多类智能场景",
+      "snippet": "其核心产品云端智能芯片及板卡已在运营商、金融、互联网、智慧矿山、智慧能源等多个重点行业完成规模化部署，为大模型训练与推理、多模态应用等各类AI场景提供底层算力支撑；边缘端思元220芯片加速卡累计销量突破百万片，占据边缘计算场景重要市场份额。技术研发层面，公司2026年上半年研发投入同比增长29.63%，截至2026年6月末累计申请专利2901项；自研NeuWare软件栈已原生支持PyTorch等主…",
+      "content": "其核心产品云端智能芯片及板卡已在运营商、金融、互联网、智慧矿山、智慧能源等多个重点行业完成规模化部署，为大模型训练与推理、多模态应用等各类AI场景提供底层算力支撑；边缘端思元220芯片加速卡累计销量突破百万片，占据边缘计算场景重要市场份额。技术研发层面，公司2026年上半年研发投入同比增长29.63%，截至2026年6月末累计申请专利2901项；自研NeuWare软件栈已原生支持PyTorch等主流AI框架，2026年以来先后实现DeepSeek系列大模型的“Day 0”适配，算力利用率达业界领先水平。针对机器人、具身智能等新兴AI场景，公司依托通用型芯片的普适性优势可支撑下游多样化落地需求，当前正推进39.85亿元定增项目，聚焦大模型相关芯片与软件平台研发，持续夯实核心竞争力。截至发稿，寒武纪市值为5955.50亿元，股价为947.04元/股，较前一日收盘价下降0.26%\n......以上仅为正文内容节选\n",
+      "sourceName": "爱集微",
+      "url": "https://www.laoyaoba.com/n/1157631",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "000158",
+      "name": "常山北明",
+      "thscode": "000158.SZ",
+      "date": "2026-12-17",
+      "title": "常山北明：连续3个交易日收盘价跌幅偏离值累超20%",
+      "snippet": "常山北明：连续3个交易日收盘价跌幅偏离值累超20%21财经12月17日电，常山北明发布股票交易异常波动公告，公司股票于2026年12月15日、12月16日、12月17日连续3个交易日收盘价格跌幅偏离值累计达到20%以上，属于股票交易异常波动情形。经公司自查并向控股股东、实际控制人核实，公司近期经营情况正常，内外部经营环境未发生重大变化；前期披露的信息不存在需要更正、补充之处；未发现近期公共传媒报道…",
+      "content": "常山北明：连续3个交易日收盘价跌幅偏离值累超20%21财经12月17日电，常山北明发布股票交易异常波动公告，公司股票于2026年12月15日、12月16日、12月17日连续3个交易日收盘价格跌幅偏离值累计达到20%以上，属于股票交易异常波动情形。经公司自查并向控股股东、实际控制人核实，公司近期经营情况正常，内外部经营环境未发生重大变化；前期披露的信息不存在需要更正、补充之处；未发现近期公共传媒报道了可能或已经对公司股票交易价格产生较大影响的未公开重大信息；公司、控股股东和实际控制人不存在关于公司的应披露而未披露的重大事项，也不存在处于筹划阶段的重大事项；控股股东、实际控制人在公司股票交易异常波动期间未买卖公司股票。公司董事会确认，目前没有任何根据相关规定应予以披露而未披露的事项或与该事项有关的筹划、商谈、意向、协议等。",
+      "sourceName": "21财经",
+      "url": "https://m.21jingji.com/timeline/42a0c4e75d5ac5ec5db2d47ea783ecf3.html",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "002384",
+      "name": "东山精密",
+      "thscode": "002384.SZ",
+      "date": "2026-12-17",
+      "title": "东山精密早盘高开逾4% 公司拟51亿元投建集团总部及光电集群项目",
+      "snippet": "东山精密(02384)早盘高开逾4%，截至发稿，股价上涨1.82%，现报75.35港元，成交额3489.81万港元。东山精密发布公告，为充分发挥地方政府与企业各自产业基础和业务优势，强化产业布局，推动双方互利互惠与共同发展，2026年12月8日，公司(乙方)与苏州市吴中区人民政府(吴中区政府)(甲方)本着友好协商、互惠互利的原则，签署了《东山精密集团总部及光电集群项目合作框架协议》。结合市场环境、…",
+      "content": "东山精密(02384)早盘高开逾4%，截至发稿，股价上涨1.82%，现报75.35港元，成交额3489.81万港元。东山精密发布公告，为充分发挥地方政府与企业各自产业基础和业务优势，强化产业布局，推动双方互利互惠与共同发展，2026年12月8日，公司(乙方)与苏州市吴中区人民政府(吴中区政府)(甲方)本着友好协商、互惠互利的原则，签署了《东山精密集团总部及光电集群项目合作框架协议》。结合市场环境、产业政策及乙方自身战略规划与经营实际，乙方拟意向性在吴中区规划布局东山精密集团总部及光电集群项目，预计总投资目标约51亿元人民币(具体最终投资金额、资金来源及实施节奏以乙方后续实际决策为准)。公司与吴中区政府签订本框架协议，有利于充分依托吴中区产业布局和配套优势，结合公司在电子电路、光模块(含光芯片)、精密组件、光电显示模组等领域的核心业务能力，进一步深化政企合作，符合公司战略和发展规划。",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c682975198.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "002384",
+      "name": "东山精密",
+      "thscode": "002384.SZ",
+      "date": "2026-12-17",
+      "title": "拟51亿元投建集团总部及光电集群项目 东山精密(02384)早盘涨超5%",
+      "snippet": "拟51亿元投建集团总部及光电集群项目 东山精密(02384)早盘涨超5%12月17日，印制电路板概念股盘中走强，东山精密早盘涨超5%，截至发稿，涨3.72%，报76.75港元，成交额1.06亿港元。同类港股欢创科技涨12.29%、广合科技涨5.65%、景旺电子涨4.02%。消息面上，东山精密公告称，为充分发挥地方政府与企业各自产业基础和业务优势，强化产业布局，公司于12月8日与苏州市吴中区人民政府…",
+      "content": "拟51亿元投建集团总部及光电集群项目 东山精密(02384)早盘涨超5%12月17日，印制电路板概念股盘中走强，东山精密早盘涨超5%，截至发稿，涨3.72%，报76.75港元，成交额1.06亿港元。同类港股欢创科技涨12.29%、广合科技涨5.65%、景旺电子涨4.02%。消息面上，东山精密公告称，为充分发挥地方政府与企业各自产业基础和业务优势，强化产业布局，公司于12月8日与苏州市吴中区人民政府签署了《东山精密集团总部及光电集群项目合作框架协议》。公司拟意向性在吴中区规划布局东山精密集团总部及光电集群项目，预计总投资目标约51亿元人民币，具体最终投资金额、资金来源及实施节奏以公司后续实际决策为准。公司表示，该框架协议的签订有利于充分依托吴中区产业布局和配套优势，结合公司在电子电路、光模块(含光芯片)、精密组件、光电显示模组等领域的核心业务能力，进一步深化政企合作，符合公司战略和发展规划。此前12月2日公告显示，公司披露了关于回购公司股份的进展情况。2026年前三季度，公司实现营业总收入453.79亿元，同比增长67.6%；归母净利润52.89亿元，同比增长332.3%。其中第三季度实现营业总收入175.82亿元，同比增长73.8%；归母净利润23.32亿元，同比增长401.2%",
+      "sourceName": "新浪财经",
+      "url": "https://finance.sina.cn/2026-12-17/detail-inkemcsc7358637.d.html",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "002463",
+      "name": "沪电股份",
+      "thscode": "002463.SZ",
+      "date": "2026-12-17",
+      "title": "沪电股份：适配224Gbps传输速率的核心产品已实现小批量供货",
+      "snippet": "有投资者在互动平台向沪电股份(002463.SZ)提问，公司前三季度业绩创新高，请问四季度相较前几季是否有明显大幅增长预期，是否会披露业绩预告？在AI服务器、高速交换机等高端PCB市场，224Gbps、1.6T产品推进情况如何？高阶板订单占比和毛利率后续还有提升空间吗？未来整体发展展望如何？ 12月17日，公司回答表示，公司整体产能持续保持高位运行，订单需求充沛，营收与盈利已连续多个季度创下历史新…",
+      "content": " 有投资者在互动平台向沪电股份(002463.SZ)提问，公司前三季度业绩创新高，请问四季度相较前几季是否有明显大幅增长预期，是否会披露业绩预告？在AI服务器、高速交换机等高端PCB市场，224Gbps、1.6T产品推进情况如何？高阶板订单占比和毛利率后续还有提升空间吗？未来整体发展展望如何？ 12月17日，公司回答表示，公司整体产能持续保持高位运行，订单需求充沛，营收与盈利已连续多个季度创下历史新高，公司基本面持续向好，各项业务稳步推进，发展动能持续积蓄。在算力产品领域，公司围绕各类超节点架构，统筹推进计算、交换、互连方向核心技术攻关及产品落地，适配224Gbps传输速率的核心产品已实现小批量供货，并启动支持448Gbps传输速率的产品预研；在高速网络交换机方面，应用于1.6T交换机的产品已实现批量出货，并推进3.2T交换机配套的产品预研。",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c682995615.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "300394",
+      "name": "天孚通信",
+      "thscode": "300394.SZ",
+      "date": "2026-12-16",
+      "title": "天孚通信1.5亿元股份回购实施完毕",
+      "snippet": "经济观察网 天孚通信（300394）已完成本次股份回购，所回购股份将全部用于注销减少注册资本。 12月15日，天孚通信披露《关于股份回购实施结果暨股份变动的公告》，公司本次股份回购方案已实施完毕，实际回购区间为11月12日至12月14日，累计回购股份119.50万股，占公司总股本的0.1096%，最高成交价150元/股，最低成交价103.17元/股，成交总金额约1.5亿元（不含交易费用），达到回购…",
+      "content": "经济观察网 天孚通信（300394）已完成本次股份回购，所回购股份将全部用于注销减少注册资本。\n12月15日，天孚通信披露《关于股份回购实施结果暨股份变动的公告》，公司本次股份回购方案已实施完毕，实际回购区间为11月12日至12月14日，累计回购股份119.50万股，占公司总股本的0.1096%，最高成交价150元/股，最低成交价103.17元/股，成交总金额约1.5亿元（不含交易费用），达到回购资金总额上限，所回购股份将全部用于注销并减少注册资本，后续公司将依法办理股份注销及工商变更登记等事宜。\n12月16日收盘，天孚通信报152.85元/股，较前一交易日收盘价上涨6.29%，当日成交额107.10亿元，换手率6.57%。\n以上内容基于公开资料整理，不构成投资建议。",
+      "sourceName": "21经济网",
+      "url": "https://www.21jingji.com/article/20261216/herald/70f9c5cb94aa2dde5e428b40071924f3.html",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "300750",
+      "name": "宁德时代",
+      "thscode": "300750.SZ",
+      "date": "2026-12-16",
+      "title": "宁德时代与CIP签约，拿下墨西哥首个GWh级储能大单",
+      "snippet": "宁德时代与CIP签约，拿下墨西哥首个GWh级储能大单近日，宁德时代与全球顶尖绿色能源基础设施投资机构CIP(哥本哈根基础设施伙伴)签约，为墨西哥La Alegría(拉阿莱格里亚)光储项目提供全套TENER液冷电池储能系统。 该项目额定功率为313MW，总容量约1.64GWh，是墨西哥首个GWh级储能工程。为保障项目全生命周期的稳定运行，宁德时代在墨西哥城、蒙特雷、瓜达拉哈拉等地设立了5个服务中心…",
+      "content": "宁德时代与CIP签约，拿下墨西哥首个GWh级储能大单近日，宁德时代与全球顶尖绿色能源基础设施投资机构CIP(哥本哈根基础设施伙伴)签约，为墨西哥La Alegría(拉阿莱格里亚)光储项目提供全套TENER液冷电池储能系统。 该项目额定功率为313MW，总容量约1.64GWh，是墨西哥首个GWh级储能工程。为保障项目全生命周期的稳定运行，宁德时代在墨西哥城、蒙特雷、瓜达拉哈拉等地设立了5个服务中心，提供从安装调试到后期运维的本地化支持。该项目投运后，将用于提升当地电网的灵活调节能力，支撑电网稳定与可再生能源消纳。 返回列表",
+      "sourceName": "宁德时代",
+      "url": "https://www.catl.com/news/10466.html",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "300750",
+      "name": "宁德时代",
+      "thscode": "300750.SZ",
+      "date": "2026-12-16",
+      "title": "“产销两旺” 宁德时代Q1净利约140亿元 同比增长逾3成|财报解读",
+      "snippet": "其中，动力电池累计销量为217.3GWh，占总销量76.0%，累计同比增长51.3%； 在储能市场，宁德时代成为阿联酋RTC19GWh8小时数据中心项目中的首选电池储能系统供应商，与Quinbrook合作开发的全球首款8小时电池储能系统EnerQB将在澳大利亚整体部署24GWh。今年一季度以来，宁德时代换电业务布局似乎加快了步伐。近日，公司与中国石化集团签署合作框架协议，2025年将共同建设不少于…",
+      "content": "其中，动力电池累计销量为217.3GWh，占总销量76.0%，累计同比增长51.3%； 在储能市场，宁德时代成为阿联酋RTC19GWh8小时数据中心项目中的首选电池储能系统供应商，与Quinbrook合作开发的全球首款8小时电池储能系统EnerQB将在澳大利亚整体部署24GWh。今年一季度以来，宁德时代换电业务布局似乎加快了步伐。近日，公司与中国石化集团签署合作框架协议，2025年将共同建设不少于500座换电站，长期目标扩展至10000座，共同推动换电标准化建设。另外，宁德时代与蔚来签署战略合作协议，共同打造全球规模最大、技术最领先的乘用车换电服务网络。去年年底，宁德时代宣布换电新规划，计划2025年自建1000座巧克力换电站，同时将进军港澳；在规划中，公司将与各方合作伙伴共建站点1万个；随着换电生态壮大，巧克力换电站最终规模将达到3万个。此外，宁德时代H股上市进程正在加速推进。公司已于2025年3月25日收到中国证监会出具的《关于宁德时代新能源科技股份有限公司境外发行上市备案通知书》，并于4月10日通过香港联交所上市聆讯\n......以上仅为正文内容节选\n",
+      "sourceName": "财联社",
+      "url": "https://api3.cls.cn/share/article/2003744?os=android&sv=875&app=",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "688256",
+      "name": "寒武纪",
+      "thscode": "688256.SH",
+      "date": "2026-12-16",
+      "title": "寒武纪回应“网传大客户取消订单、芯片产能被减少”：目前公司经营、研发工作有序推进",
+      "snippet": "IT之家12月16日消息，有投资者今日在互动平台向寒武纪提问，今日有各种小作文写公司，例如“专家调研称寒武纪等国产芯片多次测试预训练全部失败”“公司大客户取消了寒武纪的订单”“寒武纪芯片产能被减少”等等。希望公司能及时给予回应。 寒武纪今日回应称，目前公司经营、研发工作有序推进。对于任何捏造、散布传播不实信息的行为，公司将保留追究相关人员法律责任的权利。 据IT之家此前报道，寒武纪2026年第三季…",
+      "content": "IT之家12月16日消息，有投资者今日在互动平台向寒武纪提问，今日有各种小作文写公司，例如“专家调研称寒武纪等国产芯片多次测试预训练全部失败”“公司大客户取消了寒武纪的订单”“寒武纪芯片产能被减少”等等。希望公司能及时给予回应。 寒武纪今日回应称，目前公司经营、研发工作有序推进。对于任何捏造、散布传播不实信息的行为，公司将保留追究相关人员法律责任的权利。 据IT之家此前报道，寒武纪2026年第三季度(2026年7月～2026年9月)营业总收入35.31亿元，同比增长104.47%；归母净利润14.04亿元，同比增长147.74%。",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c682958539.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "300308",
+      "name": "中际旭创",
+      "thscode": "300308.SZ",
+      "date": "2026-12-15",
+      "title": "中际旭创，凌晨紧急声明",
+      "snippet": "新京报贝壳财经讯 12月15日凌晨，中际旭创在微信公众号发布《关于网络不实信息的严正声明》。中际旭创表示，关注到部分网络平台出现涉及公司管理层的不实信息，相关内容被传播扩散，引发市场关注。对此，公司高度重视，并已第一时间开展核查。经核实，网络传播的涉及公司管理层的相关信息均无事实依据，系恶意编造的不实信息。此类信息不仅严重损害公司及管理层个人声誉，也扰乱了正常的市场信息传播秩序。中际旭创表示，针对…",
+      "content": "新京报贝壳财经讯 12月15日凌晨，中际旭创在微信公众号发布《关于网络不实信息的严正声明》。中际旭创表示，关注到部分网络平台出现涉及公司管理层的不实信息，相关内容被传播扩散，引发市场关注。对此，公司高度重视，并已第一时间开展核查。经核实，网络传播的涉及公司管理层的相关信息均无事实依据，系恶意编造的不实信息。此类信息不仅严重损害公司及管理层个人声誉，也扰乱了正常的市场信息传播秩序。中际旭创表示，针对上述恶意编造、传播不实信息的行为，已向公安机关报案，并对相关信息及传播线索进行了证据留存与保全。中际旭创将持续跟进相关事项，并依据法律法规追究相关主体的法律责任，坚决维护公司及全体股东的合法权益。中际旭创称，公司始终严格遵守上市公司信息披露相关法律法规及监管要求，有关信息请以公司在指定信息披露媒体发布的公告为准。呼吁广大投资者和社会公众理性判断、不信谣、不传谣，共同维护健康、有序的网络环境和资本市场秩序。",
+      "sourceName": "贝壳财经",
+      "url": "http://www.bkeconomy.com/detail-1797296592129649.html",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "300308",
+      "name": "中际旭创",
+      "thscode": "300308.SZ",
+      "date": "2026-12-15",
+      "title": "中际旭创，向警方报案",
+      "snippet": "12月15日凌晨，全球光模块龙头企业——中际旭创股份有限公司发布《关于网络不实信息的严正声明》，回应12月14日晚间部分网络平台出现的涉及该公司管理层的信息。 声明称，经核实，网络传播的涉及公司管理层的相关信息均无事实依据，系恶意编造的不实信息。公司已向公安机关报案，并对相关信息及传播线索进行了证据留存与保全。 中际旭创股份有限公司成立于2005年6月27日，董事长为刘圣。该公司是高速光互联解决方…",
+      "content": "12月15日凌晨，全球光模块龙头企业——中际旭创股份有限公司发布《关于网络不实信息的严正声明》，回应12月14日晚间部分网络平台出现的涉及该公司管理层的信息。\n声明称，经核实，网络传播的涉及公司管理层的相关信息均无事实依据，系恶意编造的不实信息。公司已向公安机关报案，并对相关信息及传播线索进行了证据留存与保全。\n中际旭创股份有限公司成立于2005年6月27日，董事长为刘圣。该公司是高速光互联解决方案提供商，专注于高端光模块与光通信技术创新，服务全球云计算与AI算力基础设施建设。\n该公司在高速率光\n......当中省略100字正文内容......\n模最大的IPO。\n长安街知事（微信ID：Capitalnews）注意到，这并非中际旭创今年首次公开回应市场上的“小作文”。\n7月12日，中际旭创披露投资者关系活动记录表，并对“近期市场针对公司及行业的‘小作文’较多”的情况，进行澄清。\n其中，关于公司故意压制股价的传言，中际旭创公司副总裁、董事会秘书王军回应称，公司不存在故意压制股价、收入延迟等情况，也不会刻意调整业绩。公司一贯注重资本市场形象和保护投资者利益，此类传言是对公司极大误解。\n以下为12月15日声明详情——\n来源：长安街知事微信公众号",
+      "sourceName": "m.toutiao.com",
+      "url": "https://www.toutiao.com/article/7719361882947158578/?&source=m_redirect",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "300394",
+      "name": "天孚通信",
+      "thscode": "300394.SZ",
+      "date": "2026-12-15",
+      "title": "全部注销！光模块龙头天孚通信，1.5亿元股份回购收官，股价较年内高点回撤超六成",
+      "snippet": "12月15日盘后，天孚通信(SZ300394，股价143.81元)发布《关于股份回购实施结果暨股份变动的公告》，宣布公司此前推出的股份回购方案已实施完毕，累计回购股份119.50万股，成交总金额1.4978亿元，回购股份将全部注销并减少注册资本。 从二级市场表现看，公司今年以来股价(前复权)总体走平，累计涨跌幅为-0.48%；但自6月3日盘中创下的年内高点373.67元(前复权)起算，至12月15…",
+      "content": " 12月15日盘后，天孚通信(SZ300394，股价143.81元)发布《关于股份回购实施结果暨股份变动的公告》，宣布公司此前推出的股份回购方案已实施完毕，累计回购股份119.50万股，成交总金额1.4978亿元，回购股份将全部注销并减少注册资本。 从二级市场表现看，公司今年以来股价(前复权)总体走平，累计涨跌幅为-0.48%；但自6月3日盘中创下的年内高点373.67元(前复权)起算，至12月15日收盘，股价回撤幅度达61.51%。12月15日公司股价收涨1.9%。回购1.5亿元收官，股份全部\n......当中省略1629字正文内容......\n升。资产负债表方面，截至三季度末，公司存货为12.74亿元，较上年末增长178.65%，公司在报告中说明，增加主要是战略性备货带来的原材料增加；预付款项9218.70万元，较上年末增长343.75%，主要是预付材料款增加。费用端，前三季度研发费用2.96亿元，同比增长47.71%，主要是研发项目投入及人力成本增加；财务费用6174.50万元，同比增加276.01%，主要是汇兑损失同比增加。 免责声明：本文内容与数据仅供参考，不构成投资建议，使用前请核实。据此操作，风险自担。 每日经济新闻版权所有",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c682911763.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "300394",
+      "name": "天孚通信",
+      "thscode": "300394.SZ",
+      "date": "2026-12-15",
+      "title": "天孚通信：已斥资约1.50亿元回购119.50万股股份，将全部注销",
+      "snippet": "上证智讯12月15日，天孚通信发布关于股份回购实施结果暨股份变动的公告称，截至公告披露日，公司本次回购方案已实施完成，实际回购时间区间为2026年11月12日至2026年12月14日。上述期间内，公司通过股份回购专用证券账户以集中竞价交易方式累计回购股份119.50万股，占公司目前总股本的0.1096%，最高成交价为150元/股，最低成交价为103.17元/股，成交总金额约1.50亿元(不含交易费…",
+      "content": " 上证智讯12月15日，天孚通信发布关于股份回购实施结果暨股份变动的公告称，截至公告披露日，公司本次回购方案已实施完成，实际回购时间区间为2026年11月12日至2026年12月14日。上述期间内，公司通过股份回购专用证券账户以集中竞价交易方式累计回购股份119.50万股，占公司目前总股本的0.1096%，最高成交价为150元/股，最低成交价为103.17元/股，成交总金额约1.50亿元(不含交易费用)。 公司本次回购实际使用资金总额已超过回购方案中不低于1.00亿元的资金总额下限，且不超过1.50亿元的资金总额上限，实际回购股份数量、使用资金总额、回购时间及价格区间与回购方案均不存在差异。 本次回购的119.50万股股份将全部用于注销并减少公司注册资本，公司后续将在中国证券登记结算有限责任公司深圳分公司办理股份注销及工商变更登记等事宜。以截至公告披露日公司股本结构测算，注销后公司总股本将由约10.91亿股减少至约10.90亿股。 本文由AI生成，不构成投资建议。",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c682916700.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "300394",
+      "name": "天孚通信",
+      "thscode": "300394.SZ",
+      "date": "2026-12-15",
+      "title": "天孚通信：公司累计回购股份119.50万股",
+      "snippet": "证券日报网讯 12月15日，天孚通信发布关于股份回购实施结果暨股份变动的公告称，截至本公告披露日，公司本次回购方案已实施完毕，实际回购时间区间为2026年11月12日至2026年12月14日，在上述期间内，公司累计通过股份回购专用证券账户以集中竞价交易方式回购股份119.50万股，占公司目前总股本的0.1096%，最高成交价为人民币150元/股，最低成交价为人民币103.17元/股，成交总金额为人…",
+      "content": " 证券日报网讯 12月15日，天孚通信发布关于股份回购实施结果暨股份变动的公告称，截至本公告披露日，公司本次回购方案已实施完毕，实际回购时间区间为2026年11月12日至2026年12月14日，在上述期间内，公司累计通过股份回购专用证券账户以集中竞价交易方式回购股份119.50万股，占公司目前总股本的0.1096%，最高成交价为人民币150元/股，最低成交价为人民币103.17元/股，成交总金额为人民币149,776,942.04元(不含交易费用)。",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c682913314.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "300502",
+      "name": "新易盛",
+      "thscode": "300502.SZ",
+      "date": "2026-12-15",
+      "title": "新易盛股价涨3.02%",
+      "snippet": "来源：新浪基金∞工作室 12月15日，新易盛涨3.02%，截至发稿，报189.38元/股，成交98.55亿元，换手率4.24%，总市值2641.35亿元。 资料显示，成都新易盛通信技术股份有限公司位于中国(四川)自由贸易试验区成都市双流区黄甲街道物联大道510号，成立日期2008年4月15日，上市日期2016年3月3日，公司主营业务涉及光模块的研发、生产和销售。主营业务收入构成为：光互联产品99.…",
+      "content": "来源：新浪基金∞工作室\n12月15日，新易盛涨3.02%，截至发稿，报189.38元/股，成交98.55亿元，换手率4.24%，总市值2641.35亿元。\n资料显示，成都新易盛通信技术股份有限公司位于中国(四川)自由贸易试验区成都市双流区黄甲街道物联大道510号，成立日期2008年4月15日，上市日期2016年3月3日，公司主营业务涉及光模块的研发、生产和销售。主营业务收入构成为：光互联产品99.87%，其他0.13%。\n从新易盛十大流通股东角度\n数据显示，国泰基金旗下1只基金位居新易盛十大流通\n......当中省略443字正文内容......\n59万股，持有股数1543.97万股，占基金净值比例为14.35%，位居第一大重仓股。根据测算，今日浮盈赚取约8569.04万元。\n国泰中证A500ETF（159338）三季度增持19.91万股，持有股数120.42万股，占基金净值比例为1.93%，位居第五大重仓股。根据测算，今日浮盈赚取约668.32万元。\n国泰创业板人工智能ETF（159388）三季度增持8000股，持有股数27.68万股，占基金净值比例为12.93%，位居第一大重仓股。根据测算，今日浮盈赚取约153.61万元。\n举报/反馈",
+      "sourceName": "百家号",
+      "url": "https://baijiahao.baidu.com/s?for=pc&id=1884620852973654569&wfr=spider",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "300750",
+      "name": "宁德时代",
+      "thscode": "300750.SZ",
+      "date": "2026-12-15",
+      "title": "宁德时代回应股价腰斩宁德时代400亿回购难挡股价腰斩",
+      "snippet": "来源：@中国经济网微博 【#宁德时代回应股价腰斩##宁德时代400亿回购难挡股价腰斩#】近期，宁德时代股价持续震荡下行，A股股价自今年五月盘中创下的历史高点已然“腰斩”。 12月9日盘中，宁德时代A股股价一度探至197.66元/股，这一幕颇具象征意味。自5月7日盘中触及467.35元/股的历史高点后，这只万亿市值龙头一路下行，截至12月15日收盘报205.30元/股，总市值为9604亿元。区间回撤…",
+      "content": "来源：@中国经济网微博\n【#宁德时代回应股价腰斩##宁德时代400亿回购难挡股价腰斩#】近期，宁德时代股价持续震荡下行，A股股价自今年五月盘中创下的历史高点已然“腰斩”。\n12月9日盘中，宁德时代A股股价一度探至197.66元/股，这一幕颇具象征意味。自5月7日盘中触及467.35元/股的历史高点后，这只万亿市值龙头一路下行，截至12月15日收盘报205.30元/股，总市值为9604亿元。区间回撤逾55%，市值较高点蒸发逾万亿元。而与此同时，公司正在推进A股史上规模数一数二的回购计划。\n宁德时代方面对媒体表示：“很多冲击其实是中短期的、可逆的，我们对未来保持盈利稳定是有信心的。”（中新经纬）",
+      "sourceName": "新浪财经",
+      "url": "https://finance.sina.cn/2026-12-15/detail-inkefsxf2063311.d.html",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "300750",
+      "name": "宁德时代",
+      "thscode": "300750.SZ",
+      "date": "2026-12-15",
+      "title": "宁德时代回应股价腰斩",
+      "snippet": "近期，宁德时代股价持续震荡下行，A股股价自今年五月盘中创下的历史高点已然“腰斩”。 12月9日盘中，宁德时代A股股价一度探至197.66元/股，这一幕颇具象征意味。自5月7日盘中触及467.35元/股的历史高点后，这只万亿市值龙头一路下行，截至12月15日收盘报205.30元/股，总市值为9604亿元。区间回撤逾55%，市值较高点蒸发逾万亿元。而与此同时，公司正在推进A股史上规模数一数二的回购计划…",
+      "content": "近期，宁德时代股价持续震荡下行，A股股价自今年五月盘中创下的历史高点已然“腰斩”。\n12月9日盘中，宁德时代A股股价一度探至197.66元/股，这一幕颇具象征意味。自5月7日盘中触及467.35元/股的历史高点后，这只万亿市值龙头一路下行，截至12月15日收盘报205.30元/股，总市值为9604亿元。区间回撤逾55%，市值较高点蒸发逾万亿元。而与此同时，公司正在推进A股史上规模数一数二的回购计划。\n宁德时代方面近日对中新经纬表示：“很多冲击其实是中短期的、可逆的，我们对未来保持盈利稳定是有信心的。”",
+      "sourceName": "中国能源网",
+      "url": "https://www.cnenergynews.cn/article/4URI9sgYbMz",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "600410",
+      "name": "华胜天成",
+      "thscode": "600410.SH",
+      "date": "2026-12-15",
+      "title": "华胜天成：连续三个交易日内收盘价格跌幅偏离值累计超过20%",
+      "snippet": "证券日报网讯 12月15日，华胜天成发布公告称，公司股票交易于2026年12月11日、12月14日、12月15日连续三个交易日内收盘价格跌幅偏离值累计超过20%，根据《上海证券交易所交易规则》的有关规定，属于股票交易异常波动的情形。经公司自查，并向公司主要股东王维航先生征询确认，其本人及其控制的公司未筹划涉及公司的重大资产重组、股份发行、重大交易类事项、业务重组、股份回购、股权激励、破产重整、重大…",
+      "content": " 证券日报网讯 12月15日，华胜天成发布公告称，公司股票交易于2026年12月11日、12月14日、12月15日连续三个交易日内收盘价格跌幅偏离值累计超过20%，根据《上海证券交易所交易规则》的有关规定，属于股票交易异常波动的情形。经公司自查，并向公司主要股东王维航先生征询确认，其本人及其控制的公司未筹划涉及公司的重大资产重组、股份发行、重大交易类事项、业务重组、股份回购、股权激励、破产重整、重大业务合作、引进战略投资者等重大事项。公司不存在应披露而未披露的重大信息，包括但不限于重大资产重组、发行股份、上市公司收购、债务重组、业务重组、资产剥离和资产注入等重大事项。",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c682915082.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "600410",
+      "name": "华胜天成",
+      "thscode": "600410.SH",
+      "date": "2026-12-15",
+      "title": "华胜天成：公司股票换手率远高于同行业数值，生产成本和销售等情况没有出现大幅波动",
+      "snippet": "近日，华胜天成(600410.SH)公告，公司股票交易于2026年12月11日、12月14日、12月15日连续三个交易日内日收盘价格跌幅偏离值累计超过20%，根据《上海证券交易所交易规则》的有关规定，属于股票交易异常波动的情形。 公司指出，公司股价剔除大盘和板块整体因素后的实际波动幅度较大，二级市场交易和估值受多方面因素影响，股票涨跌的波动风险较大。 根据同花顺数据显示，公司2026年12月15日…",
+      "content": " 近日，华胜天成(600410.SH)公告，公司股票交易于2026年12月11日、12月14日、12月15日连续三个交易日内日收盘价格跌幅偏离值累计超过20%，根据《上海证券交易所交易规则》的有关规定，属于股票交易异常波动的情形。 公司指出，公司股价剔除大盘和板块整体因素后的实际波动幅度较大，二级市场交易和估值受多方面因素影响，股票涨跌的波动风险较大。 根据同花顺数据显示，公司2026年12月15日股票的换手率为36.29%，软件和信息技术服务行业换手率平均值为3.84%，公司股票换手率远高于同\n......当中省略201字正文内容......\n制的公司未筹划涉及公司的重大资产重组、股份发行、重大交易类事项、业务重组、股份回购、股权激励、破产重整、重大业务合作、引进战略投资者等重大事项；公司不存在应披露而未披露的重大信息，包括但不限于重大资产重组、发行股份、上市公司收购、债务重组、业务重组、资产剥离和资产注入等重大事项。 公司未发现对公司股票交易价格可能产生重大影响的媒体报道、市场传闻或热点概念，也未发现公司董事、高级管理人员在公司股票异常波动期间买卖公司股票的情形；除公司已披露的事项外，未发现其他可能对公司股价产生较大影响的重大事件。",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c682911973.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "600410",
+      "name": "华胜天成",
+      "thscode": "600410.SH",
+      "date": "2026-12-15",
+      "title": "华胜天成：12月15日股票资金流向一览表",
+      "snippet": "截至发稿，华胜天成（600410）跌6.3%，报22.000元，成交额90.95亿元，换手率37.3%，振幅跌6.3%。 12月15日消息，华胜天成12月15日主力净流出1.73亿元，超大单净流出1304.23万元，大单净流出1.6亿元，散户净流入4.28亿元。 近5日资金流向一览见下表： 华胜天成（600410）主营业务为华胜天成。于2026年第三季度，华胜天成披露了其业绩表现，其中主营业务收入…",
+      "content": "截至发稿，华胜天成（600410）跌6.3%，报22.000元，成交额90.95亿元，换手率37.3%，振幅跌6.3%。\n12月15日消息，华胜天成12月15日主力净流出1.73亿元，超大单净流出1304.23万元，大单净流出1.6亿元，散户净流入4.28亿元。\n近5日资金流向一览见下表：\n华胜天成（600410）主营业务为华胜天成。于2026年第三季度，华胜天成披露了其业绩表现，其中主营业务收入13.31亿元，相较于去年同期46.36%。此外，公司归属于母公司的净利润为-1412.99万元，同比增长了-106.46%。在扣除所有非经常性损益后，净利润7837.88万元，同比增长56.65%。\n在所属通信SoC芯片概念2026年第三季度营业总收入同比增长中，瑞芯微、必易微、晶晨股份等8家是超过30%以上的企业；华胜天成、博通集成、乐鑫科技等6家位于20%-30%之间；泰凌微位于10%-20%之间；杰理科技、电科芯片、芯海科技等4家均不足10%。",
+      "sourceName": "南方财富网",
+      "url": "https://www.southmoney.com/gegu/zijinliuxiang/202612/67614176.html",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "600410",
+      "name": "华胜天成",
+      "thscode": "600410.SH",
+      "date": "2026-12-15",
+      "title": "华胜天成 | 算力发烫，利润遇冷",
+      "snippet": "如果一家公司前三季度营收增长20.83%、第三季度单季增长46.36%，归母净利润却是-2.59亿元，扣非净利润-2.19亿元，你会给它多少市值？市场的答案是277.85亿元。#华胜天成（600410）从11月2日收盘的11.23元，涨到12月8日的29.77元，涨幅165%；12月11日收于25.34元，总市值277.85亿元，市净率6.87倍。滚动净利润-5.9亿元，市盈率已经失去意义。 来源…",
+      "content": "如果一家公司前三季度营收增长20.83%、第三季度单季增长46.36%，归母净利润却是-2.59亿元，扣非净利润-2.19亿元，你会给它多少市值？市场的答案是277.85亿元。#华胜天成（600410）从11月2日收盘的11.23元，涨到12月8日的29.77元，涨幅165%；12月11日收于25.34元，总市值277.85亿元，市净率6.87倍。滚动净利润-5.9亿元，市盈率已经失去意义。\n来源：腾讯证券-日K线（收盘价）\n更夸张的是节奏。11月13日到12月4日，七个涨停；12月11日换手率\n......当中省略2112字正文内容......\n，有息负债22亿元，存货18亿元，5.3亿元减值已经证明，投资组合能反向吞噬利润。\n财报最终只回答一个问题：这家公司一年能赚多少钱。2025年的答案是0.28亿元，扣掉投资收益和公允价值变动，是-1.94亿元；2026年前三季度的答案是-2.59亿元，扣非-2.19亿元。算力订单在增长，毛利率还在11%徘徊；华为的故事讲得很响，供货不足100万元。股价一个多月涨了125%，利润还没有跟上。概念可以讲很久，利润只有一个数字。\n注：本文不构成任何投资建议。股市有风险，入市需谨慎。没有买卖就没有伤害。",
+      "sourceName": "格隆汇",
+      "url": "https://www.gelonghui.com/p/7765622",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "688498",
+      "name": "源杰科技",
+      "thscode": "688498.SH",
+      "date": "2026-12-15",
+      "title": "源杰科技，签订17.8亿大单",
+      "snippet": "源杰科技(688498.SH)公告称，公司近日收到A客户关于大功率激光器芯片产品的采购订单，订单金额约为17.8亿元(不含税)。若订单顺利实施，预计将对公司经营业绩产生积极影响。订单履行期间可能存在变更、中止或不可抗力等风险，部分产品型号可能调整，交付及收入确认节奏受产能爬坡影响。",
+      "content": "源杰科技(688498.SH)公告称，公司近日收到A客户关于大功率激光器芯片产品的采购订单，订单金额约为17.8亿元(不含税)。若订单顺利实施，预计将对公司经营业绩产生积极影响。订单履行期间可能存在变更、中止或不可抗力等风险，部分产品型号可能调整，交付及收入确认节奏受产能爬坡影响。",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c682905897.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "688498",
+      "name": "源杰科技",
+      "thscode": "688498.SH",
+      "date": "2026-12-15",
+      "title": "源杰科技：签订约17.8亿元大功率激光器芯片销售订单",
+      "snippet": "中证智能财讯源杰科技(688498)12月15日晚间公告，公司近日收到A客户关于大功率激光器芯片产品的采购订单，订单金额约为17.8亿元(不含税)。 公告显示，履行地点为买方指定的地点交付，订单生效条件为收到客户采购订单并确认生效，订单履行期限自订单生效之日起至采购订单义务履行完成。公告称，本次交易属于公司签订日常经营销售订单行为，若订单顺利实施，预计将会对公司经营业绩有积极影响。 资料显示，源杰…",
+      "content": "中证智能财讯源杰科技(688498)12月15日晚间公告，公司近日收到A客户关于大功率激光器芯片产品的采购订单，订单金额约为17.8亿元(不含税)。 公告显示，履行地点为买方指定的地点交付，订单生效条件为收到客户采购订单并确认生效，订单履行期限自订单生效之日起至采购订单义务履行完成。公告称，本次交易属于公司签订日常经营销售订单行为，若订单顺利实施，预计将会对公司经营业绩有积极影响。 资料显示，源杰科技聚焦于半导体激光器芯片行业，主营业务为半导体激光器芯片的研发、设计、生产与销售，目前公司的主要产品为半导体激光器芯片，主要应用于电信市场、数据中心市场等领域。经过多年研发与产业化积累，公司已建立了包含芯片设计、晶圆制造、芯片加工和测试的IDM全流程业务体系，拥有多条覆盖MOCVD外延生长、光栅工艺、光波导制作、金属化工艺、端面镀膜、自动化芯片测试、芯片高频测试、可靠性测试验证等全流程自主可控的生产线。",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c682914665.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "688498",
+      "name": "源杰科技",
+      "thscode": "688498.SH",
+      "date": "2026-12-15",
+      "title": "源杰科技：签订约17.8亿元大功率激光器芯片采购订单",
+      "snippet": "源杰科技：签订约17.8亿元大功率激光器芯片采购订单财联社12月15日电，源杰科技(688498.SH)公告称，公司近日收到A客户关于大功率激光器芯片产品的采购订单，订单金额约为17.8亿元(不含税)。若订单顺利实施，预计将对公司经营业绩产生积极影响。订单履行期间可能存在变更、中止或不可抗力等风险，部分产品型号可能调整，交付及收入确认节奏受产能爬坡影响。",
+      "content": "源杰科技：签订约17.8亿元大功率激光器芯片采购订单财联社12月15日电，源杰科技(688498.SH)公告称，公司近日收到A客户关于大功率激光器芯片产品的采购订单，订单金额约为17.8亿元(不含税)。若订单顺利实施，预计将对公司经营业绩产生积极影响。订单履行期间可能存在变更、中止或不可抗力等风险，部分产品型号可能调整，交付及收入确认节奏受产能爬坡影响。",
+      "sourceName": "财联社",
+      "url": "https://api3.cls.cn/share/article/2562698?os=ios&sv=2.1.6&app=stib",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "688498",
+      "name": "源杰科技",
+      "thscode": "688498.SH",
+      "date": "2026-12-15",
+      "title": "源杰科技拿下17.8亿元大单，金额超前三季度营收！股价较年内高点回撤超60%",
+      "snippet": "12月15日盘后，源杰科技（688498.SH，728.81元）披露，公司近日收到A客户关于大功率激光器芯片产品的采购订单，订单金额约为17.80亿元人民币（不含税）。 这笔订单的金额，已经超过源杰科技今年前三季度的营业收入。受益于数据中心领域CW激光器产品放量，公司前三季度归母净利润同比增长866.88%。与此同时，源杰科技股价经历了从首次站上千元到较年内高位回撤超六成的剧烈起伏。 A客户订单金…",
+      "content": "12月15日盘后，源杰科技（688498.SH，728.81元）披露，公司近日收到A客户关于大功率激光器芯片产品的采购订单，订单金额约为17.80亿元人民币（不含税）。 这笔订单的金额，已经超过源杰科技今年前三季度的营业收入。受益于数据中心领域CW激光器产品放量，公司前三季度归母净利润同比增长866.88%。与此同时，源杰科技股价经历了从首次站上千元到较年内高位回撤超六成的剧烈起伏。 A客户订单金额超过源杰科技前三季度营收 据源杰科技《关于签订日常经营重大订单的公告》，此次A客户采购大功率激光器\n......当中省略1370字正文内容......\n，其盘中股价一度超越贵州茅台，成为A股新晋“股王”。6月30日，公司股价收报1886元，处于年内收盘高位。 进入下半年，源杰科技股价震荡回落。行情数据显示，7月末公司股价收于1091.47元，9月末一度回升至1613元，10月末又跌至688.99元。11月，公司股价盘中最低触及553.73元。 12月15日，源杰科技股价上涨0.85%，收报728.81元，以当日收盘价计算，公司股价较年内高位回撤约61.36%。 免责声明：本文内容与数据仅供参考，不构成投资建议，使用前请核实。据此操作，风险自担。",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c682909510.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "688825",
+      "name": "长鑫科技",
+      "thscode": "688825.SH",
+      "date": "2026-12-15",
+      "title": "长鑫科技最新公告：拟以25亿元至50亿元回购公司股份其中5亿元至10亿元用于注销并减少注册资本",
+      "snippet": "长鑫科技最新公告：拟以25亿元至50亿元回购公司股份其中5亿元至10亿元用于注销并减少注册资本长鑫科技 ( 688825.SH ) 公告称，公司拟以集中竞价交易方式回购股份，回购金额不低于 25 亿元且不超过 50 亿元，回购价格不超过 63.78 元 / 股。回购股份将用于股权激励 / 员工持股计划、注销并减少注册资本及维护公司价值及股东权益。其中，用于股权激励或员工持股计划的回购金额为 5 亿…",
+      "content": "长鑫科技最新公告：拟以25亿元至50亿元回购公司股份其中5亿元至10亿元用于注销并减少注册资本长鑫科技 ( 688825.SH ) 公告称，公司拟以集中竞价交易方式回购股份，回购金额不低于 25 亿元且不超过 50 亿元，回购价格不超过 63.78 元 / 股。回购股份将用于股权激励 / 员工持股计划、注销并减少注册资本及维护公司价值及股东权益。其中，用于股权激励或员工持股计划的回购金额为 5 亿元至 10 亿元，用于注销并减少注册资本的为 5 亿元至 10 亿元，用于维护公司价值及股东权益的为 15 亿元至 30 亿元。回购期限为股东会审议通过后 12 个月内，其中维护公司价值及股东权益部分在 3 个月内实施。 以上内容为证券之星据公开信息整理，仅供参考不构成投资建议。",
+      "sourceName": "ZAKER新闻",
+      "url": "https://app.myzaker.com/news/article.php?pk=6b2146038e9f09714206eacb",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "688825",
+      "name": "长鑫科技",
+      "thscode": "688825.SH",
+      "date": "2026-12-15",
+      "title": "长鑫科技大动作，最高50亿元！",
+      "snippet": "编辑|何小桃 文多 易启江 校对|程鹏 12月15日晚间，长鑫科技（SH688825，股价40.07元）披露《关于以集中竞价交易方式回购公司股份的回购报告书》。公司拟使用自有或自筹资金25亿元至50亿元回购股份，回购价格上限为63.78元/股。 从董事会首次审议回购方案到股东会通过调整后的方案，长鑫科技将回购金额上限从20亿元提高至50亿元。此番加码回购的背后，是公司前三季度归母净利润突破1300…",
+      "content": "编辑|何小桃 文多 易启江 校对|程鹏\n12月15日晚间，长鑫科技（SH688825，股价40.07元）披露《关于以集中竞价交易方式回购公司股份的回购报告书》。公司拟使用自有或自筹资金25亿元至50亿元回购股份，回购价格上限为63.78元/股。\n从董事会首次审议回购方案到股东会通过调整后的方案，长鑫科技将回购金额上限从20亿元提高至50亿元。此番加码回购的背后，是公司前三季度归母净利润突破1300亿元，股价却在上市后经历大幅回调。\n拟最高投入40亿元回购股份\n相关股份用于注销\n根据回购报告书，长\n......当中省略1340字正文内容......\n。\n回购报告书显示，截至11月6日，长鑫科技收盘价为40.41元/股，连续20个交易日内收盘价格跌幅累计达到20%，符合《上海证券交易所上市公司自律监管指引第7号——回购股份》第二条规定的“为维护公司价值及股东权益所必需”的情形。\n此后，长鑫科技股价继续下探，11月27日当周一度跌至32.17元/股，进入12月后逐步回升至40元/股附近。\n长鑫科技在此次回购报告书中披露，公司已在中国证券登记结算有限责任公司上海分公司开立股份回购专用证券账户，将在回购期限内根据市场情况择机作出回购决策并予以实施。",
+      "sourceName": "新浪财经",
+      "url": "https://finance.sina.cn/2026-12-15/detail-inkefsxi9593702.d.html?cid=79649&node_id=79649&vt=4",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "688825",
+      "name": "长鑫科技",
+      "thscode": "688825.SH",
+      "date": "2026-12-15",
+      "title": "长鑫科技，重要公告",
+      "snippet": "1、长鑫科技公告，公司计划以集中竞价交易方式回购股份，回购金额不低于25亿元且不超过50亿元，回购价格不超过63.78元/股。回购股份将用于股权激励/员工持股计划、注销并减少注册资本及维护公司价值及股东权益。回购期限为股东会审议通过后12个月内。 2、12月15日，长鑫科技股价下跌0.57%，报40.07元/股，总市值为27201亿元。 12月15日晚，长鑫科技（688825）公告称，公司拟以集中…",
+      "content": "1、长鑫科技公告，公司计划以集中竞价交易方式回购股份，回购金额不低于25亿元且不超过50亿元，回购价格不超过63.78元/股。回购股份将用于股权激励/员工持股计划、注销并减少注册资本及维护公司价值及股东权益。回购期限为股东会审议通过后12个月内。 2、12月15日，长鑫科技股价下跌0.57%，报40.07元/股，总市值为27201亿元。\n12月15日晚，长鑫科技（688825）公告称，公司拟以集中竞价交易方式回购股份，回购金额不低于25亿元且不超过50亿元，回购价格不超过63.78元/股。回购股\n......当中省略114字正文内容......\n东权益的为15亿元至30亿元。回购期限为股东会审议通过后12个月内，其中维护公司价值及股东权益部分在3个月内实施。\n数据显示，12月15日，长鑫科技（688825）股价下跌0.57%，报40.07元/股，总市值为27201亿元。\n7月27日，长鑫科技（688825）在上交所科创板上市，发行价8.66元/股。8月17日，长鑫科技（688825）收报61.8元/股，股价创历史新高；10月以来，长鑫科技（688825）股价持续下跌；11月27日以来，该股股价逐步走强，截至今日收盘，股价累计涨超20%。",
+      "sourceName": "同花顺财经",
+      "url": "https://stock.10jqka.com.cn/20261215/c682916403.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "002384",
+      "name": "东山精密",
+      "thscode": "002384.SZ",
+      "date": "2026-12-15",
+      "title": "前三季度赚了52亿，转身规划51亿投资，东山精密要干啥？",
+      "snippet": "2026年8月份，东山精密公告提到，综合考虑公司战略规划、项目实施需要以及AI算力行业发展态势，拟将索尔思光电在常州、泰国、盐城等地实施的光芯片及光模块扩建项目新增投资5亿美元，项目总投资由原来的12亿美元调增至17亿美元。此外，2026年10月份，东山精密挂牌港交所主板，假设超额配售权未获行使，募资净额估计约97.17亿港元，其中约64.5%用于新建产线及现有产线升级，重点投向高速EML芯片、光…",
+      "content": "2026年8月份，东山精密公告提到，综合考虑公司战略规划、项目实施需要以及AI算力行业发展态势，拟将索尔思光电在常州、泰国、盐城等地实施的光芯片及光模块扩建项目新增投资5亿美元，项目总投资由原来的12亿美元调增至17亿美元。此外，2026年10月份，东山精密挂牌港交所主板，假设超额配售权未获行使，募资净额估计约97.17亿港元，其中约64.5%用于新建产线及现有产线升级，重点投向高速EML芯片、光模块与珠海超毅高端AI PCB等。产能扩到17亿美元的量级之后，公司开始为更远的时间下单。第三步，中长期布局。2026年12月8日，东山精密公告称与苏州市吴中区人民政府签署合作框架协议，预计总投资目标约51亿元，项目包括集团总部项目约8亿元、光模块项目约10亿元、光芯片项目约10亿元、维信电子扩产项目约2亿美元、参与设立总规模约10亿元的CVC产业投资基金。值得一提的是，五项均为“拟规划”或“拟参与设立”的框架性安排：其中维信电子扩产项目拟以利润再投资方式建设（公告未披露具体产品与产线），光模块、光芯片为拟新建，CVC基金公司仅认购部分份额，对公司2026年度财务状况和经营成果不构成重大影响\n......以上仅为正文内容节选\n",
+      "sourceName": "新浪财经",
+      "url": "https://finance.sina.cn/stock/ssgs/2026-12-15/detail-inkefhip9612388.d.html?cid=76707&node_id=76707&vt=4",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "002268",
+      "name": "电科网安",
+      "thscode": "002268.SZ",
+      "date": "2026-12-15",
+      "title": "电科网安融资余额最新数据：11.26亿元，较前一交易日增加1054.56万元",
+      "snippet": "电科网安12月14日融资余额 同花顺iFind数据显示，截至2026年12月14日，电科网安收盘价为25.73元，上涨4.68%。当日融资余额为11.26亿元，较前一交易日的11.16亿元增加约1054.56万元。融资买入额为3.86亿元，融资净买入1054.56万元。 电科网安近一个月融资余额变化 从近一个月的变化来看，电科网安融资余额由11月16日的7.34亿元升至12月14日的11.26亿元…",
+      "content": "电科网安12月14日融资余额 同花顺iFind数据显示，截至2026年12月14日，电科网安收盘价为25.73元，上涨4.68%。当日融资余额为11.26亿元，较前一交易日的11.16亿元增加约1054.56万元。融资买入额为3.86亿元，融资净买入1054.56万元。 电科网安近一个月融资余额变化 从近一个月的变化来看，电科网安融资余额由11月16日的7.34亿元升至12月14日的11.26亿元，期间增加约3.92亿元，涨幅约53.5%；融资余额占流通市值的比例由6.63%降至5.18%，下降\n......当中省略333字正文内容......\n仓期限和投资者偿还行为等因素影响，不宜作为判断资金态度或股价后续走势的依据。 电科网安融资余额常见问题 Q：截至2026年12月14日，电科网安的融资余额为多少？ A：据同花顺iFind数据，截至2026年12月14日，电科网安融资余额为11.26亿元，较前一交易日增加1054.56万元。 Q：电科网安最近融资资金是净买入还是净偿还？ A：最近20个交易日中，电科网安共有5个交易日融资净买入、15个交易日融资净偿还，区间累计融资净买入3.92亿元。 以上内容仅为客观数据整理，不构成任何投资建议。",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c682883944.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "002268",
+      "name": "电科网安",
+      "thscode": "002268.SZ",
+      "date": "2026-12-15",
+      "title": "电科网安股票：12月15日资金流向查询",
+      "snippet": "12月15日，收盘电科网安股票跌9.44%，当前价格为23.300元，成交额达到38.25亿元，换手率16.66%，公司的总市值为217.58亿元。 12月15日消息，电科网安主力资金净流出2.52亿元，超大单资金净流出1.01亿元，散户资金净流入2.39亿元。 近5日资金流向一览见下表： 电科网安（002268）主营业务为卫士通。电科网安2026年第三季度财报显示，公司主营收入1.77亿元，同比…",
+      "content": "12月15日，收盘电科网安股票跌9.44%，当前价格为23.300元，成交额达到38.25亿元，换手率16.66%，公司的总市值为217.58亿元。\n12月15日消息，电科网安主力资金净流出2.52亿元，超大单资金净流出1.01亿元，散户资金净流入2.39亿元。\n近5日资金流向一览见下表：\n电科网安（002268）主营业务为卫士通。电科网安2026年第三季度财报显示，公司主营收入1.77亿元，同比-34.12%；归母净利润-4166.18万元，同比-5.14%；扣非净利润-5261.77万元，同比-13.42%。\n在所属汽车出海概念2026年第三季度营业总收入同比增长中，中远海特、爱柯迪、伯特利等12家是超过30%以上的企业；保隆科技、银轮股份、华阳集团等5家位于20%-30%之间；南山铝业、广汽集团、中国汽研、新泉股份、旭升集团等12家位于10%-20%之间；宇通客车、上汽集团、福田汽车、江淮汽车等28家均不足10%。",
+      "sourceName": "南方财富网",
+      "url": "https://www.southmoney.com/gegu/zijinliuxiang/202612/67617240.html",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "002463",
+      "name": "沪电股份",
+      "thscode": "002463.SZ",
+      "date": "2026-12-15",
+      "title": "沪电股份：公司整体产能持续保持高位运行，订单需求充沛，营收与盈利已连续多季创新高",
+      "snippet": "12月15日，沪电股份(002463.SZ)发布投资者活动记录表。公司整体产能持续保持高位运行，订单需求充沛，营收与盈利已连续多个季度创下历史新高，公司基本面持续向好，各项业务稳步推进，发展动能持续积蓄。公司正有序推进资本开支，以匹配下游需求结构性增长，在各生产基地持续推进针对性技改，提升现有产能效率与技术能力；并统筹规划多个新建项目，通过分阶段、节奏化的“升级式”扩容，动态抢抓行业结构性增长机遇…",
+      "content": " 12月15日，沪电股份(002463.SZ)发布投资者活动记录表。公司整体产能持续保持高位运行，订单需求充沛，营收与盈利已连续多个季度创下历史新高，公司基本面持续向好，各项业务稳步推进，发展动能持续积蓄。公司正有序推进资本开支，以匹配下游需求结构性增长，在各生产基地持续推进针对性技改，提升现有产能效率与技术能力；并统筹规划多个新建项目，通过分阶段、节奏化的“升级式”扩容，动态抢抓行业结构性增长机遇。同时，公司在泰国全力推动生产基地从产能爬坡期逐步迈入高效规模化运营期，并围绕供应链安全与韧性建设，主动深化与供应链伙伴的协同创新机制，以筑牢供应链安全屏障。",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c682911817.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "002463",
+      "name": "沪电股份",
+      "thscode": "002463.SZ",
+      "date": "2026-12-15",
+      "title": "沪电股份：应用于1.6T交换机的产品已实现批量出货，并推进3.2T交换机配套的产品预研",
+      "snippet": "沪电股份：应用于1.6T交换机的产品已实现批量出货，并推进3.2T交换机配套的产品预研12月15日，沪电股份(002463.SZ)发布投资者活动记录表。首先，公司提及近期资本市场行情波动比较大，基于对公司长期价值的认可和对公司未来发展的坚定信心，并结合公司经营状况、主营业务发展前景、财务状况等因素，公司董事会决议通过集中竞价交易方式回购部分公司股份，本次回购的资金总额不低于人民币5亿元(含)且不超…",
+      "content": "沪电股份：应用于1.6T交换机的产品已实现批量出货，并推进3.2T交换机配套的产品预研12月15日，沪电股份(002463.SZ)发布投资者活动记录表。首先，公司提及近期资本市场行情波动比较大，基于对公司长期价值的认可和对公司未来发展的坚定信心，并结合公司经营状况、主营业务发展前景、财务状况等因素，公司董事会决议通过集中竞价交易方式回购部分公司股份，本次回购的资金总额不低于人民币5亿元(含)且不超过人民币10亿元(含)，同时公司实际控制人拟增持金额为不低于人民币2000万元(含)且不超过人民币3000万元(含)。关于2026年前三季度公司经营业绩，公司已披露2026年第三季度报告，受益于高速交换机、AI服务器、高性能计算及智能汽车等应用领域的结构性需求，叠加公司产品结构的持续优化，2026年前三季度公司营业收入和净利润较上年同期均有较快增长，前三季度公司营业收入约232.25亿元，比上年同期增长约71.88%；净利润约56.22亿元，比上年同期增长约106.87%。同时，泰国子公司已从产能爬坡期逐步迈入规模化运营期，2026年前三季度实现扭亏为盈\n......以上仅为正文内容节选\n",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c682911819.shtml",
+      "source": "iFinD MCP · search_news"
+    },
+    {
+      "kind": "news",
+      "code": "002463",
+      "name": "沪电股份",
+      "thscode": "002463.SZ",
+      "date": "2026-12-15",
+      "title": "沪电股份获2家机构调研：2026年前三季度公司营业收入约232.25亿元（附调研问答）",
+      "snippet": "沪电股份获2家机构调研：2026年前三季度公司营业收入约232.25亿元（附调研问答）沪电股份12月16日发布投资者关系活动记录表，公司于2026年12月15日接受2家机构调研。投资者关系活动主要内容介绍： 近期资本市场行情波动比较大，基于对公司长期价值的认可和对公司未来发展的坚定信心，并结合公司经营状况、主营业务发展前景、财务状况等因素，公司董事会决议通过集中竞价交易方式回购部分公司股份，本次回…",
+      "content": "沪电股份获2家机构调研：2026年前三季度公司营业收入约232.25亿元（附调研问答）沪电股份12月16日发布投资者关系活动记录表，公司于2026年12月15日接受2家机构调研。投资者关系活动主要内容介绍： 近期资本市场行情波动比较大，基于对公司长期价值的认可和对公司未来发展的坚定信心，并结合公司经营状况、主营业务发展前景、财务状况等因素，公司董事会决议通过集中竞价交易方式回购部分公司股份，本次回购的资金总额不低于人民币5亿元（含）且不超过人民币10亿元（含），同时公司实际控制人拟增持金额为不低于人民币2,000万元（含）且不超过人民币3,000万元（含）。问：2026年前三季度公司经营业绩 答：公司已披露2026年第三季度报告，受益于高速交换机、AI服务器、高性能计算及智能汽车等应用领域的结构性需求，叠加公司产品结构的持续优化，2026年前三季度公司营业收入和净利润较上年同期均有较快增长，前三季度公司营业收入约232.25亿元，比上年同期增长约71.88%；净利润约56.22亿元，比上年同期增长约106.87%。同时，泰国子公司已从产能爬坡期逐步迈入规模化运营期，2026年前三季度实现扭亏为盈\n......以上仅为正文内容节选\n",
+      "sourceName": "同花顺财经",
+      "url": "http://news.10jqka.com.cn/19700122/c682915749.shtml",
+      "source": "iFinD MCP · search_news"
+    }
+  ],
+  "trending": [
+    {
+      "rank": 1,
+      "title": "京东决定向追觅注资，“助其尽可能走出当前困境”",
+      "heat": 54.9,
+      "sourceName": "凤凰网",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODAxMjU2MA==&chksm=bf71ec32a20dc74f99216ac15dfde66ba860bc7a7351df3b1b28e0c86856364271b964ceeab0&idx=1&mid=2649808052&sn=78ea5b3e3e888d54f446f07aab33e088",
+      "snippet": "摘要： 俞浩此前被曝赴北京寻求融资 12月22日，京东集团发布声明称，决定向追觅科技注资，帮助其尽可能走出当前困境，恢复经营连续性。 此前，追觅创始人兼CEO俞浩被曝前往北京寻求融资，并与京东方面接洽。12月22日，鞭牛士援引其获取的信息称，俞浩曾亲自赴北京谈判融资，但并未见到京东集团创始人刘强东，双方谈判据称未能达成一致。不过，这一说法尚未得到京东或追觅官方证实。 12月19日，还有网友在北京首…"
+    },
+    {
+      "rank": 2,
+      "title": "永悦科技：实控人陈翔因涉嫌违规披露、不披露重要信息罪被提起公诉",
+      "heat": 32.8,
+      "sourceName": "证券时报网",
+      "url": "https://qzs.stcn.com/article/detail/660797.html",
+      "snippet": "人民财讯12月22日电，永悦科技(603879)12月22日公告，近日公司自实际控制人陈翔处获悉，陈翔因涉嫌违规披露、不披露重要信息罪被提起公诉，泉州市人民检察院对其出具了《起诉书》。12月21日，泉州市中级人民法院对其出具了《取保候审决定书》，陈翔被采取强制措施由此前的监视居住变为取保候审，其本人目前处于取保候审的状态。截至目前，陈翔未在公司担任董事、高级管理人员或其他任何职务，公司日常生产经营…"
+    },
+    {
+      "rank": 3,
+      "title": "A股特别提示：黄仁勋发表年终信，英伟达将从地球上AI工厂走向太空计算",
+      "heat": 31.53,
+      "sourceName": "国金证券第5小时",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MjU2MzY1MQ==&chksm=916ce75e665beffcd8431cff3e35acd4748458b39fe8de6c07d9bcd52954e9a3f3986de5d23a&idx=1&mid=2247572501&sn=d5a3c4e746014c80c7975fef87ea968c",
+      "snippet": "22 星期二 2026年12月 新股申购：宇隆科技301698.SZ 1、国家发改委主任郑栅洁主持召开民营企业座谈会，与粮油加工、工程机械制造等领域5家企业负责人深入交流，围绕落实中央经济工作会议决策部署、推动经济持续向新向优向好发展听取意见建议。郑栅洁表示，国家发改委将不折不扣落实好党中央和国务院决策部署，把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策，加力稳就业、稳企业、…"
+    },
+    {
+      "rank": 4,
+      "title": "MiniMax与四家EDA龙头企业达成战略合作",
+      "heat": 27.08,
+      "sourceName": "财闻",
+      "url": "https://www.caiwennews.com/article/1759270.shtml",
+      "snippet": "12月22日，国产大模型企业MiniMax官微宣布，与华大九天(301269.SZ)、概伦电子(688206.SH)、鸿芯微纳、芯和半导体四家国内领先的电子设计自动化(EDA)企业及国家集成电路设计自动化技术创新中心(EDA国创中心)达成战略合作，围绕芯片设计智能体研发、模拟与数字芯片设计、先进封装等方向展开深度合作。此前，MiniMax已将电路工程纳入M4的强化学习训练体系，并联合华大九天、中国…"
+    },
+    {
+      "rank": 5,
+      "title": "涉嫌内幕交易罪，南卫股份实控人李平被检察机关批准逮捕",
+      "heat": 23.89,
+      "sourceName": "大河财立方",
+      "url": "https://app.dahecube.com/nweb/spider/20261222/913440n6133ca039d0.htm",
+      "snippet": "大河财立方12月22日消息，南卫股份(603880.SH)公告称，公司收到实际控制人李平家属通知，李平因2023年公开市场减持涉嫌内幕交易罪被检察机关批准逮捕。目前公司生产经营正常，李平未在公司任职，该事项不会对日常经营构成重大影响。"
+    },
+    {
+      "rank": 6,
+      "title": "金科股份连续20日收盘价低于1元 12月23日起停牌将被终止上市",
+      "heat": 23.47,
+      "sourceName": "财闻",
+      "url": "https://www.caiwennews.com/article/1760399.shtml",
+      "snippet": "12月22日，金科股份(000656.SZ)公告称，截至2026年12月22日，公司股票收盘价格已连续二十个交易日均低于1元，触及交易类强制退市情形，公司股票将被深交所终止上市交易。根据《股票上市规则》相关规定，公司股票将自2026年12月23日开市起停牌。因触及交易类强制退市情形而终止上市的股票不进入退市整理期。公告称，深交所自公司股票停牌之日起五个交易日内向公司发出拟终止股票上市的事先告知书。…"
+    },
+    {
+      "rank": 7,
+      "title": "君亭酒店：终止筹划控制权变更事项，股票复牌",
+      "heat": 23.09,
+      "sourceName": "界面",
+      "url": "https://www.jiemian.com/article/15476336.html",
+      "snippet": "君亭酒店12月22日公告称，公司收到控股股东吴启元通知，其筹划的公司控制权变更事项因交易对方未就相关事项达成预期进度，经慎重考虑并友好协商，交易双方决定终止本次筹划。公司股票自2026年12月23日上午开市起复牌。终止事项不会对公司正常经营、财务状况及持续盈利能力构成重大不利影响。"
+    },
+    {
+      "rank": 8,
+      "title": "蓝帆医疗：控股股东筹划控制权变更 12月23日起停牌",
+      "heat": 21.79,
+      "sourceName": "财闻",
+      "url": "https://www.caiwennews.com/article/1759654.shtml",
+      "snippet": "12月22日，蓝帆医疗(002382.SZ)公告称，公司收到实际控制人李振平通知，其正在筹划公司控制权变更事项，该事项可能导致控股股东淄博蓝帆投资的控制权发生变更，进而导致公司控制权发生变更；预计不会影响蓝帆投资直接持有公司23.30%股份。鉴于该事项尚存在重大不确定性，为维护投资者利益，避免对公司股价造成重大影响，公司股票自12月23日开市起停牌，预计停牌时间不超过2个交易日。停牌期间，公司将根…"
+    },
+    {
+      "rank": 9,
+      "title": "300105创始人逝世，享年78岁",
+      "heat": 21.39,
+      "sourceName": "上海证券报·中国证券网",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MDIwNDEyMg==&chksm=bce8929698e657e11bdc961091dd8dd3fc2d038dbb0bb5a364abe9232687ed794834cfcffdf3&idx=1&mid=2651285491&sn=fda28d36bcfe05596bf263329071def7",
+      "snippet": "12月22日，龙源技术发布讣告：公司老领导、创始人王雨蓬，因病逝世，享年78岁。 图源：龙源技术官方微信 据公司官网，龙源技术成立于1998年12月26日，隶属于世界500强企业——国家能源集团，2010年在深交所创业板上市（300105），是一家专注于低碳节能与综合能源技术研发与应用的国家高新技术企业、国家级专精特新“小巨人”、国家级绿色工厂。"
+    },
+    {
+      "rank": 10,
+      "title": "暴涨151.7%！云台相机爆火，影石销量环比狂飙87.4%",
+      "heat": 20.95,
+      "sourceName": "证券市场周刊",
+      "url": "https://static.weeklyonstock.com/26/1222/qdy163821.html",
+      "snippet": "过去几年，消费电子共同的关键词可能是“换机放缓”。IDC最新的2026年第三季度数据印证了这种冷意：全球智能手机出货量同比下降21.2%，PC与平板合计下滑19.3%。大盘承压之际，手持智能相机却走出独立行情：单季出货接近673万台、销售额突破210亿元人民币，同比分别增长约55%和71%。影石Insta360单季出货约133万台，环比增长15.6%，领跑全行业。12月21日，“马尔福”扮演者汤姆…"
+    }
+  ],
+  "counts": {
+    "quotes": 12,
+    "hotWatchHits": 10,
+    "anomalies": 10,
+    "announcements": 20,
+    "news": 48,
+    "trending": 10
+  },
+  "diagnostics": {
+    "fuyao": {
+      "prices_snapshot": {
+        "ok": true,
+        "durationMs": 499
+      },
+      "valuations_snapshot": {
+        "ok": true,
+        "durationMs": 138
+      },
+      "hot_stock_list": {
+        "ok": true,
+        "durationMs": 138
+      },
+      "limit_up_pool": {
+        "ok": true,
+        "durationMs": 123
+      },
+      "limit_down_pool": {
+        "ok": true,
+        "durationMs": 128
+      },
+      "anomaly_analysis_list": {
+        "ok": true,
+        "durationMs": 361
+      },
+      "totalMs": 1387,
+      "missingQuotes": [],
+      "missingValuations": [],
+      "mcp_snapshot_crosscheck": {
+        "ok": true,
+        "durationMs": 490
+      }
+    },
+    "ifind": {
+      "tools_list": {
+        "ok": true,
+        "durationMs": 86
+      },
+      "notice_300308": {
+        "ok": true,
+        "count": 4,
+        "chosenQuery": "中际旭创 最新公告",
+        "tried": [
+          {
+            "query": "中际旭创 最新公告",
+            "count": 4
+          }
+        ]
+      },
+      "news_300308": {
+        "ok": true,
+        "count": 4
+      },
+      "notice_300394": {
+        "ok": true,
+        "count": 4,
+        "chosenQuery": "天孚通信 最新公告",
+        "tried": [
+          {
+            "query": "天孚通信 最新公告",
+            "count": 4
+          }
+        ]
+      },
+      "news_300394": {
+        "ok": true,
+        "count": 4
+      },
+      "notice_300502": {
+        "ok": false,
+        "count": 0,
+        "chosenQuery": null,
+        "tried": [
+          {
+            "query": "新易盛 最新公告",
+            "count": 0,
+            "note": "# 查询结果 抱歉，本次新闻搜索结果为空 # 可能原因 -1.时间参数区间过于严格，导致期间没有符合要求的相关新闻 -2"
+          },
+          {
+            "query": "新易盛 近期重大事项公告",
+            "count": 0,
+            "note": "# 查询结果 抱歉，本次新闻搜索结果为空 # 可能原因 -1.时间参数区间过于严格，导致期间没有符合要求的相关新闻 -2"
+          },
+          {
+            "query": "新易盛 公告",
+            "count": 0,
+            "note": "# 查询结果 抱歉，本次新闻搜索结果为空 # 可能原因 -1.时间参数区间过于严格，导致期间没有符合要求的相关新闻 -2"
+          }
+        ]
+      },
+      "news_300502": {
+        "ok": true,
+        "count": 4
+      },
+      "notice_300750": {
+        "ok": true,
+        "count": 4,
+        "chosenQuery": "宁德时代 最新公告",
+        "tried": [
+          {
+            "query": "宁德时代 最新公告",
+            "count": 4
+          }
+        ]
+      },
+      "news_300750": {
+        "ok": true,
+        "count": 4
+      },
+      "notice_600410": {
+        "ok": true,
+        "count": 3,
+        "chosenQuery": "华胜天成 最新公告",
+        "tried": [
+          {
+            "query": "华胜天成 最新公告",
+            "count": 3
+          }
+        ]
+      },
+      "news_600410": {
+        "ok": true,
+        "count": 4
+      },
+      "notice_688256": {
+        "ok": true,
+        "count": 1,
+        "chosenQuery": "寒武纪 最新公告",
+        "tried": [
+          {
+            "query": "寒武纪 最新公告",
+            "count": 1
+          }
+        ]
+      },
+      "news_688256": {
+        "ok": true,
+        "count": 4
+      },
+      "notice_688498": {
+        "ok": true,
+        "count": 4,
+        "chosenQuery": "源杰科技 最新公告",
+        "tried": [
+          {
+            "query": "源杰科技 最新公告",
+            "count": 4
+          }
+        ]
+      },
+      "news_688498": {
+        "ok": true,
+        "count": 4
+      },
+      "notice_688825": {
+        "ok": true,
+        "count": 4,
+        "chosenQuery": "长鑫科技 最新公告",
+        "tried": [
+          {
+            "query": "长鑫科技 最新公告",
+            "count": 4
+          }
+        ]
+      },
+      "news_688825": {
+        "ok": true,
+        "count": 4
+      },
+      "notice_000158": {
+        "ok": true,
+        "count": 2,
+        "chosenQuery": "常山北明 最新公告",
+        "tried": [
+          {
+            "query": "常山北明 最新公告",
+            "count": 2
+          }
+        ]
+      },
+      "news_000158": {
+        "ok": true,
+        "count": 4
+      },
+      "notice_002384": {
+        "ok": false,
+        "count": 0,
+        "chosenQuery": null,
+        "tried": [
+          {
+            "query": "东山精密 最新公告",
+            "count": 0,
+            "note": "# 查询结果 抱歉，本次新闻搜索结果为空 # 可能原因 -1.时间参数区间过于严格，导致期间没有符合要求的相关新闻 -2"
+          },
+          {
+            "query": "东山精密 近期重大事项公告",
+            "count": 0,
+            "note": "# 查询结果 抱歉，本次新闻搜索结果为空 # 可能原因 -1.时间参数区间过于严格，导致期间没有符合要求的相关新闻 -2"
+          },
+          {
+            "query": "东山精密 公告",
+            "count": 0,
+            "note": "# 查询结果 抱歉，本次新闻搜索结果为空 # 可能原因 -1.时间参数区间过于严格，导致期间没有符合要求的相关新闻 -2"
+          }
+        ]
+      },
+      "news_002384": {
+        "ok": true,
+        "count": 4
+      },
+      "notice_002268": {
+        "ok": true,
+        "count": 4,
+        "chosenQuery": "电科网安 最新公告",
+        "tried": [
+          {
+            "query": "电科网安 最新公告",
+            "count": 4
+          }
+        ]
+      },
+      "news_002268": {
+        "ok": true,
+        "count": 4
+      },
+      "notice_002463": {
+        "ok": true,
+        "count": 3,
+        "chosenQuery": "沪电股份 最新公告",
+        "tried": [
+          {
+            "query": "沪电股份 最新公告",
+            "count": 3
+          }
+        ]
+      },
+      "news_002463": {
+        "ok": true,
+        "count": 4
+      },
+      "search_trending_news": {
+        "ok": true,
+        "durationMs": 858
+      },
+      "totalMs": 90888,
+      "failures": []
+    }
+  },
+  "notes": [
+    "行情/估值/热榜/涨跌停池/异动解读：扶摇金融数据；公告/资讯/热榜资讯：同花顺 iFinD MCP。均为 2026-12-22 收盘后的真实接口返回。",
+    "公告片段为 iFinD 返回的“正文节选”，非公告全文；资讯链接指向原文。",
+    "本快照仅供作业/研究演示，不构成投资建议。"
+  ]
+}

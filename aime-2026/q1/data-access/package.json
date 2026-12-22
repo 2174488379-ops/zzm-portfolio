@@ -1,0 +1,11 @@
+{
+  "name": "q1-risk-radar-data-bridge",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "同花顺可配置投资监控与风险雷达：扶摇金融数据 + iFinD MCP 真实数据接入",
+  "scripts": {
+    "verify": "node scripts/verify.mjs",
+    "fetch": "node scripts/fetch-snapshot.mjs"
+  }
+}

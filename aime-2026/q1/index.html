@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>衡鉴 · 投资监控与风险雷达</title>
+  <meta name="description" content="衡鉴：给主动投资者的可配置投资监控与风险雷达。把自然语言关注点变成可检查、可版本化、可解释、可降级的监控任务；确定性规则引擎，不荐股、不预测、不下单。">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23A93226'/%3E%3Ctext x='32' y='44' font-size='38' text-anchor='middle' fill='%23F4EFE5' font-family='serif'%3E%E8%A1%A1%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主内容</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="#/overview" aria-label="衡鉴 · 投资监控与风险雷达 首页">
+        <span class="seal" aria-hidden="true">衡</span>
+        <span class="brand-text">
+          <span class="brand-name">衡鉴</span>
+          <span class="brand-sub">投资监控与风险雷达 · 给主动投资者的规则化监控台</span>
+        </span>
+      </a>
+      <div class="masthead-right">
+        <div class="asof-chip" id="asof-chip">数据 as-of —</div>
+        <div class="masthead-note">确定性规则引擎 · 非线上 LLM · 不荐股 · 不执行交易</div>
+      </div>
+    </div>
+  </header>
+  <nav class="nav" id="nav-root" aria-label="主导航"></nav>
+  <div class="controlbar" id="control-root" aria-label="回放与推进控制"></div>
+  <main id="main" class="main" tabindex="-1">
+    <div id="app" aria-live="off">
+      <div class="boot-card">
+        <h1>正在加载种子数据…</h1>
+        <p>纯静态页面：从 <code>./data/market_seed.json</code> 读取真实公开接口快照与明确标注的合成演示项。</p>
+      </div>
+    </div>
+  </main>
+  <footer class="footer" id="footer-root">
+    <div class="footer-inner">
+      <p><strong>边界声明：</strong>仅用于本次招聘评估与产品演示，不构成投资建议。只做监控提醒与事实解释，不推荐个股、不预测涨跌、不保证收益、不执行交易。</p>
+      <p>数据口径：新浪财经全 A 收盘快照、东方财富 140 日经前复权日 K 与 2026-12-22 1 分钟 K 线为真实公开接口快照（2026-12-22，非实时）；30 秒逐笔、事件、日历、热榜为明确标注的合成演示数据。扶摇（REST + 托管 MCP）与同花顺 iFinD MCP 已接通，真实快照见顶部「数据接入」页（验收 6/6 通过）；浏览器内 FuyaoAdapter 仅为规则回放预留，未配置前端 Key 时回退种子、不伪造。</p>
+    </div>
+  </footer>
+  <div id="toast-root" class="toast-wrap" aria-live="polite" aria-atomic="false"></div>
+  <div id="live-region" class="sr-only" role="status" aria-live="polite"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

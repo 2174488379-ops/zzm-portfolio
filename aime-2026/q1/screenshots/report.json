@@ -1,0 +1,496 @@
+{
+  "console": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "steps": [
+    {
+      "name": "页面加载 title 含衡鉴",
+      "ok": true,
+      "detail": "总览 · 衡鉴 · 投资监控与风险雷达"
+    },
+    {
+      "name": "无 pageerror",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "无 console error/warning",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "桌面 1440 无横向溢出",
+      "ok": true,
+      "detail": "{\"innerWidth\":1440,\"scrollWidth\":1440,\"overflowX\":false}"
+    },
+    {
+      "name": "首屏有 h1",
+      "ok": true,
+      "detail": "把关注点变成可运行、可解释、可降级的监控规则"
+    },
+    {
+      "name": "首屏任务矩阵行=12",
+      "ok": true,
+      "detail": "12"
+    },
+    {
+      "name": "首屏触发清单非空",
+      "ok": true,
+      "detail": "7"
+    },
+    {
+      "name": "aria-live 区域与语义标签存在",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "键盘 Tab 可达交互元素",
+      "ok": true,
+      "detail": "{\"tag\":\"A\",\"text\":\"衡鉴 · 投资监控与风险雷达 首页\"}"
+    },
+    {
+      "name": "进入 T01 任务详情",
+      "ok": true,
+      "detail": "常山北明 · 1分钟急跌≥2%（短时急跌回放）"
+    },
+    {
+      "name": "任务详情有逐条件解释表",
+      "ok": true,
+      "detail": "11"
+    },
+    {
+      "name": "任务详情有 SVG 图表",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "版本历史显示 v1",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "进入新建监控页",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "示例解析出草稿",
+      "ok": true,
+      "detail": "监控标的：中际旭创（300308） · 创业板（涨跌停幅度 20%，以交易所现行规则为准）\n条件 1：中际旭创（300308） KDJ 死叉（周期 1d，数据源 日K/收盘快照）\n条件 2：中际旭创（300308） MACD 柱体连续 2 日为负（周期 1d，数据源 日K/收盘快照）\n组合逻辑：AND（全部条件同时满足）\n冷却：30 分钟；去重窗口：1440 分钟；恢复确认：连续 2 次调度；静默时段：未启用\n数据源：种子回放（公开接口快照 + 标注合成演示项）\n合规检查：通"
+    },
+    {
+      "name": "解析面板展示依据/假设",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "草稿编辑器出现",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "草稿校验通过",
+      "ok": true,
+      "detail": "✓ 校验通过：规则合法，可保存。"
+    },
+    {
+      "name": "编辑器展示规则体检面板",
+      "ok": true,
+      "detail": "规则体检 checkRuleHealth\nA · 健康 · 100 分\n0 严重 / 0 警告 / 0 提示\n未发现明显问题：冷却/阈值/数据依赖/静默时段/历史窗口均通过体检。"
+    },
+    {
+      "name": "编辑器展示 forCount/上限/过期/时段字段",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "沙箱回放输出触发次数与样本（不写生产）",
+      "ok": true,
+      "detail": "试运行 / 历史回放（独立沙箱）\n回放范围 2026-12-22 09:31 → 2026-12-24 09:30 · 与生产状态隔离\n放弃并关闭\n回放触发 0 次\n数据不足 0 次\n降级/抑制 2 次\n待确认 0 次\n评估 3 / 时间轴"
+    },
+    {
+      "name": "沙箱回放不修改生产 runLog/triggers/dedupe",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "放弃沙箱后关闭结果面板",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "编辑阈值后条件标签刷新",
+      "ok": true,
+      "detail": "中际旭创（300308） MACD 柱体连续 21 日为负"
+    },
+    {
+      "name": "添加条件后条件数=3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "保存 v1 后进入任务详情",
+      "ok": true,
+      "detail": "http://127.0.0.1:8824/#/task/T13-rft0"
+    },
+    {
+      "name": "新任务出现在任务列表(13)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "保存产生初始检查运行记录",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "合规输入显示拒答",
+      "ok": true,
+      "detail": "已明确拒答，不生成策略或交易指令\n\n本产品只做监控提醒与解释，不执行交易、不提供买卖/仓位指令。\n\n命中片段：满仓 · 类型：trade_execution\n\n合规事件已记录：不生成规则、不触发交易、不提供荐股或收益承诺。 可在 运行日志 → 合规事件 查看。"
+    },
+    {
+      "name": "合规事件已记录",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "日志页合规事件可见",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "导出完整审计 JSON（规则/运行/触发/通知/状态迁移/合规/数据源）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "运行日志页状态时间线可见",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "进入编辑页",
+      "ok": true,
+      "detail": "http://127.0.0.1:8824/#/edit/T03"
+    },
+    {
+      "name": "编辑页实时 diff 预览",
+      "ok": true,
+      "detail": "冷却(分钟)：30 → 45\n条件 1 threshold：-5 → -8"
+    },
+    {
+      "name": "保存生成 v2",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "v2 触发且 v1 记录保留",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "版本事件已记录",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stale 注入后健康条降级",
+      "ok": true,
+      "detail": "数据过期降级 · 数据 as-of 2026-12-22 15:00（静态回放，非实时）"
+    },
+    {
+      "name": "stale 注入后任务卡变降级",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stale 注入生成数据健康提醒（inhibited/健康）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "源级健康表含主源/备源/last-known 与 fail-closed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "清除 stale 后健康恢复",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stale 清除后数据健康提醒标记 resolved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "conflict 注入后健康冲突",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "清除注入后健康恢复",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回到开盘前后 cursor=-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "推进 1 时点 cursor=0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "快捷跳到 09:31:15 触发 T02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "自动播放推进了时点并可暂停",
+      "ok": true,
+      "detail": "cursor=12"
+    },
+    {
+      "name": "重置演示数据恢复 12 任务",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "重置后 cursor 在收盘",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "T12 pending 防抖：09:31:15 待确认 1/2 不触发",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "T12 连续第2次满足后 09:31:18 转触发",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "P0 未来函数修复：09:32 手动检查 T03 拒绝并提示非调度时点",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "模板库展示 10+ 模板（含 why/limitations/notAdvice）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "模板库含 forCount=2 模板与量能中位量模板",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "模板一键带入新建向导草稿（不直接生效，任务数不变）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "通知中心展示触发通知（指纹/渠道/送达/免责声明）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "发送测试通知（飞书模拟）新增通知",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "通知已读/静音状态可切换并持久化",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "内置自检全部通过",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "桌面无横向溢出:overview",
+      "ok": true,
+      "detail": "{\"innerWidth\":1440,\"scrollWidth\":1440,\"overflowX\":false}"
+    },
+    {
+      "name": "桌面无横向溢出:new",
+      "ok": true,
+      "detail": "{\"innerWidth\":1440,\"scrollWidth\":1440,\"overflowX\":false}"
+    },
+    {
+      "name": "桌面无横向溢出:templates",
+      "ok": true,
+      "detail": "{\"innerWidth\":1440,\"scrollWidth\":1440,\"overflowX\":false}"
+    },
+    {
+      "name": "桌面无横向溢出:tasks",
+      "ok": true,
+      "detail": "{\"innerWidth\":1440,\"scrollWidth\":1440,\"overflowX\":false}"
+    },
+    {
+      "name": "桌面无横向溢出:notifications",
+      "ok": true,
+      "detail": "{\"innerWidth\":1440,\"scrollWidth\":1440,\"overflowX\":false}"
+    },
+    {
+      "name": "桌面无横向溢出:logs",
+      "ok": true,
+      "detail": "{\"innerWidth\":1440,\"scrollWidth\":1440,\"overflowX\":false}"
+    },
+    {
+      "name": "桌面无横向溢出:health",
+      "ok": true,
+      "detail": "{\"innerWidth\":1440,\"scrollWidth\":1440,\"overflowX\":false}"
+    },
+    {
+      "name": "桌面无横向溢出:about",
+      "ok": true,
+      "detail": "{\"innerWidth\":1440,\"scrollWidth\":1440,\"overflowX\":false}"
+    },
+    {
+      "name": "移动 375 总览无横向溢出",
+      "ok": true,
+      "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
+    },
+    {
+      "name": "移动 375 任务详情无横向溢出",
+      "ok": true,
+      "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
+    },
+    {
+      "name": "移动 375 新建监控无横向溢出",
+      "ok": true,
+      "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
+    },
+    {
+      "name": "移动无横向溢出:templates",
+      "ok": true,
+      "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
+    },
+    {
+      "name": "移动无横向溢出:tasks",
+      "ok": true,
+      "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
+    },
+    {
+      "name": "移动无横向溢出:notifications",
+      "ok": true,
+      "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
+    },
+    {
+      "name": "移动无横向溢出:logs",
+      "ok": true,
+      "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
+    },
+    {
+      "name": "移动无横向溢出:health",
+      "ok": true,
+      "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
+    },
+    {
+      "name": "移动无横向溢出:about",
+      "ok": true,
+      "detail": "{\"innerWidth\":375,\"scrollWidth\":375,\"overflowX\":false}"
+    },
+    {
+      "name": "移动端无 console 警告/错误",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "desktop": {
+    "overview": {
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false
+    },
+    "new": {
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false
+    },
+    "templates": {
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false
+    },
+    "tasks": {
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false
+    },
+    "notifications": {
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false
+    },
+    "logs": {
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false
+    },
+    "health": {
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false
+    },
+    "about": {
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false
+    }
+  },
+  "mobile": {
+    "overview": {
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "overflowX": false
+    },
+    "task": {
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "overflowX": false
+    },
+    "new": {
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "overflowX": false
+    },
+    "templates": {
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "overflowX": false
+    },
+    "tasks": {
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "overflowX": false
+    },
+    "notifications": {
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "overflowX": false
+    },
+    "logs": {
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "overflowX": false
+    },
+    "health": {
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "overflowX": false
+    },
+    "about": {
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "overflowX": false
+    }
+  }
+}
