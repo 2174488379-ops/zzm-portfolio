@@ -1,0 +1,65 @@
+# 作品展示站 v1
+
+- 用途：发给招聘方的项目展示页，公开四个项目的流程与脱敏材料。
+- 入口：`index.html`
+- 结构：`styles.css`（视觉）、`script.js`（进度条/进场动画，可选）、`assets/`（截图、视频、简历 PDF）。
+- 部署：纯静态，无构建；可直接拖到 Cloudflare Pages / Netlify / Vercel / GitHub Pages，或 `python3 -m http.server 8080` 本地预览。
+- 已设置：`<meta name="robots" content="noindex, nofollow">` + `robots.txt`（不被搜索引擎收录）；`_headers` 为支持的主机加安全头/缓存头（GitHub Pages 会忽略）。
+- 视频：`assets/lanxi-13.5s.mp4`（H.264 / AAC，1920×1080，24fps，13.5s，约 5.5MB），原片 25MB。
+- 04 专题：`interview.html`（访谈准备 → 后期整理 → AI × Agent 工作流）；**2026-12-22 17:50 起已按作者要求撤下访谈原片、封面与在线播放入口**，只保留方法、脱敏文字与抽帧联系表 `interview-contact.jpg`（原片在本机 `_work/2026-12-22_作品展示站_v2审核/_备份_改前/` 备份，不入库、不外链）。
+- 内容边界：01–03 是个人项目 / 个人自评；04 是课程团队项目。不是客户案例；数字来自项目记录与作品集原稿。未公开源码/数据库/完整业务数据。
+- 维护：改文案例子、时间或截屏时，以本页与当前简历 PDF 为准；旧 3 页作品集未同步本轮口径，不要外发。
+
+## 以后有新项目：同一网址继续加
+
+1. 把新项目的截图 / 视频放进 `assets/`。
+2. 打开 `projects.js`，复制里面被注释的 `{ ... }` 模板，取消注释，按字段改：
+   `no`、`type`、`year`、`title`、`kicker`、`summary`、`metrics`、`steps`、`images`、`link`。
+3. 保存后刷新页面（本地打开也生效）——`#more` 区块会自动多一张新项目卡片。没有新项目时这里显示“下一件做出来，会出现在这里”。
+4. 重新发布覆盖同一个站点（**同一个网址**，不用再新建网站）。
+
+> 01–03 为手工排版的深度版；04 是独立专题页 `interview.html`，并在 `projects.js` 的 `window.ZZM_MORE_PROJECTS` 中登记了一张卡片（`id: 'interview'`）。之后的新项目用同一份卡片模板。卡片是纯 DOM 渲染，新增数据全部用 `textContent`，不会带进 HTML 注入。
+> 记得：对外只放工作流和脱敏截图，不上传源码、真实客户数据；图片先用压缩版，视频控制在 ~5–6MB。
+
+## 2026-12-22 16:18 内容修订（用户反馈）
+
+- 工作意向城市只保留杭州，不出现上海。
+- 项目名去掉“智能”：统一为“ZZM 餐饮经营系统”。
+- 数据口径改为“线上全流程仿真”，不再写“真实业务闭环/真实业务”；HONEST BOUNDARY 补“没有跑过真实营业，也没有真实营收”。
+- 点单页 / 商家驾驶舱两张手机截图统一为 9:16 外框、320px 最大宽度（`shot-frame` + `object-fit: cover`），底部 caption 对齐。（**17:55 v2 已改**：改用 774×1678 原始比例，见文末“审核版 v2”。）
+- 站内下载简历 `assets/zhaozuming-resume.pdf` 与 canonical 简历同步到同一口径（1 页；兼容版 473,744 B，sha256 `2b0410180bed861005b84fdc2a41af6e9a61f2739ce6c40171f7d8d15501af09`）。
+
+## 2026-12-22 16:43 归档
+
+- 当前状态：已于 **2026-12-22 17:27** 上线 GitHub Pages（见下节）；Netlify 临时链接与 Cloudflare Quick Tunnel 均已废弃，不要外发。
+- 归档包：`../归档_2026-12-22_作品展示站/`（16:45 的状态快照：交付记录、交接卡、详细交接、4 张最终截图、归档索引）。
+- 上线后的回填（17:27 已补）：本文件、`_work/2026-12-22_作品展示站_v1/交付记录.md`、今日日志。
+
+## 2026-12-22 17:10 新增 04 · 组织领导力访谈与影片
+
+- 首页：meta / og 描述、HERO 文案与索引（04 WORKS）、导航（04 访谈）、三个原有项目的计数 `/ 04`、manifesto 改为四个项目。
+- 新页面 `interview.html`：从约 100 分钟访谈到 24 题 / 15 版提纲、中韩双语 2.86 万字文稿、13 页 PPT 与 4:16 竖屏影片；页面含内嵌视频（poster + 自托管 mp4）、前期准备、后期证据链与 AI × Agent 五步流水线。
+- 新增卡片：`projects.js` 写入了 `id: 'interview'`，#more 自动渲染一张可点击到 `interview.html` 的卡片，`#moreEmpty` 自动隐藏。
+- 新页面沿用 `styles.css` 并追加约 330 行专属样式；`script.js` 未改；整体仍是无构建静态站。
+- 已本地验证（127.0.0.1:8787）：宽度 1440 / 1024 / 768 / 390 / 320 无横向滚动；全部图片加载；视频 readyState 4、duration 256.3s、720×1280；无控制台错误；所有 reveal 在正常滚动后显示。
+- 内容边界：课程团队项目；不公开受访者 / 公司 / 组员姓名、原始录音、逐字稿全文与业务数据。成片出镜与字幕属于原片；对外公开前请确认受访者同意。
+
+## 2026-12-22 17:27 正式上线（GitHub Pages）
+
+- **唯一对外链接：https://2174488379-ops.github.io/zzm-portfolio/**
+- 04 专题页：https://2174488379-ops.github.io/zzm-portfolio/interview.html
+- 公开仓库：https://github.com/2174488379-ops/zzm-portfolio （GitHub Pages 来源 `main` / 根目录，无构建，已上线 HTTP 200）。
+- 以后更新：在本目录改完 → `git add -A && git commit -m "…"` → `git push`（origin = `git@github.com:2174488379-ops/zzm-portfolio.git`）；GitHub Pages 自动重建，同一个 URL。
+- 本机凭证：GitHub 账号 `2174488379-ops`（用 QQ 邮箱 2174488379@qq.com 找回账号，未新注册）；密码只存 macOS 钥匙串（service `github.com` / account `2174488379-ops`），SSH 推送用 `~/.ssh/id_ed25519`。不要把密码写进任何文档。
+- 2026-12-22 17:26–17:27 线上验收：首页 4 项目、7 张图滚动后全部加载；`interview.html` 视频 readyState=4 / duration=256.3s / 720×1280；无横向溢出、无口令、HTTP 200。
+- ⚠️ 受访者同意（v1 状态）：用户（作者）当时明确要求把访谈视频放进公开作品集；**受访者本人是否同意公开传播尚未另行核实**。**v2 已按作者 17:50 的最新要求撤下全部访谈视频与下载，此事不再适用。**
+
+## 2026-12-22 17:55 审核版 v2 · 撤下访谈原片，统一小程序截图
+
+- **用户要求（17:50）**：公开站删掉采访视频；保留全过程、方法、工作流、AI × Agent 做法和图片佐证。**用户先审核，审核通过前不得提交小影申请、不得把链接当已审核版外发。**
+- 04 专题：`interview.html` 的 `<video>`、mp4 下载与海报全部撤下，`#film` 左侧改用脱敏抽帧联系表 `assets/interview-contact.jpg`；文案改为「组织领导力访谈与整理」，保留“做过 4:16 竖屏片”的过程事实，不再承诺在线观看。`assets/interview-film.mp4`、`assets/interview-poster.jpg` 已 `git rm`（仍未删本地备份）。
+- `index.html`（hero / 索引 / manifesto 的问句）、`projects.js`（`interview` 卡片）同步改成「访谈与整理」口径。
+- 小程序两张截图用微信开发者工具 774×1678 模拟器重截为同版式：`assets/zzm-order.png`（17:54，口水鸡 ×4 + 拍黄瓜 ×2，合计 ¥188）、`assets/zzm-dashboard-crop.png`（17:53，商家驾驶舱 / 2026-12-22，今日营收 ¥0）。CSS `.shot-frame` 的 `aspect-ratio` 由 `9 / 16` 改为 `774 / 1678`，不再用 cover 裁掉点单页底部；两张均 320×694（1440 宽时）。
+- 本地验收（`http://127.0.0.1:8899/`，job `bash-37e2be614a6a4a0f`）：index 1440/768/390/320 全宽度 `scrollWidth == innerWidth`、7 图全部加载、唯一 video 是《兰溪》兰溪 13.5s、所有 `.reveal` 滚动后可见（390 首次采样 1 个未触发，滚到底等 700ms 后为 0）；interview 同四个宽度无横向溢出、`video` 0、mp4 链接 0、唯一图 `interview-contact.jpg` 加载正常、reveal 0；console error 0。
+- 备份：改动前整站（含视频）在本机 `_work/2026-12-22_作品展示站_v2审核/_备份_改前/`，不入库。
+- 线上地址不变：https://2174488379-ops.github.io/zzm-portfolio/ 。待 push 后以线上验收为准；小影官方校招申请（Edge 已填未交，项目链接字段为空）等用户审核后再提交。
