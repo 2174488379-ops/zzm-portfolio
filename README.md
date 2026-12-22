@@ -62,4 +62,5 @@
 - 小程序两张截图用微信开发者工具 774×1678 模拟器重截为同版式：`assets/zzm-order.png`（17:54，口水鸡 ×4 + 拍黄瓜 ×2，合计 ¥188）、`assets/zzm-dashboard-crop.png`（17:53，商家驾驶舱 / 2026-12-22，今日营收 ¥0）。CSS `.shot-frame` 的 `aspect-ratio` 由 `9 / 16` 改为 `774 / 1678`，不再用 cover 裁掉点单页底部；两张均 320×694（1440 宽时）。
 - 本地验收（`http://127.0.0.1:8899/`，job `bash-37e2be614a6a4a0f`）：index 1440/768/390/320 全宽度 `scrollWidth == innerWidth`、7 图全部加载、唯一 video 是《兰溪》兰溪 13.5s、所有 `.reveal` 滚动后可见（390 首次采样 1 个未触发，滚到底等 700ms 后为 0）；interview 同四个宽度无横向溢出、`video` 0、mp4 链接 0、唯一图 `interview-contact.jpg` 加载正常、reveal 0；console error 0。
 - 备份：改动前整站（含视频）在本机 `_work/2026-12-22_作品展示站_v2审核/_备份_改前/`，不入库。
-- 线上地址不变：https://2174488379-ops.github.io/zzm-portfolio/ 。待 push 后以线上验收为准；小影官方校招申请（Edge 已填未交，项目链接字段为空）等用户审核后再提交。
+- **干净发布（18:02–18:03）**：为了不让旧提交里的访谈视频继续留在公开 GitHub 历史里，删除了刚建的同名仓库并用 `zzm-portfolio` 重建，重新推送为**单条 root commit `0092324`**（`Portfolio v2 — 赵祖名 · AI 产品与工作流作品展示`，其父链为空、不再含 562a801 / e1b869b）；SSH origin 不变，Pages 重新设为 `main` / 根目录。旧 commit `562a801` 与旧文件 `assets/interview-film.mp4`、`assets/interview-poster.jpg` 均在线 404。
+- 线上地址不变：https://2174488379-ops.github.io/zzm-portfolio/ 。回复 200 后复验：首页标题、4 个项目、7 图加载、video 仅《兰溪》13.504s；访谈页 video 0、mp4 链接 0、仅 `interview-contact.jpg`；`.shot-frame` 320×694（1440）；320–414 宽均 `scrollWidth == innerWidth`，慢速滚动后 reveal 全部显示。小影官方校招申请（Edge 已填未交，项目链接字段为空）等用户审核后再提交。
