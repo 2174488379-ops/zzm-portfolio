@@ -1505,3 +1505,42 @@ a:focus-visible {
   .case-nav { flex-direction: column; align-items: flex-start; gap: 12px; }
   .case-nav a { font-size: 12px; }
 }
+
+/* ————— ZZM system demo video (9:16) ————— */
+.zzm-demo { margin: 0 0 58px; }
+.zzm-demo-wrap {
+  display: flex;
+  justify-content: center;
+  padding: clamp(12px, 2.4vw, 26px);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background:
+    radial-gradient(circle at 50% 18%, rgba(255, 251, 241, .92) 0%, rgba(244, 232, 215, .8) 42%, rgba(219, 201, 179, .9) 100%);
+}
+.zzm-demo video {
+  display: block;
+  width: auto;
+  max-width: min(100%, 430px);
+  height: auto;
+  aspect-ratio: 9 / 16;
+  border-radius: 20px;
+  background: #000;
+  box-shadow: 0 22px 48px -20px rgba(13, 38, 50, .35);
+}
+.zzm-demo figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 11px;
+  font-family: var(--mono);
+  font-size: 10px;
+  line-height: 1.6;
+  letter-spacing: .03em;
+  color: var(--ink-soft);
+}
+@media (max-width: 760px) {
+  .zzm-demo { margin-bottom: 38px; }
+  .zzm-demo figcaption { flex-direction: column; gap: 3px; }
+  .zzm-demo video { max-width: min(100%, 340px); border-radius: 16px; }
+}
