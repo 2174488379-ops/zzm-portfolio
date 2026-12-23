@@ -71,3 +71,8 @@
 - 备份：改动前整站（含视频）在本机 `_work/2026-12-22_作品展示站_v2审核/_备份_改前/`，不入库。
 - **干净发布（18:02–18:03）**：为了不让旧提交里的访谈视频继续留在公开 GitHub 历史里，删除了刚建的同名仓库并用 `zzm-portfolio` 重建，重新推送为**单条 root commit `0092324`**（`Portfolio v2 — 赵祖名 · AI 产品与工作流作品展示`，其父链为空、不再含 562a801 / e1b869b）；SSH origin 不变，Pages 重新设为 `main` / 根目录。旧 commit `562a801` 与旧文件 `assets/interview-film.mp4`、`assets/interview-poster.jpg` 均在线 404。
 - 线上地址不变：https://2174488379-ops.github.io/zzm-portfolio/ 。回复 200 后复验：首页标题、4 个项目、7 图加载、video 仅《兰溪》13.504s；访谈页 video 0、mp4 链接 0、仅 `interview-contact.jpg`；`.shot-frame` 320×694（1440）；320–414 宽均 `scrollWidth == innerWidth`，慢速滚动后 reveal 全部显示。小影官方校招申请（Edge 已填未交，项目链接字段为空）等用户审核后再提交。
+
+## 2026-12-23 20:10 首屏补到岗口径
+
+- `index.html`：hero-tags 加「在读可远程」「寒假 4–6 周可短期驻场」；contact-note 加「在读可远程 / 寒假可短期驻场」。
+- 原因：v7.1 简历与站点都没写可到岗方式，FDE 类岗位会误以为只能等 2027.07 毕业。
