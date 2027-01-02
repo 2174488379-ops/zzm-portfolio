@@ -37,6 +37,10 @@ window.ZZM_MORE_PROJECTS = [
       {
         title: 'AI × Agent：人负责判断，工具负责跑流水线。',
         text: 'ASR 时间戳、python-docx / python-pptx 批量生成与逐页渲染、Remotion 生成字幕与动画、ffmpeg 剪辑与合片；最后用 ffprobe 和抽帧联系表逐帧验收，纠正 40 秒机位偏移。'
+      },
+      {
+        title: '验证与沉淀：边界写清楚，下次能复用。',
+        text: '中韩双语数字脚本互校、1 / 3 / 5 锚点评分、4 张 AI 配图逐页渲染检查；沉淀出提纲设计、证据链整理、脚本批量生成与验收三套做法。'
       }
     ],
     images: [

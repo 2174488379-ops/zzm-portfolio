@@ -719,7 +719,7 @@ a:focus-visible {
 
 .video-notes {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1px;
   margin: 0 0 42px;
   overflow: hidden;
@@ -825,6 +825,12 @@ a:focus-visible {
 }
 .boundary-note .label { flex: none; margin: 0; color: var(--teal); }
 .boundary-note p { margin: 0; font-size: 11.5px; line-height: 1.8; color: var(--ink-soft); }
+.verify-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0 0 26px;
+}
 
 /* ————— contact ————— */
 
@@ -1085,6 +1091,43 @@ a:focus-visible {
 .more-images figcaption { margin-top: 4px; font-size: 9.5px; line-height: 1.5; color: var(--ink-soft); }
 .more-link { align-self: flex-start; display: inline-flex; gap: 4px; font-size: 12px; font-weight: 700; color: var(--accent); border-bottom: 1px solid currentColor; }
 .more-empty { margin: 0; padding-top: 18px; border-top: 1px solid var(--line-soft); font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em; color: var(--ink-soft); }
+
+/* ---------- BEYOND PROJECTS · 个人延伸 ---------- */
+.beyond { padding: 84px 0 10px; border-top: 1px solid var(--line); }
+.beyond-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.beyond-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 22px 22px 20px;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+.beyond-tag { margin: 0; font-family: var(--mono); font-size: 10px; letter-spacing: .1em; color: var(--teal); }
+.beyond-card h3 { margin: 0; font-family: var(--serif); font-size: 21px; line-height: 1.38; letter-spacing: -.01em; }
+.beyond-card p:not(.beyond-tag):not(.beyond-meta) { margin: 0; font-size: 13px; line-height: 1.85; color: var(--ink-soft); }
+.beyond-meta {
+  margin: auto 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--line-soft);
+  font-family: var(--mono);
+  font-size: 10px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 1040px) {
+  .beyond-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 760px) {
+  .beyond { padding-top: 64px; }
+  .beyond-grid { grid-template-columns: 1fr; }
+  .beyond-card { padding: 20px 18px 18px; }
+  .beyond-card h3 { font-size: 19px; }
+  .verify-pair { grid-template-columns: 1fr; gap: 12px; }
+}
 
 @media (max-width: 760px) {
   .more { padding-top: 64px; }
